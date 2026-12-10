@@ -1,0 +1,1467 @@
+{
+ "cuts": [
+  {
+   "id": "sc01_clip",
+   "source": "pirate-lost-parrot-storytime/bed_wide.mp4",
+   "in_seconds": 0,
+   "out_seconds": 5.882,
+   "transition_in": "fade",
+   "transition_out": "fade",
+   "transition_duration": 0.5,
+   "backgroundColor": "#2A2030"
+  },
+  {
+   "id": "sc01_hold",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 5.382,
+   "out_seconds": 11.93,
+   "images": [
+    "pirate-lost-parrot-storytime/bed_wide.png"
+   ],
+   "animation": "zoom-in",
+   "vignette": true,
+   "backgroundColor": "#2A2030",
+   "particles": "sparkles",
+   "particleColor": "#FFF6D5",
+   "particleCount": 18,
+   "particleIntensity": 0.45,
+   "lightingFrom": "rgba(255,190,120,0.10)",
+   "lightingTo": "transparent"
+  },
+  {
+   "id": "sc02",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 11.43,
+   "out_seconds": 24.17,
+   "images": [
+    "pirate-lost-parrot-storytime/bed_mom_camera.png"
+   ],
+   "animation": "static",
+   "vignette": true,
+   "backgroundColor": "#2A2030",
+   "particles": "fireflies",
+   "particleColor": "#FFE082",
+   "particleCount": 18,
+   "particleIntensity": 0.45,
+   "lightingFrom": "rgba(255,190,120,0.10)",
+   "lightingTo": "transparent"
+  },
+  {
+   "id": "sc03",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 23.67,
+   "out_seconds": 28.15,
+   "images": [
+    "pirate-lost-parrot-storytime/bed_kids_worried.png"
+   ],
+   "animation": "ken-burns",
+   "vignette": true,
+   "backgroundColor": "#2A2030",
+   "particles": "fireflies",
+   "particleColor": "#FFE082",
+   "particleCount": 18,
+   "particleIntensity": 0.45,
+   "lightingFrom": "rgba(255,190,120,0.10)",
+   "lightingTo": "transparent"
+  },
+  {
+   "id": "sc04",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 27.65,
+   "out_seconds": 39.92,
+   "images": [
+    "pirate-lost-parrot-storytime/bed_mom_camera.png"
+   ],
+   "animation": "zoom-in",
+   "vignette": true,
+   "backgroundColor": "#2A2030",
+   "particles": "fireflies",
+   "particleColor": "#FFE082",
+   "particleCount": 18,
+   "particleIntensity": 0.45,
+   "lightingFrom": "rgba(255,190,120,0.10)",
+   "lightingTo": "transparent"
+  },
+  {
+   "id": "sc05",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 39.42,
+   "out_seconds": 46.26,
+   "images": [
+    "pirate-lost-parrot-storytime/bed_kids_excited.png"
+   ],
+   "animation": "ken-burns",
+   "vignette": true,
+   "backgroundColor": "#2A2030",
+   "particles": "sparkles",
+   "particleColor": "#FFF6D5",
+   "particleCount": 18,
+   "particleIntensity": 0.45,
+   "lightingFrom": "rgba(255,190,120,0.10)",
+   "lightingTo": "transparent"
+  },
+  {
+   "id": "sc06_clip",
+   "source": "pirate-lost-parrot-storytime/p01.mp4",
+   "in_seconds": 45.76,
+   "out_seconds": 52.142,
+   "transition_in": "fade",
+   "transition_out": "fade",
+   "transition_duration": 0.5,
+   "backgroundColor": "#2A2030"
+  },
+  {
+   "id": "sc06_hold",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 51.642,
+   "out_seconds": 53.89,
+   "images": [
+    "pirate-lost-parrot-storytime/p01.png"
+   ],
+   "animation": "zoom-in",
+   "vignette": true,
+   "backgroundColor": "#2A2030",
+   "particles": "sparkles",
+   "particleColor": "#FFF6D5",
+   "particleCount": 18,
+   "particleIntensity": 0.45
+  },
+  {
+   "id": "sc07",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 53.39,
+   "out_seconds": 68.98,
+   "images": [
+    "pirate-lost-parrot-storytime/p02.png"
+   ],
+   "animation": "zoom-in",
+   "vignette": true,
+   "backgroundColor": "#2A2030",
+   "particles": "sparkles",
+   "particleColor": "#FFF6D5",
+   "particleCount": 18,
+   "particleIntensity": 0.45
+  },
+  {
+   "id": "sc08",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 68.48,
+   "out_seconds": 74.4,
+   "images": [
+    "pirate-lost-parrot-storytime/p03.png"
+   ],
+   "animation": "ken-burns",
+   "vignette": true,
+   "backgroundColor": "#2A2030",
+   "particles": "petals",
+   "particleColor": "#F8C8DC",
+   "particleCount": 18,
+   "particleIntensity": 0.45
+  },
+  {
+   "id": "sc09",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 73.9,
+   "out_seconds": 79.6,
+   "images": [
+    "pirate-lost-parrot-storytime/bed_mom_camera.png"
+   ],
+   "animation": "static",
+   "vignette": true,
+   "backgroundColor": "#2A2030",
+   "particles": "fireflies",
+   "particleColor": "#FFE082",
+   "particleCount": 18,
+   "particleIntensity": 0.45,
+   "lightingFrom": "rgba(255,190,120,0.10)",
+   "lightingTo": "transparent"
+  },
+  {
+   "id": "sc10",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 79.1,
+   "out_seconds": 86.1,
+   "images": [
+    "pirate-lost-parrot-storytime/p03.png"
+   ],
+   "animation": "zoom-in",
+   "vignette": true,
+   "backgroundColor": "#2A2030",
+   "particles": "sparkles",
+   "particleColor": "#FFF6D5",
+   "particleCount": 18,
+   "particleIntensity": 0.45
+  },
+  {
+   "id": "sc11",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 85.6,
+   "out_seconds": 102.44,
+   "images": [
+    "pirate-lost-parrot-storytime/bed_kids_excited.png"
+   ],
+   "animation": "ken-burns",
+   "vignette": true,
+   "backgroundColor": "#2A2030",
+   "particles": "sparkles",
+   "particleColor": "#FFF6D5",
+   "particleCount": 18,
+   "particleIntensity": 0.45,
+   "lightingFrom": "rgba(255,190,120,0.10)",
+   "lightingTo": "transparent"
+  },
+  {
+   "id": "sc12",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 101.94,
+   "out_seconds": 113.97,
+   "images": [
+    "pirate-lost-parrot-storytime/p04.png"
+   ],
+   "animation": "pan-left",
+   "vignette": true,
+   "backgroundColor": "#2A2030",
+   "particles": "light-rays",
+   "particleColor": "#FFF3C4",
+   "particleCount": 18,
+   "particleIntensity": 0.45
+  },
+  {
+   "id": "sc13",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 113.47,
+   "out_seconds": 130.73,
+   "images": [
+    "pirate-lost-parrot-storytime/p05.png"
+   ],
+   "animation": "zoom-in",
+   "vignette": true,
+   "backgroundColor": "#2A2030",
+   "particles": "fireflies",
+   "particleColor": "#FFE082",
+   "particleCount": 18,
+   "particleIntensity": 0.45
+  },
+  {
+   "id": "sc14",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 130.23,
+   "out_seconds": 139.49,
+   "images": [
+    "pirate-lost-parrot-storytime/bed_mom_camera.png"
+   ],
+   "animation": "static",
+   "vignette": true,
+   "backgroundColor": "#2A2030",
+   "particles": "fireflies",
+   "particleColor": "#FFE082",
+   "particleCount": 18,
+   "particleIntensity": 0.45,
+   "lightingFrom": "rgba(255,190,120,0.10)",
+   "lightingTo": "transparent"
+  },
+  {
+   "id": "sc15",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 138.99,
+   "out_seconds": 145.44,
+   "images": [
+    "pirate-lost-parrot-storytime/bed_kids_excited.png"
+   ],
+   "animation": "ken-burns",
+   "vignette": true,
+   "backgroundColor": "#2A2030",
+   "particles": "sparkles",
+   "particleColor": "#FFF6D5",
+   "particleCount": 18,
+   "particleIntensity": 0.45,
+   "lightingFrom": "rgba(255,190,120,0.10)",
+   "lightingTo": "transparent"
+  },
+  {
+   "id": "sc16",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 144.94,
+   "out_seconds": 158.17,
+   "images": [
+    "pirate-lost-parrot-storytime/p06.png"
+   ],
+   "animation": "zoom-in",
+   "vignette": true,
+   "backgroundColor": "#2A2030",
+   "particles": "light-rays",
+   "particleColor": "#FFF3C4",
+   "particleCount": 18,
+   "particleIntensity": 0.45
+  },
+  {
+   "id": "sc17",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 157.67,
+   "out_seconds": 172.5,
+   "images": [
+    "pirate-lost-parrot-storytime/p07.png"
+   ],
+   "animation": "pan-right",
+   "vignette": true,
+   "backgroundColor": "#2A2030",
+   "particles": "sparkles",
+   "particleColor": "#FFF6D5",
+   "particleCount": 18,
+   "particleIntensity": 0.45
+  },
+  {
+   "id": "sc18",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 172.0,
+   "out_seconds": 183.15,
+   "images": [
+    "pirate-lost-parrot-storytime/p08.png"
+   ],
+   "animation": "drift-up",
+   "vignette": true,
+   "backgroundColor": "#2A2030",
+   "particles": "light-rays",
+   "particleColor": "#FFF3C4",
+   "particleCount": 18,
+   "particleIntensity": 0.45
+  },
+  {
+   "id": "sc19",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 182.65,
+   "out_seconds": 189.65,
+   "images": [
+    "pirate-lost-parrot-storytime/p08.png"
+   ],
+   "animation": "zoom-out",
+   "vignette": true,
+   "backgroundColor": "#2A2030",
+   "particles": "sparkles",
+   "particleColor": "#FFF6D5",
+   "particleCount": 18,
+   "particleIntensity": 0.45
+  },
+  {
+   "id": "sc20",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 189.15,
+   "out_seconds": 198.39,
+   "images": [
+    "pirate-lost-parrot-storytime/bed_kids_excited.png"
+   ],
+   "animation": "ken-burns",
+   "vignette": true,
+   "backgroundColor": "#2A2030",
+   "particles": "sparkles",
+   "particleColor": "#FFF6D5",
+   "particleCount": 18,
+   "particleIntensity": 0.45,
+   "lightingFrom": "rgba(255,190,120,0.10)",
+   "lightingTo": "transparent"
+  },
+  {
+   "id": "sc21",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 197.89,
+   "out_seconds": 205.17,
+   "images": [
+    "pirate-lost-parrot-storytime/p01.png"
+   ],
+   "animation": "pan-left",
+   "vignette": true,
+   "backgroundColor": "#2A2030",
+   "particles": "mist",
+   "particleColor": "#FFFFFF",
+   "particleCount": 18,
+   "particleIntensity": 0.45
+  },
+  {
+   "id": "sc22",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 204.67,
+   "out_seconds": 214.41,
+   "images": [
+    "pirate-lost-parrot-storytime/p09.png"
+   ],
+   "animation": "zoom-in",
+   "vignette": true,
+   "backgroundColor": "#2A2030",
+   "particles": "mist",
+   "particleColor": "#FFFFFF",
+   "particleCount": 18,
+   "particleIntensity": 0.45
+  },
+  {
+   "id": "sc23",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 213.91,
+   "out_seconds": 217.83,
+   "images": [
+    "pirate-lost-parrot-storytime/bed_mom_camera.png"
+   ],
+   "animation": "static",
+   "vignette": true,
+   "backgroundColor": "#2A2030",
+   "particles": "fireflies",
+   "particleColor": "#FFE082",
+   "particleCount": 18,
+   "particleIntensity": 0.45,
+   "lightingFrom": "rgba(255,190,120,0.10)",
+   "lightingTo": "transparent"
+  },
+  {
+   "id": "sc24",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 217.33,
+   "out_seconds": 224.33,
+   "images": [
+    "pirate-lost-parrot-storytime/p09.png"
+   ],
+   "animation": "zoom-out",
+   "vignette": true,
+   "backgroundColor": "#2A2030",
+   "particles": "mist",
+   "particleColor": "#FFFFFF",
+   "particleCount": 18,
+   "particleIntensity": 0.45
+  },
+  {
+   "id": "sc25",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 223.83,
+   "out_seconds": 231.57,
+   "images": [
+    "pirate-lost-parrot-storytime/bed_kids_worried.png"
+   ],
+   "animation": "ken-burns",
+   "vignette": true,
+   "backgroundColor": "#2A2030",
+   "particles": "fireflies",
+   "particleColor": "#FFE082",
+   "particleCount": 18,
+   "particleIntensity": 0.45,
+   "lightingFrom": "rgba(255,190,120,0.10)",
+   "lightingTo": "transparent"
+  },
+  {
+   "id": "sc26",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 231.07,
+   "out_seconds": 245.99,
+   "images": [
+    "pirate-lost-parrot-storytime/bed_wide.png"
+   ],
+   "animation": "static",
+   "vignette": true,
+   "backgroundColor": "#2A2030",
+   "particles": "fireflies",
+   "particleColor": "#FFE082",
+   "particleCount": 18,
+   "particleIntensity": 0.45,
+   "lightingFrom": "rgba(255,190,120,0.10)",
+   "lightingTo": "transparent"
+  },
+  {
+   "id": "sc27",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 245.49,
+   "out_seconds": 256.89,
+   "images": [
+    "pirate-lost-parrot-storytime/p10.png"
+   ],
+   "animation": "drift-up",
+   "vignette": true,
+   "backgroundColor": "#2A2030",
+   "particles": "light-rays",
+   "particleColor": "#FFF3C4",
+   "particleCount": 18,
+   "particleIntensity": 0.45
+  },
+  {
+   "id": "sc28",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 256.39,
+   "out_seconds": 277.99,
+   "images": [
+    "pirate-lost-parrot-storytime/p11.png"
+   ],
+   "animation": "pan-right",
+   "vignette": true,
+   "backgroundColor": "#2A2030",
+   "particles": "sparkles",
+   "particleColor": "#FFF6D5",
+   "particleCount": 18,
+   "particleIntensity": 0.45
+  },
+  {
+   "id": "sc29",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 277.49,
+   "out_seconds": 284.46,
+   "images": [
+    "pirate-lost-parrot-storytime/bed_mom_camera.png"
+   ],
+   "animation": "static",
+   "vignette": true,
+   "backgroundColor": "#2A2030",
+   "particles": "fireflies",
+   "particleColor": "#FFE082",
+   "particleCount": 18,
+   "particleIntensity": 0.45,
+   "lightingFrom": "rgba(255,190,120,0.10)",
+   "lightingTo": "transparent"
+  },
+  {
+   "id": "sc30",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 283.96,
+   "out_seconds": 290.96,
+   "images": [
+    "pirate-lost-parrot-storytime/p11.png"
+   ],
+   "animation": "zoom-in",
+   "vignette": true,
+   "backgroundColor": "#2A2030",
+   "particles": "sparkles",
+   "particleColor": "#FFF6D5",
+   "particleCount": 18,
+   "particleIntensity": 0.45
+  },
+  {
+   "id": "sc31",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 290.46,
+   "out_seconds": 297.55,
+   "images": [
+    "pirate-lost-parrot-storytime/bed_kids_excited.png"
+   ],
+   "animation": "ken-burns",
+   "vignette": true,
+   "backgroundColor": "#2A2030",
+   "particles": "sparkles",
+   "particleColor": "#FFF6D5",
+   "particleCount": 18,
+   "particleIntensity": 0.45,
+   "lightingFrom": "rgba(255,190,120,0.10)",
+   "lightingTo": "transparent"
+  },
+  {
+   "id": "sc32",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 297.05,
+   "out_seconds": 309.87,
+   "images": [
+    "pirate-lost-parrot-storytime/p12.png"
+   ],
+   "animation": "pan-left",
+   "vignette": true,
+   "backgroundColor": "#2A2030",
+   "particles": "light-rays",
+   "particleColor": "#FFF3C4",
+   "particleCount": 18,
+   "particleIntensity": 0.45
+  },
+  {
+   "id": "sc33",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 309.37,
+   "out_seconds": 318.94,
+   "images": [
+    "pirate-lost-parrot-storytime/p13.png"
+   ],
+   "animation": "zoom-in",
+   "vignette": true,
+   "backgroundColor": "#2A2030",
+   "particles": "sparkles",
+   "particleColor": "#FFF6D5",
+   "particleCount": 18,
+   "particleIntensity": 0.45
+  },
+  {
+   "id": "sc34",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 318.44,
+   "out_seconds": 327.36,
+   "images": [
+    "pirate-lost-parrot-storytime/p14.png"
+   ],
+   "animation": "pan-right",
+   "vignette": true,
+   "backgroundColor": "#2A2030",
+   "particles": "sparkles",
+   "particleColor": "#FFF6D5",
+   "particleCount": 18,
+   "particleIntensity": 0.45
+  },
+  {
+   "id": "sc35",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 326.86,
+   "out_seconds": 332.53,
+   "images": [
+    "pirate-lost-parrot-storytime/bed_mom_camera.png"
+   ],
+   "animation": "zoom-in",
+   "vignette": true,
+   "backgroundColor": "#2A2030",
+   "particles": "fireflies",
+   "particleColor": "#FFE082",
+   "particleCount": 18,
+   "particleIntensity": 0.45,
+   "lightingFrom": "rgba(255,190,120,0.10)",
+   "lightingTo": "transparent"
+  },
+  {
+   "id": "sc36",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 332.03,
+   "out_seconds": 339.03,
+   "images": [
+    "pirate-lost-parrot-storytime/p14.png"
+   ],
+   "animation": "static",
+   "vignette": true,
+   "backgroundColor": "#2A2030",
+   "particles": "sparkles",
+   "particleColor": "#FFF6D5",
+   "particleCount": 18,
+   "particleIntensity": 0.45
+  },
+  {
+   "id": "sc37",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 338.53,
+   "out_seconds": 347.28,
+   "images": [
+    "pirate-lost-parrot-storytime/bed_kids_excited.png"
+   ],
+   "animation": "ken-burns",
+   "vignette": true,
+   "backgroundColor": "#2A2030",
+   "particles": "sparkles",
+   "particleColor": "#FFF6D5",
+   "particleCount": 18,
+   "particleIntensity": 0.45,
+   "lightingFrom": "rgba(255,190,120,0.10)",
+   "lightingTo": "transparent"
+  },
+  {
+   "id": "sc38",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 346.78,
+   "out_seconds": 358.92,
+   "images": [
+    "pirate-lost-parrot-storytime/p13.png"
+   ],
+   "animation": "pan-right",
+   "vignette": true,
+   "backgroundColor": "#2A2030",
+   "particles": "petals",
+   "particleColor": "#F8C8DC",
+   "particleCount": 18,
+   "particleIntensity": 0.45
+  },
+  {
+   "id": "sc39",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 358.42,
+   "out_seconds": 380.26,
+   "images": [
+    "pirate-lost-parrot-storytime/p15.png"
+   ],
+   "animation": "zoom-in",
+   "vignette": true,
+   "backgroundColor": "#2A2030",
+   "particles": "sparkles",
+   "particleColor": "#FFF6D5",
+   "particleCount": 18,
+   "particleIntensity": 0.45
+  },
+  {
+   "id": "sc40",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 379.76,
+   "out_seconds": 391.01,
+   "images": [
+    "pirate-lost-parrot-storytime/p16.png"
+   ],
+   "animation": "pan-right",
+   "vignette": true,
+   "backgroundColor": "#2A2030",
+   "particles": "mist",
+   "particleColor": "#FFFFFF",
+   "particleCount": 18,
+   "particleIntensity": 0.45
+  },
+  {
+   "id": "sc41",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 390.51,
+   "out_seconds": 397.51,
+   "images": [
+    "pirate-lost-parrot-storytime/p16.png"
+   ],
+   "animation": "zoom-out",
+   "vignette": true,
+   "backgroundColor": "#2A2030",
+   "particles": "mist",
+   "particleColor": "#FFFFFF",
+   "particleCount": 18,
+   "particleIntensity": 0.45
+  },
+  {
+   "id": "sc42",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 397.01,
+   "out_seconds": 405.56,
+   "images": [
+    "pirate-lost-parrot-storytime/bed_kids_excited.png"
+   ],
+   "animation": "ken-burns",
+   "vignette": true,
+   "backgroundColor": "#2A2030",
+   "particles": "sparkles",
+   "particleColor": "#FFF6D5",
+   "particleCount": 18,
+   "particleIntensity": 0.45,
+   "lightingFrom": "rgba(255,190,120,0.10)",
+   "lightingTo": "transparent"
+  },
+  {
+   "id": "sc43",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 405.06,
+   "out_seconds": 413.85,
+   "images": [
+    "pirate-lost-parrot-storytime/p16.png"
+   ],
+   "animation": "drift-up",
+   "vignette": true,
+   "backgroundColor": "#2A2030",
+   "particles": "light-rays",
+   "particleColor": "#FFF3C4",
+   "particleCount": 18,
+   "particleIntensity": 0.45
+  },
+  {
+   "id": "sc44",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 413.35,
+   "out_seconds": 429.68,
+   "images": [
+    "pirate-lost-parrot-storytime/p17.png"
+   ],
+   "animation": "pan-left",
+   "vignette": true,
+   "backgroundColor": "#2A2030",
+   "particles": "light-rays",
+   "particleColor": "#FFF3C4",
+   "particleCount": 18,
+   "particleIntensity": 0.45
+  },
+  {
+   "id": "sc45",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 429.18,
+   "out_seconds": 441.22,
+   "images": [
+    "pirate-lost-parrot-storytime/p18.png"
+   ],
+   "animation": "zoom-in",
+   "vignette": true,
+   "backgroundColor": "#2A2030",
+   "particles": "sparkles",
+   "particleColor": "#FFF6D5",
+   "particleCount": 18,
+   "particleIntensity": 0.45
+  },
+  {
+   "id": "sc46_clip",
+   "source": "pirate-lost-parrot-storytime/p19.mp4",
+   "in_seconds": 440.72,
+   "out_seconds": 447.102,
+   "transition_in": "fade",
+   "transition_out": "fade",
+   "transition_duration": 0.5,
+   "backgroundColor": "#2A2030"
+  },
+  {
+   "id": "sc46_hold",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 446.602,
+   "out_seconds": 452.97,
+   "images": [
+    "pirate-lost-parrot-storytime/p19.png"
+   ],
+   "animation": "zoom-in",
+   "vignette": true,
+   "backgroundColor": "#2A2030",
+   "particles": "sparkles",
+   "particleColor": "#FFF6D5",
+   "particleCount": 18,
+   "particleIntensity": 0.45
+  },
+  {
+   "id": "sc47",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 452.47,
+   "out_seconds": 463.55,
+   "images": [
+    "pirate-lost-parrot-storytime/p20.png"
+   ],
+   "animation": "zoom-out",
+   "vignette": true,
+   "backgroundColor": "#2A2030",
+   "particles": "mist",
+   "particleColor": "#FFFFFF",
+   "particleCount": 18,
+   "particleIntensity": 0.45
+  },
+  {
+   "id": "sc48",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 463.05,
+   "out_seconds": 470.84,
+   "images": [
+    "pirate-lost-parrot-storytime/bed_mom_camera.png"
+   ],
+   "animation": "static",
+   "vignette": true,
+   "backgroundColor": "#2A2030",
+   "particles": "fireflies",
+   "particleColor": "#FFE082",
+   "particleCount": 18,
+   "particleIntensity": 0.45,
+   "lightingFrom": "rgba(255,190,120,0.10)",
+   "lightingTo": "transparent"
+  },
+  {
+   "id": "sc49",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 470.34,
+   "out_seconds": 478.34,
+   "images": [
+    "pirate-lost-parrot-storytime/p20.png"
+   ],
+   "animation": "zoom-in",
+   "vignette": true,
+   "backgroundColor": "#2A2030",
+   "particles": "mist",
+   "particleColor": "#FFFFFF",
+   "particleCount": 18,
+   "particleIntensity": 0.45
+  },
+  {
+   "id": "sc50",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 477.84,
+   "out_seconds": 484.78,
+   "images": [
+    "pirate-lost-parrot-storytime/bed_kids_excited.png"
+   ],
+   "animation": "ken-burns",
+   "vignette": true,
+   "backgroundColor": "#2A2030",
+   "particles": "sparkles",
+   "particleColor": "#FFF6D5",
+   "particleCount": 18,
+   "particleIntensity": 0.45,
+   "lightingFrom": "rgba(255,190,120,0.10)",
+   "lightingTo": "transparent"
+  },
+  {
+   "id": "sc51",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 484.28,
+   "out_seconds": 500.2,
+   "images": [
+    "pirate-lost-parrot-storytime/bed_mom_camera.png"
+   ],
+   "animation": "static",
+   "vignette": true,
+   "backgroundColor": "#2A2030",
+   "particles": "fireflies",
+   "particleColor": "#FFE082",
+   "particleCount": 18,
+   "particleIntensity": 0.45,
+   "lightingFrom": "rgba(255,190,120,0.10)",
+   "lightingTo": "transparent"
+  },
+  {
+   "id": "sc52",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 499.7,
+   "out_seconds": 514.25,
+   "images": [
+    "pirate-lost-parrot-storytime/p21.png"
+   ],
+   "animation": "zoom-in",
+   "vignette": true,
+   "backgroundColor": "#2A2030",
+   "particles": "sparkles",
+   "particleColor": "#FFF6D5",
+   "particleCount": 18,
+   "particleIntensity": 0.45
+  },
+  {
+   "id": "sc53",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 513.75,
+   "out_seconds": 527.56,
+   "images": [
+    "pirate-lost-parrot-storytime/p21.png"
+   ],
+   "animation": "pan-right",
+   "vignette": true,
+   "backgroundColor": "#2A2030",
+   "particles": "fireflies",
+   "particleColor": "#FFE082",
+   "particleCount": 18,
+   "particleIntensity": 0.45
+  },
+  {
+   "id": "sc54",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 527.06,
+   "out_seconds": 535.93,
+   "images": [
+    "pirate-lost-parrot-storytime/p22.png"
+   ],
+   "animation": "drift-up",
+   "vignette": true,
+   "backgroundColor": "#2A2030",
+   "particles": "sparkles",
+   "particleColor": "#FFF6D5",
+   "particleCount": 18,
+   "particleIntensity": 0.45
+  },
+  {
+   "id": "sc55",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 535.43,
+   "out_seconds": 539.26,
+   "images": [
+    "pirate-lost-parrot-storytime/bed_mom_camera.png"
+   ],
+   "animation": "static",
+   "vignette": true,
+   "backgroundColor": "#2A2030",
+   "particles": "fireflies",
+   "particleColor": "#FFE082",
+   "particleCount": 18,
+   "particleIntensity": 0.45,
+   "lightingFrom": "rgba(255,190,120,0.10)",
+   "lightingTo": "transparent"
+  },
+  {
+   "id": "sc56",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 538.76,
+   "out_seconds": 544.76,
+   "images": [
+    "pirate-lost-parrot-storytime/p22.png"
+   ],
+   "animation": "zoom-in",
+   "vignette": true,
+   "backgroundColor": "#2A2030",
+   "particles": "sparkles",
+   "particleColor": "#FFF6D5",
+   "particleCount": 18,
+   "particleIntensity": 0.45
+  },
+  {
+   "id": "sc57",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 544.26,
+   "out_seconds": 549.65,
+   "images": [
+    "pirate-lost-parrot-storytime/bed_kids_excited.png"
+   ],
+   "animation": "ken-burns",
+   "vignette": true,
+   "backgroundColor": "#2A2030",
+   "particles": "sparkles",
+   "particleColor": "#FFF6D5",
+   "particleCount": 18,
+   "particleIntensity": 0.45,
+   "lightingFrom": "rgba(255,190,120,0.10)",
+   "lightingTo": "transparent"
+  },
+  {
+   "id": "sc58",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 549.15,
+   "out_seconds": 558.98,
+   "images": [
+    "pirate-lost-parrot-storytime/p22.png"
+   ],
+   "animation": "pan-left",
+   "vignette": true,
+   "backgroundColor": "#2A2030",
+   "particles": "sparkles",
+   "particleColor": "#FFF6D5",
+   "particleCount": 18,
+   "particleIntensity": 0.45
+  },
+  {
+   "id": "sc59",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 558.48,
+   "out_seconds": 572.2,
+   "images": [
+    "pirate-lost-parrot-storytime/p23.png"
+   ],
+   "animation": "ken-burns",
+   "vignette": true,
+   "backgroundColor": "#2A2030",
+   "particles": "sparkles",
+   "particleColor": "#FFF6D5",
+   "particleCount": 18,
+   "particleIntensity": 0.45
+  },
+  {
+   "id": "sc60",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 571.7,
+   "out_seconds": 581.28,
+   "images": [
+    "pirate-lost-parrot-storytime/p24.png"
+   ],
+   "animation": "zoom-in",
+   "vignette": true,
+   "backgroundColor": "#2A2030",
+   "particles": "sparkles",
+   "particleColor": "#FFF6D5",
+   "particleCount": 18,
+   "particleIntensity": 0.45
+  },
+  {
+   "id": "sc61",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 580.78,
+   "out_seconds": 588.09,
+   "images": [
+    "pirate-lost-parrot-storytime/p24.png"
+   ],
+   "animation": "pan-right",
+   "vignette": true,
+   "backgroundColor": "#2A2030",
+   "particles": "sparkles",
+   "particleColor": "#FFF6D5",
+   "particleCount": 18,
+   "particleIntensity": 0.45
+  },
+  {
+   "id": "sc62",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 587.59,
+   "out_seconds": 594.03,
+   "images": [
+    "pirate-lost-parrot-storytime/bed_mom_camera.png"
+   ],
+   "animation": "static",
+   "vignette": true,
+   "backgroundColor": "#2A2030",
+   "particles": "fireflies",
+   "particleColor": "#FFE082",
+   "particleCount": 18,
+   "particleIntensity": 0.45,
+   "lightingFrom": "rgba(255,190,120,0.10)",
+   "lightingTo": "transparent"
+  },
+  {
+   "id": "sc63",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 593.53,
+   "out_seconds": 599.53,
+   "images": [
+    "pirate-lost-parrot-storytime/p25.png"
+   ],
+   "animation": "zoom-in",
+   "vignette": true,
+   "backgroundColor": "#2A2030",
+   "particles": "sparkles",
+   "particleColor": "#FFF6D5",
+   "particleCount": 18,
+   "particleIntensity": 0.45
+  },
+  {
+   "id": "sc64",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 599.03,
+   "out_seconds": 607.15,
+   "images": [
+    "pirate-lost-parrot-storytime/bed_kids_laugh.png"
+   ],
+   "animation": "ken-burns",
+   "vignette": true,
+   "backgroundColor": "#2A2030",
+   "particles": "sparkles",
+   "particleColor": "#FFF6D5",
+   "particleCount": 18,
+   "particleIntensity": 0.45,
+   "lightingFrom": "rgba(255,190,120,0.10)",
+   "lightingTo": "transparent"
+  },
+  {
+   "id": "sc65",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 606.65,
+   "out_seconds": 625.63,
+   "images": [
+    "pirate-lost-parrot-storytime/p25.png"
+   ],
+   "animation": "zoom-out",
+   "vignette": true,
+   "backgroundColor": "#2A2030",
+   "particles": "petals",
+   "particleColor": "#F8C8DC",
+   "particleCount": 18,
+   "particleIntensity": 0.45
+  },
+  {
+   "id": "sc66",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 625.13,
+   "out_seconds": 636.4,
+   "images": [
+    "pirate-lost-parrot-storytime/p26.png"
+   ],
+   "animation": "pan-right",
+   "vignette": true,
+   "backgroundColor": "#2A2030",
+   "particles": "sparkles",
+   "particleColor": "#FFF6D5",
+   "particleCount": 18,
+   "particleIntensity": 0.45
+  },
+  {
+   "id": "sc67_clip",
+   "source": "pirate-lost-parrot-storytime/p27.mp4",
+   "in_seconds": 635.9,
+   "out_seconds": 642.282,
+   "transition_in": "fade",
+   "transition_out": "fade",
+   "transition_duration": 0.5,
+   "backgroundColor": "#2A2030"
+  },
+  {
+   "id": "sc67_hold",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 641.782,
+   "out_seconds": 649.52,
+   "images": [
+    "pirate-lost-parrot-storytime/p27.png"
+   ],
+   "animation": "zoom-in",
+   "vignette": true,
+   "backgroundColor": "#2A2030",
+   "particles": "sparkles",
+   "particleColor": "#FFF6D5",
+   "particleCount": 18,
+   "particleIntensity": 0.45
+  },
+  {
+   "id": "sc68",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 649.02,
+   "out_seconds": 664.38,
+   "images": [
+    "pirate-lost-parrot-storytime/p28.png"
+   ],
+   "animation": "zoom-out",
+   "vignette": true,
+   "backgroundColor": "#2A2030",
+   "particles": "fireflies",
+   "particleColor": "#FFE082",
+   "particleCount": 18,
+   "particleIntensity": 0.45
+  },
+  {
+   "id": "sc69",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 663.88,
+   "out_seconds": 675.79,
+   "images": [
+    "pirate-lost-parrot-storytime/bed_wide.png"
+   ],
+   "animation": "zoom-in",
+   "vignette": true,
+   "backgroundColor": "#2A2030",
+   "particles": "fireflies",
+   "particleColor": "#FFE082",
+   "particleCount": 18,
+   "particleIntensity": 0.45,
+   "lightingFrom": "rgba(255,190,120,0.10)",
+   "lightingTo": "transparent"
+  },
+  {
+   "id": "sc70",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 675.29,
+   "out_seconds": 686.17,
+   "images": [
+    "pirate-lost-parrot-storytime/bed_mom_camera.png"
+   ],
+   "animation": "static",
+   "vignette": true,
+   "backgroundColor": "#2A2030",
+   "particles": "fireflies",
+   "particleColor": "#FFE082",
+   "particleCount": 18,
+   "particleIntensity": 0.45,
+   "lightingFrom": "rgba(255,190,120,0.10)",
+   "lightingTo": "transparent"
+  },
+  {
+   "id": "sc71",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 685.67,
+   "out_seconds": 689.0,
+   "images": [
+    "pirate-lost-parrot-storytime/bed_wide.png"
+   ],
+   "animation": "static",
+   "vignette": true,
+   "backgroundColor": "#2A2030",
+   "particles": "fireflies",
+   "particleColor": "#FFE082",
+   "particleCount": 18,
+   "particleIntensity": 0.45,
+   "lightingFrom": "rgba(255,190,120,0.10)",
+   "lightingTo": "transparent"
+  },
+  {
+   "id": "sc72",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 688.5,
+   "out_seconds": 695.5,
+   "images": [
+    "pirate-lost-parrot-storytime/p23.png"
+   ],
+   "animation": "ken-burns",
+   "vignette": true,
+   "backgroundColor": "#2A2030",
+   "particles": "sparkles",
+   "particleColor": "#FFF6D5",
+   "particleCount": 18,
+   "particleIntensity": 0.45
+  },
+  {
+   "id": "sc73",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 695.0,
+   "out_seconds": 705.4,
+   "images": [
+    "pirate-lost-parrot-storytime/bed_kids_laugh.png"
+   ],
+   "animation": "ken-burns",
+   "vignette": true,
+   "backgroundColor": "#2A2030",
+   "particles": "sparkles",
+   "particleColor": "#FFF6D5",
+   "particleCount": 18,
+   "particleIntensity": 0.45,
+   "lightingFrom": "rgba(255,190,120,0.10)",
+   "lightingTo": "transparent"
+  },
+  {
+   "id": "sc74",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 704.9,
+   "out_seconds": 717.29,
+   "images": [
+    "pirate-lost-parrot-storytime/bed_sleepy.png"
+   ],
+   "animation": "zoom-out",
+   "vignette": true,
+   "backgroundColor": "#2A2030",
+   "particles": "fireflies",
+   "particleColor": "#FFE082",
+   "particleCount": 18,
+   "particleIntensity": 0.45,
+   "lightingFrom": "rgba(255,190,120,0.10)",
+   "lightingTo": "transparent"
+  }
+ ],
+ "overlays": [
+  {
+   "type": "story_title",
+   "in_seconds": 1.0,
+   "out_seconds": 7.0,
+   "text": "The Pirate Lost His Parrot",
+   "subtitle": "Story Time with Mom"
+  },
+  {
+   "type": "countdown",
+   "in_seconds": 79.6,
+   "out_seconds": 86.1,
+   "text": "What colors is Coco?",
+   "accentColor": "#F08FA8"
+  },
+  {
+   "type": "countdown",
+   "in_seconds": 183.146,
+   "out_seconds": 189.646,
+   "text": "Yo-ho, yo-ho, where did Coco go?",
+   "accentColor": "#F08FA8"
+  },
+  {
+   "type": "countdown",
+   "in_seconds": 217.832,
+   "out_seconds": 224.332,
+   "text": "How does the captain feel?",
+   "accentColor": "#F08FA8"
+  },
+  {
+   "type": "countdown",
+   "in_seconds": 284.462,
+   "out_seconds": 290.962,
+   "text": "Why did Coco fly away?",
+   "accentColor": "#F08FA8"
+  },
+  {
+   "type": "countdown",
+   "in_seconds": 332.534,
+   "out_seconds": 339.034,
+   "text": "How many feathers?",
+   "accentColor": "#F08FA8"
+  },
+  {
+   "type": "count_badges",
+   "in_seconds": 332.534,
+   "out_seconds": 339.03,
+   "xs": [
+    0.28,
+    0.51,
+    0.73
+   ],
+   "y": 0.27,
+   "startDelaySeconds": 0.8,
+   "intervalSeconds": 1.63
+  },
+  {
+   "type": "countdown",
+   "in_seconds": 391.01,
+   "out_seconds": 397.51,
+   "text": "Yo-ho, yo-ho, where did Coco go?",
+   "accentColor": "#F08FA8"
+  },
+  {
+   "type": "countdown",
+   "in_seconds": 470.84,
+   "out_seconds": 478.34,
+   "text": "What should Coco do if she's lost?",
+   "accentColor": "#F08FA8"
+  },
+  {
+   "type": "countdown",
+   "in_seconds": 539.262,
+   "out_seconds": 544.762,
+   "text": "Follow the ...",
+   "accentColor": "#F08FA8"
+  },
+  {
+   "type": "countdown",
+   "in_seconds": 594.032,
+   "out_seconds": 599.532,
+   "text": "What do we say on a birthday?",
+   "accentColor": "#F08FA8"
+  },
+  {
+   "type": "countdown",
+   "in_seconds": 689.0,
+   "out_seconds": 695.5,
+   "text": "What was your favorite part?",
+   "accentColor": "#F08FA8"
+  },
+  {
+   "type": "story_title",
+   "in_seconds": 707.9,
+   "out_seconds": 716.99,
+   "text": "The End",
+   "subtitle": "Sweet dreams! 🌙"
+  }
+ ],
+ "audio": {
+  "narration": {
+   "src": "pirate-lost-parrot-storytime/mix.m4a",
+   "volume": 1
+  }
+ }
+}

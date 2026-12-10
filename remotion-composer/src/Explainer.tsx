@@ -33,6 +33,7 @@ import { ProviderChip } from "./components/ProviderChip";
 import { resolveAsset } from "./lib/resolveAsset";
 import type { ParticleType } from "./components/ParticleOverlay";
 import { resolveTheme, type ThemeConfig, DEFAULT_THEME } from "./Root";
+import { CountdownOverlay, CountBadges, NameRow, StoryTitle } from "./components/StoryOverlays";
 
 // Load Space Grotesk font for cinematic typography
 const { fontFamily } = loadSpaceGrotesk(["400", "700"]);
@@ -269,7 +270,7 @@ interface Cut {
 }
 
 interface Overlay {
-  type: "section_title" | "stat_reveal" | "hero_title" | "provider_chip";
+  type: "section_title" | "stat_reveal" | "hero_title" | "provider_chip" | "countdown" | "count_badges" | "name_row" | "story_title";
   in_seconds: number;
   out_seconds: number;
   text?: string;
@@ -280,6 +281,13 @@ interface Overlay {
   providers?: string[];
   cycleSeconds?: number;
   label?: string;
+  // count_badges (normalized 0-1 frame coords)
+  xs?: number[];
+  y?: number;
+  intervalSeconds?: number;
+  startDelaySeconds?: number;
+  // name_row
+  names?: string[];
 }
 
 interface AudioLayer {
@@ -792,6 +800,19 @@ const OverlayRenderer: React.FC<{ overlay: Overlay; theme: ThemeConfig }> = ({
   overlay,
   theme,
 }) => {
+  const overlaySeconds = overlay.out_seconds - overlay.in_seconds;
+  if (overlay.type === "countdown") {
+    return <CountdownOverlay text={overlay.text ?? ""} seconds={overlaySeconds} accentColor={overlay.accentColor} />;
+  }
+  if (overlay.type === "count_badges" && overlay.xs) {
+    return <CountBadges xs={overlay.xs} y={overlay.y ?? 0.6} intervalSeconds={overlay.intervalSeconds} startDelaySeconds={overlay.startDelaySeconds} />;
+  }
+  if (overlay.type === "name_row" && overlay.names) {
+    return <NameRow names={overlay.names} intervalSeconds={overlay.intervalSeconds} />;
+  }
+  if (overlay.type === "story_title") {
+    return <StoryTitle text={overlay.text ?? ""} subtitle={overlay.subtitle} seconds={overlaySeconds} />;
+  }
   if (overlay.type === "section_title") {
     return (
       <SectionTitle

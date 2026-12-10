@@ -1,0 +1,1517 @@
+{
+ "cuts": [
+  {
+   "id": "sc01_clip",
+   "source": "little-red-hen-storytime/bed_wide.mp4",
+   "in_seconds": 0,
+   "out_seconds": 5.882,
+   "transition_in": "fade",
+   "transition_out": "fade",
+   "transition_duration": 0.5,
+   "backgroundColor": "#2A2030"
+  },
+  {
+   "id": "sc01_hold",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 5.382,
+   "out_seconds": 10.73,
+   "images": [
+    "little-red-hen-storytime/bed_wide.png"
+   ],
+   "animation": "zoom-in",
+   "vignette": true,
+   "backgroundColor": "#2A2030",
+   "particles": "sparkles",
+   "particleColor": "#FFF6D5",
+   "particleCount": 18,
+   "particleIntensity": 0.45,
+   "lightingFrom": "rgba(255,190,120,0.10)",
+   "lightingTo": "transparent"
+  },
+  {
+   "id": "sc02",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 10.23,
+   "out_seconds": 34.7,
+   "images": [
+    "little-red-hen-storytime/bed_mom_camera.png"
+   ],
+   "animation": "static",
+   "vignette": true,
+   "backgroundColor": "#2A2030",
+   "particles": "fireflies",
+   "particleColor": "#FFE082",
+   "particleCount": 18,
+   "particleIntensity": 0.45,
+   "lightingFrom": "rgba(255,190,120,0.10)",
+   "lightingTo": "transparent"
+  },
+  {
+   "id": "sc03",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 34.2,
+   "out_seconds": 41.18,
+   "images": [
+    "little-red-hen-storytime/bed_kids_excited.png"
+   ],
+   "animation": "ken-burns",
+   "vignette": true,
+   "backgroundColor": "#2A2030",
+   "particles": "sparkles",
+   "particleColor": "#FFF6D5",
+   "particleCount": 18,
+   "particleIntensity": 0.45,
+   "lightingFrom": "rgba(255,190,120,0.10)",
+   "lightingTo": "transparent"
+  },
+  {
+   "id": "sc04",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 40.68,
+   "out_seconds": 51.09,
+   "images": [
+    "little-red-hen-storytime/h01.png"
+   ],
+   "animation": "pan-right",
+   "vignette": true,
+   "backgroundColor": "#2A2030",
+   "particles": "petals",
+   "particleColor": "#F8C8DC",
+   "particleCount": 18,
+   "particleIntensity": 0.45
+  },
+  {
+   "id": "sc05",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 50.59,
+   "out_seconds": 58.02,
+   "images": [
+    "little-red-hen-storytime/h02.png"
+   ],
+   "animation": "zoom-in",
+   "vignette": true,
+   "backgroundColor": "#2A2030",
+   "particles": "sparkles",
+   "particleColor": "#FFF6D5",
+   "particleCount": 18,
+   "particleIntensity": 0.45
+  },
+  {
+   "id": "sc06",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 57.52,
+   "out_seconds": 68.45,
+   "images": [
+    "little-red-hen-storytime/h03.png"
+   ],
+   "animation": "pan-left",
+   "vignette": true,
+   "backgroundColor": "#2A2030",
+   "particles": "petals",
+   "particleColor": "#F8C8DC",
+   "particleCount": 18,
+   "particleIntensity": 0.45
+  },
+  {
+   "id": "sc07",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 67.95,
+   "out_seconds": 73.77,
+   "images": [
+    "little-red-hen-storytime/bed_mom_camera.png"
+   ],
+   "animation": "static",
+   "vignette": true,
+   "backgroundColor": "#2A2030",
+   "particles": "fireflies",
+   "particleColor": "#FFE082",
+   "particleCount": 18,
+   "particleIntensity": 0.45,
+   "lightingFrom": "rgba(255,190,120,0.10)",
+   "lightingTo": "transparent"
+  },
+  {
+   "id": "sc08",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 73.27,
+   "out_seconds": 79.27,
+   "images": [
+    "little-red-hen-storytime/h02.png"
+   ],
+   "animation": "zoom-out",
+   "vignette": true,
+   "backgroundColor": "#2A2030",
+   "particles": "sparkles",
+   "particleColor": "#FFF6D5",
+   "particleCount": 18,
+   "particleIntensity": 0.45
+  },
+  {
+   "id": "sc09",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 78.77,
+   "out_seconds": 93.5,
+   "images": [
+    "little-red-hen-storytime/bed_kids_excited.png"
+   ],
+   "animation": "ken-burns",
+   "vignette": true,
+   "backgroundColor": "#2A2030",
+   "particles": "sparkles",
+   "particleColor": "#FFF6D5",
+   "particleCount": 18,
+   "particleIntensity": 0.45,
+   "lightingFrom": "rgba(255,190,120,0.10)",
+   "lightingTo": "transparent"
+  },
+  {
+   "id": "sc10",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 93.0,
+   "out_seconds": 105.64,
+   "images": [
+    "little-red-hen-storytime/h04.png"
+   ],
+   "animation": "zoom-in",
+   "vignette": true,
+   "backgroundColor": "#2A2030",
+   "particles": "petals",
+   "particleColor": "#F8C8DC",
+   "particleCount": 18,
+   "particleIntensity": 0.45
+  },
+  {
+   "id": "sc11",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 105.14,
+   "out_seconds": 115.14,
+   "images": [
+    "little-red-hen-storytime/h04.png"
+   ],
+   "animation": "pan-right",
+   "vignette": true,
+   "backgroundColor": "#2A2030",
+   "particles": "sparkles",
+   "particleColor": "#FFF6D5",
+   "particleCount": 18,
+   "particleIntensity": 0.45
+  },
+  {
+   "id": "sc12",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 114.64,
+   "out_seconds": 122.91,
+   "images": [
+    "little-red-hen-storytime/bed_mom_camera.png"
+   ],
+   "animation": "static",
+   "vignette": true,
+   "backgroundColor": "#2A2030",
+   "particles": "fireflies",
+   "particleColor": "#FFE082",
+   "particleCount": 18,
+   "particleIntensity": 0.45,
+   "lightingFrom": "rgba(255,190,120,0.10)",
+   "lightingTo": "transparent"
+  },
+  {
+   "id": "sc13",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 122.41,
+   "out_seconds": 129.41,
+   "images": [
+    "little-red-hen-storytime/h05.png"
+   ],
+   "animation": "static",
+   "vignette": true,
+   "backgroundColor": "#2A2030",
+   "particles": "sparkles",
+   "particleColor": "#FFF6D5",
+   "particleCount": 18,
+   "particleIntensity": 0.45
+  },
+  {
+   "id": "sc14",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 128.91,
+   "out_seconds": 137.82,
+   "images": [
+    "little-red-hen-storytime/bed_kids_excited.png"
+   ],
+   "animation": "ken-burns",
+   "vignette": true,
+   "backgroundColor": "#2A2030",
+   "particles": "sparkles",
+   "particleColor": "#FFF6D5",
+   "particleCount": 18,
+   "particleIntensity": 0.45,
+   "lightingFrom": "rgba(255,190,120,0.10)",
+   "lightingTo": "transparent"
+  },
+  {
+   "id": "sc15",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 137.32,
+   "out_seconds": 146.86,
+   "images": [
+    "little-red-hen-storytime/h04.png"
+   ],
+   "animation": "zoom-out",
+   "vignette": true,
+   "backgroundColor": "#2A2030",
+   "particles": "petals",
+   "particleColor": "#F8C8DC",
+   "particleCount": 18,
+   "particleIntensity": 0.45
+  },
+  {
+   "id": "sc16",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 146.36,
+   "out_seconds": 155.71,
+   "images": [
+    "little-red-hen-storytime/h03.png"
+   ],
+   "animation": "pan-right",
+   "vignette": true,
+   "backgroundColor": "#2A2030",
+   "particles": "petals",
+   "particleColor": "#F8C8DC",
+   "particleCount": 18,
+   "particleIntensity": 0.45
+  },
+  {
+   "id": "sc17",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 155.21,
+   "out_seconds": 171.2,
+   "images": [
+    "little-red-hen-storytime/h06.png"
+   ],
+   "animation": "zoom-in",
+   "vignette": true,
+   "backgroundColor": "#2A2030",
+   "particles": "sparkles",
+   "particleColor": "#FFF6D5",
+   "particleCount": 18,
+   "particleIntensity": 0.45
+  },
+  {
+   "id": "sc18",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 170.7,
+   "out_seconds": 182.98,
+   "images": [
+    "little-red-hen-storytime/h07.png"
+   ],
+   "animation": "ken-burns",
+   "vignette": true,
+   "backgroundColor": "#2A2030",
+   "particles": "petals",
+   "particleColor": "#F8C8DC",
+   "particleCount": 18,
+   "particleIntensity": 0.45
+  },
+  {
+   "id": "sc19",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 182.48,
+   "out_seconds": 193.53,
+   "images": [
+    "little-red-hen-storytime/bed_mom_camera.png"
+   ],
+   "animation": "static",
+   "vignette": true,
+   "backgroundColor": "#2A2030",
+   "particles": "fireflies",
+   "particleColor": "#FFE082",
+   "particleCount": 18,
+   "particleIntensity": 0.45,
+   "lightingFrom": "rgba(255,190,120,0.10)",
+   "lightingTo": "transparent"
+  },
+  {
+   "id": "sc20",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 193.03,
+   "out_seconds": 199.03,
+   "images": [
+    "little-red-hen-storytime/h06.png"
+   ],
+   "animation": "zoom-out",
+   "vignette": true,
+   "backgroundColor": "#2A2030",
+   "particles": "sparkles",
+   "particleColor": "#FFF6D5",
+   "particleCount": 18,
+   "particleIntensity": 0.45
+  },
+  {
+   "id": "sc21",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 198.53,
+   "out_seconds": 214.12,
+   "images": [
+    "little-red-hen-storytime/bed_kids_laugh.png"
+   ],
+   "animation": "ken-burns",
+   "vignette": true,
+   "backgroundColor": "#2A2030",
+   "particles": "sparkles",
+   "particleColor": "#FFF6D5",
+   "particleCount": 18,
+   "particleIntensity": 0.45,
+   "lightingFrom": "rgba(255,190,120,0.10)",
+   "lightingTo": "transparent"
+  },
+  {
+   "id": "sc22",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 213.62,
+   "out_seconds": 223.29,
+   "images": [
+    "little-red-hen-storytime/h08.png"
+   ],
+   "animation": "pan-left",
+   "vignette": true,
+   "backgroundColor": "#2A2030",
+   "particles": "petals",
+   "particleColor": "#F8C8DC",
+   "particleCount": 18,
+   "particleIntensity": 0.45
+  },
+  {
+   "id": "sc23",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 222.79,
+   "out_seconds": 227.86,
+   "images": [
+    "little-red-hen-storytime/h06.png"
+   ],
+   "animation": "zoom-in",
+   "vignette": true,
+   "backgroundColor": "#2A2030",
+   "particles": "sparkles",
+   "particleColor": "#FFF6D5",
+   "particleCount": 18,
+   "particleIntensity": 0.45
+  },
+  {
+   "id": "sc24",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 227.36,
+   "out_seconds": 233.36,
+   "images": [
+    "little-red-hen-storytime/h06.png"
+   ],
+   "animation": "zoom-out",
+   "vignette": true,
+   "backgroundColor": "#2A2030",
+   "particles": "sparkles",
+   "particleColor": "#FFF6D5",
+   "particleCount": 18,
+   "particleIntensity": 0.45
+  },
+  {
+   "id": "sc25",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 232.86,
+   "out_seconds": 238.01,
+   "images": [
+    "little-red-hen-storytime/bed_kids_excited.png"
+   ],
+   "animation": "ken-burns",
+   "vignette": true,
+   "backgroundColor": "#2A2030",
+   "particles": "sparkles",
+   "particleColor": "#FFF6D5",
+   "particleCount": 18,
+   "particleIntensity": 0.45,
+   "lightingFrom": "rgba(255,190,120,0.10)",
+   "lightingTo": "transparent"
+  },
+  {
+   "id": "sc26",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 237.51,
+   "out_seconds": 252.98,
+   "images": [
+    "little-red-hen-storytime/h09.png"
+   ],
+   "animation": "pan-right",
+   "vignette": true,
+   "backgroundColor": "#2A2030",
+   "particles": "petals",
+   "particleColor": "#F8C8DC",
+   "particleCount": 18,
+   "particleIntensity": 0.45
+  },
+  {
+   "id": "sc27_clip",
+   "source": "little-red-hen-storytime/h10.mp4",
+   "in_seconds": 252.48,
+   "out_seconds": 255.98,
+   "transition_in": "fade",
+   "transition_out": "fade",
+   "transition_duration": 0.5,
+   "backgroundColor": "#2A2030"
+  },
+  {
+   "id": "sc27_hold",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 255.48,
+   "out_seconds": 266.05,
+   "images": [
+    "little-red-hen-storytime/h10.png"
+   ],
+   "animation": "zoom-in",
+   "vignette": true,
+   "backgroundColor": "#2A2030",
+   "particles": "sparkles",
+   "particleColor": "#FFF6D5",
+   "particleCount": 18,
+   "particleIntensity": 0.45
+  },
+  {
+   "id": "sc28",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 265.55,
+   "out_seconds": 269.24,
+   "images": [
+    "little-red-hen-storytime/bed_mom_camera.png"
+   ],
+   "animation": "static",
+   "vignette": true,
+   "backgroundColor": "#2A2030",
+   "particles": "fireflies",
+   "particleColor": "#FFE082",
+   "particleCount": 18,
+   "particleIntensity": 0.45,
+   "lightingFrom": "rgba(255,190,120,0.10)",
+   "lightingTo": "transparent"
+  },
+  {
+   "id": "sc29",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 268.74,
+   "out_seconds": 275.74,
+   "images": [
+    "little-red-hen-storytime/h10.png"
+   ],
+   "animation": "zoom-out",
+   "vignette": true,
+   "backgroundColor": "#2A2030",
+   "particles": "light-rays",
+   "particleColor": "#FFF3C4",
+   "particleCount": 18,
+   "particleIntensity": 0.45
+  },
+  {
+   "id": "sc30",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 275.24,
+   "out_seconds": 282.9,
+   "images": [
+    "little-red-hen-storytime/bed_kids_excited.png"
+   ],
+   "animation": "ken-burns",
+   "vignette": true,
+   "backgroundColor": "#2A2030",
+   "particles": "sparkles",
+   "particleColor": "#FFF6D5",
+   "particleCount": 18,
+   "particleIntensity": 0.45,
+   "lightingFrom": "rgba(255,190,120,0.10)",
+   "lightingTo": "transparent"
+  },
+  {
+   "id": "sc31",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 282.4,
+   "out_seconds": 293.04,
+   "images": [
+    "little-red-hen-storytime/h09.png"
+   ],
+   "animation": "zoom-in",
+   "vignette": true,
+   "backgroundColor": "#2A2030",
+   "particles": "petals",
+   "particleColor": "#F8C8DC",
+   "particleCount": 18,
+   "particleIntensity": 0.45
+  },
+  {
+   "id": "sc32",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 292.54,
+   "out_seconds": 306.08,
+   "images": [
+    "little-red-hen-storytime/h11.png"
+   ],
+   "animation": "pan-right",
+   "vignette": true,
+   "backgroundColor": "#2A2030",
+   "particles": "light-rays",
+   "particleColor": "#FFF3C4",
+   "particleCount": 18,
+   "particleIntensity": 0.45
+  },
+  {
+   "id": "sc33",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 305.58,
+   "out_seconds": 309.85,
+   "images": [
+    "little-red-hen-storytime/bed_mom_camera.png"
+   ],
+   "animation": "static",
+   "vignette": true,
+   "backgroundColor": "#2A2030",
+   "particles": "fireflies",
+   "particleColor": "#FFE082",
+   "particleCount": 18,
+   "particleIntensity": 0.45,
+   "lightingFrom": "rgba(255,190,120,0.10)",
+   "lightingTo": "transparent"
+  },
+  {
+   "id": "sc34",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 309.35,
+   "out_seconds": 315.35,
+   "images": [
+    "little-red-hen-storytime/h11.png"
+   ],
+   "animation": "zoom-out",
+   "vignette": true,
+   "backgroundColor": "#2A2030",
+   "particles": "light-rays",
+   "particleColor": "#FFF3C4",
+   "particleCount": 18,
+   "particleIntensity": 0.45
+  },
+  {
+   "id": "sc35",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 314.85,
+   "out_seconds": 322.49,
+   "images": [
+    "little-red-hen-storytime/bed_kids_excited.png"
+   ],
+   "animation": "ken-burns",
+   "vignette": true,
+   "backgroundColor": "#2A2030",
+   "particles": "sparkles",
+   "particleColor": "#FFF6D5",
+   "particleCount": 18,
+   "particleIntensity": 0.45,
+   "lightingFrom": "rgba(255,190,120,0.10)",
+   "lightingTo": "transparent"
+  },
+  {
+   "id": "sc36",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 321.99,
+   "out_seconds": 332.37,
+   "images": [
+    "little-red-hen-storytime/h12.png"
+   ],
+   "animation": "pan-left",
+   "vignette": true,
+   "backgroundColor": "#2A2030",
+   "particles": "light-rays",
+   "particleColor": "#FFF3C4",
+   "particleCount": 18,
+   "particleIntensity": 0.45
+  },
+  {
+   "id": "sc37",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 331.87,
+   "out_seconds": 340.08,
+   "images": [
+    "little-red-hen-storytime/bed_kids_laugh.png"
+   ],
+   "animation": "static",
+   "vignette": true,
+   "backgroundColor": "#2A2030",
+   "particles": "fireflies",
+   "particleColor": "#FFE082",
+   "particleCount": 18,
+   "particleIntensity": 0.45,
+   "lightingFrom": "rgba(255,190,120,0.10)",
+   "lightingTo": "transparent"
+  },
+  {
+   "id": "sc38",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 339.58,
+   "out_seconds": 350.74,
+   "images": [
+    "little-red-hen-storytime/h11.png"
+   ],
+   "animation": "zoom-in",
+   "vignette": true,
+   "backgroundColor": "#2A2030",
+   "particles": "light-rays",
+   "particleColor": "#FFF3C4",
+   "particleCount": 18,
+   "particleIntensity": 0.45
+  },
+  {
+   "id": "sc39",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 350.24,
+   "out_seconds": 359.95,
+   "images": [
+    "little-red-hen-storytime/h13.png"
+   ],
+   "animation": "pan-right",
+   "vignette": true,
+   "backgroundColor": "#2A2030",
+   "particles": "petals",
+   "particleColor": "#F8C8DC",
+   "particleCount": 18,
+   "particleIntensity": 0.45
+  },
+  {
+   "id": "sc40",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 359.45,
+   "out_seconds": 370.96,
+   "images": [
+    "little-red-hen-storytime/h15.png"
+   ],
+   "animation": "zoom-in",
+   "vignette": true,
+   "backgroundColor": "#2A2030",
+   "particles": "sparkles",
+   "particleColor": "#FFF6D5",
+   "particleCount": 18,
+   "particleIntensity": 0.45
+  },
+  {
+   "id": "sc41_clip",
+   "source": "little-red-hen-storytime/h14.mp4",
+   "in_seconds": 370.46,
+   "out_seconds": 376.842,
+   "transition_in": "fade",
+   "transition_out": "fade",
+   "transition_duration": 0.5,
+   "backgroundColor": "#2A2030"
+  },
+  {
+   "id": "sc41_hold",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 376.342,
+   "out_seconds": 377.46,
+   "images": [
+    "little-red-hen-storytime/h14.png"
+   ],
+   "animation": "zoom-in",
+   "vignette": true,
+   "backgroundColor": "#2A2030",
+   "particles": "sparkles",
+   "particleColor": "#FFF6D5",
+   "particleCount": 18,
+   "particleIntensity": 0.45
+  },
+  {
+   "id": "sc42",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 376.96,
+   "out_seconds": 383.96,
+   "images": [
+    "little-red-hen-storytime/bed_kids_excited.png"
+   ],
+   "animation": "ken-burns",
+   "vignette": true,
+   "backgroundColor": "#2A2030",
+   "particles": "sparkles",
+   "particleColor": "#FFF6D5",
+   "particleCount": 18,
+   "particleIntensity": 0.45,
+   "lightingFrom": "rgba(255,190,120,0.10)",
+   "lightingTo": "transparent"
+  },
+  {
+   "id": "sc43",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 383.46,
+   "out_seconds": 390.3,
+   "images": [
+    "little-red-hen-storytime/h15.png"
+   ],
+   "animation": "zoom-out",
+   "vignette": true,
+   "backgroundColor": "#2A2030",
+   "particles": "sparkles",
+   "particleColor": "#FFF6D5",
+   "particleCount": 18,
+   "particleIntensity": 0.45
+  },
+  {
+   "id": "sc44",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 389.8,
+   "out_seconds": 396.73,
+   "images": [
+    "little-red-hen-storytime/h16.png"
+   ],
+   "animation": "zoom-in",
+   "vignette": true,
+   "backgroundColor": "#2A2030",
+   "particles": "fireflies",
+   "particleColor": "#FFE082",
+   "particleCount": 18,
+   "particleIntensity": 0.45
+  },
+  {
+   "id": "sc45",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 396.23,
+   "out_seconds": 402.23,
+   "images": [
+    "little-red-hen-storytime/h16.png"
+   ],
+   "animation": "zoom-out",
+   "vignette": true,
+   "backgroundColor": "#2A2030",
+   "particles": "fireflies",
+   "particleColor": "#FFE082",
+   "particleCount": 18,
+   "particleIntensity": 0.45
+  },
+  {
+   "id": "sc46",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 401.73,
+   "out_seconds": 406.87,
+   "images": [
+    "little-red-hen-storytime/bed_kids_excited.png"
+   ],
+   "animation": "ken-burns",
+   "vignette": true,
+   "backgroundColor": "#2A2030",
+   "particles": "sparkles",
+   "particleColor": "#FFF6D5",
+   "particleCount": 18,
+   "particleIntensity": 0.45,
+   "lightingFrom": "rgba(255,190,120,0.10)",
+   "lightingTo": "transparent"
+  },
+  {
+   "id": "sc47",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 406.37,
+   "out_seconds": 416.32,
+   "images": [
+    "little-red-hen-storytime/h19.png"
+   ],
+   "animation": "pan-left",
+   "vignette": true,
+   "backgroundColor": "#2A2030",
+   "particles": "petals",
+   "particleColor": "#F8C8DC",
+   "particleCount": 18,
+   "particleIntensity": 0.45
+  },
+  {
+   "id": "sc48",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 415.82,
+   "out_seconds": 425.8,
+   "images": [
+    "little-red-hen-storytime/h16.png"
+   ],
+   "animation": "pan-right",
+   "vignette": true,
+   "backgroundColor": "#2A2030",
+   "particles": "fireflies",
+   "particleColor": "#FFE082",
+   "particleCount": 18,
+   "particleIntensity": 0.45
+  },
+  {
+   "id": "sc49",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 425.3,
+   "out_seconds": 434.19,
+   "images": [
+    "little-red-hen-storytime/h17.png"
+   ],
+   "animation": "zoom-in",
+   "vignette": true,
+   "backgroundColor": "#2A2030",
+   "particles": "fireflies",
+   "particleColor": "#FFE082",
+   "particleCount": 18,
+   "particleIntensity": 0.45
+  },
+  {
+   "id": "sc50",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 433.69,
+   "out_seconds": 440.69,
+   "images": [
+    "little-red-hen-storytime/h17.png"
+   ],
+   "animation": "zoom-out",
+   "vignette": true,
+   "backgroundColor": "#2A2030",
+   "particles": "fireflies",
+   "particleColor": "#FFE082",
+   "particleCount": 18,
+   "particleIntensity": 0.45
+  },
+  {
+   "id": "sc51",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 440.19,
+   "out_seconds": 450.06,
+   "images": [
+    "little-red-hen-storytime/bed_kids_excited.png"
+   ],
+   "animation": "ken-burns",
+   "vignette": true,
+   "backgroundColor": "#2A2030",
+   "particles": "sparkles",
+   "particleColor": "#FFF6D5",
+   "particleCount": 18,
+   "particleIntensity": 0.45,
+   "lightingFrom": "rgba(255,190,120,0.10)",
+   "lightingTo": "transparent"
+  },
+  {
+   "id": "sc52",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 449.56,
+   "out_seconds": 459.7,
+   "images": [
+    "little-red-hen-storytime/bed_mom_camera.png"
+   ],
+   "animation": "static",
+   "vignette": true,
+   "backgroundColor": "#2A2030",
+   "particles": "fireflies",
+   "particleColor": "#FFE082",
+   "particleCount": 18,
+   "particleIntensity": 0.45,
+   "lightingFrom": "rgba(255,190,120,0.10)",
+   "lightingTo": "transparent"
+  },
+  {
+   "id": "sc53_clip",
+   "source": "little-red-hen-storytime/h18.mp4",
+   "in_seconds": 459.2,
+   "out_seconds": 465.582,
+   "transition_in": "fade",
+   "transition_out": "fade",
+   "transition_duration": 0.5,
+   "backgroundColor": "#2A2030"
+  },
+  {
+   "id": "sc53_hold",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 465.082,
+   "out_seconds": 466.53,
+   "images": [
+    "little-red-hen-storytime/h18.png"
+   ],
+   "animation": "zoom-in",
+   "vignette": true,
+   "backgroundColor": "#2A2030",
+   "particles": "sparkles",
+   "particleColor": "#FFF6D5",
+   "particleCount": 18,
+   "particleIntensity": 0.45
+  },
+  {
+   "id": "sc54",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 466.03,
+   "out_seconds": 473.63,
+   "images": [
+    "little-red-hen-storytime/h19.png"
+   ],
+   "animation": "pan-right",
+   "vignette": true,
+   "backgroundColor": "#2A2030",
+   "particles": "petals",
+   "particleColor": "#F8C8DC",
+   "particleCount": 18,
+   "particleIntensity": 0.45
+  },
+  {
+   "id": "sc55",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 473.13,
+   "out_seconds": 485.9,
+   "images": [
+    "little-red-hen-storytime/h20.png"
+   ],
+   "animation": "zoom-in",
+   "vignette": true,
+   "backgroundColor": "#2A2030",
+   "particles": "sparkles",
+   "particleColor": "#FFF6D5",
+   "particleCount": 18,
+   "particleIntensity": 0.45
+  },
+  {
+   "id": "sc56",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 485.4,
+   "out_seconds": 489.98,
+   "images": [
+    "little-red-hen-storytime/bed_kids_excited.png"
+   ],
+   "animation": "static",
+   "vignette": true,
+   "backgroundColor": "#2A2030",
+   "particles": "sparkles",
+   "particleColor": "#FFF6D5",
+   "particleCount": 18,
+   "particleIntensity": 0.45,
+   "lightingFrom": "rgba(255,190,120,0.10)",
+   "lightingTo": "transparent"
+  },
+  {
+   "id": "sc57",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 489.48,
+   "out_seconds": 497.99,
+   "images": [
+    "little-red-hen-storytime/bed_mom_camera.png"
+   ],
+   "animation": "static",
+   "vignette": true,
+   "backgroundColor": "#2A2030",
+   "particles": "fireflies",
+   "particleColor": "#FFE082",
+   "particleCount": 18,
+   "particleIntensity": 0.45,
+   "lightingFrom": "rgba(255,190,120,0.10)",
+   "lightingTo": "transparent"
+  },
+  {
+   "id": "sc58",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 497.49,
+   "out_seconds": 504.49,
+   "images": [
+    "little-red-hen-storytime/h20.png"
+   ],
+   "animation": "zoom-out",
+   "vignette": true,
+   "backgroundColor": "#2A2030",
+   "particles": "sparkles",
+   "particleColor": "#FFF6D5",
+   "particleCount": 18,
+   "particleIntensity": 0.45
+  },
+  {
+   "id": "sc59",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 503.99,
+   "out_seconds": 518.84,
+   "images": [
+    "little-red-hen-storytime/bed_wide.png"
+   ],
+   "animation": "ken-burns",
+   "vignette": true,
+   "backgroundColor": "#2A2030",
+   "particles": "fireflies",
+   "particleColor": "#FFE082",
+   "particleCount": 18,
+   "particleIntensity": 0.45,
+   "lightingFrom": "rgba(255,190,120,0.10)",
+   "lightingTo": "transparent"
+  },
+  {
+   "id": "sc60",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 518.34,
+   "out_seconds": 532.18,
+   "images": [
+    "little-red-hen-storytime/h20.png"
+   ],
+   "animation": "pan-left",
+   "vignette": true,
+   "backgroundColor": "#2A2030",
+   "particles": "sparkles",
+   "particleColor": "#FFF6D5",
+   "particleCount": 18,
+   "particleIntensity": 0.45
+  },
+  {
+   "id": "sc61",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 531.68,
+   "out_seconds": 539.66,
+   "images": [
+    "little-red-hen-storytime/h21.png"
+   ],
+   "animation": "zoom-in",
+   "vignette": true,
+   "backgroundColor": "#2A2030",
+   "particles": "fireflies",
+   "particleColor": "#FFE082",
+   "particleCount": 18,
+   "particleIntensity": 0.45
+  },
+  {
+   "id": "sc62",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 539.16,
+   "out_seconds": 547.91,
+   "images": [
+    "little-red-hen-storytime/h22.png"
+   ],
+   "animation": "zoom-in",
+   "vignette": true,
+   "backgroundColor": "#2A2030"
+  },
+  {
+   "id": "sc63",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 547.41,
+   "out_seconds": 554.41,
+   "images": [
+    "little-red-hen-storytime/h22.png"
+   ],
+   "animation": "zoom-out",
+   "vignette": true,
+   "backgroundColor": "#2A2030"
+  },
+  {
+   "id": "sc64",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 553.91,
+   "out_seconds": 562.56,
+   "images": [
+    "little-red-hen-storytime/bed_kids_excited.png"
+   ],
+   "animation": "ken-burns",
+   "vignette": true,
+   "backgroundColor": "#2A2030",
+   "particles": "sparkles",
+   "particleColor": "#FFF6D5",
+   "particleCount": 18,
+   "particleIntensity": 0.45,
+   "lightingFrom": "rgba(255,190,120,0.10)",
+   "lightingTo": "transparent"
+  },
+  {
+   "id": "sc65",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 562.06,
+   "out_seconds": 570.77,
+   "images": [
+    "little-red-hen-storytime/h23.png"
+   ],
+   "animation": "ken-burns",
+   "vignette": true,
+   "backgroundColor": "#2A2030",
+   "particles": "sparkles",
+   "particleColor": "#FFF6D5",
+   "particleCount": 18,
+   "particleIntensity": 0.45
+  },
+  {
+   "id": "sc66",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 570.27,
+   "out_seconds": 585.69,
+   "images": [
+    "little-red-hen-storytime/h24.png"
+   ],
+   "animation": "zoom-in",
+   "vignette": true,
+   "backgroundColor": "#2A2030",
+   "particles": "fireflies",
+   "particleColor": "#FFE082",
+   "particleCount": 18,
+   "particleIntensity": 0.45
+  },
+  {
+   "id": "sc67",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 585.19,
+   "out_seconds": 595.55,
+   "images": [
+    "little-red-hen-storytime/h24.png"
+   ],
+   "animation": "pan-right",
+   "vignette": true,
+   "backgroundColor": "#2A2030",
+   "particles": "sparkles",
+   "particleColor": "#FFF6D5",
+   "particleCount": 18,
+   "particleIntensity": 0.45
+  },
+  {
+   "id": "sc68_clip",
+   "source": "little-red-hen-storytime/h25.mp4",
+   "in_seconds": 595.05,
+   "out_seconds": 600.256,
+   "transition_in": "fade",
+   "transition_out": "fade",
+   "transition_duration": 0.5,
+   "backgroundColor": "#2A2030"
+  },
+  {
+   "id": "sc68_hold",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 599.756,
+   "out_seconds": 608.53,
+   "images": [
+    "little-red-hen-storytime/h25.png"
+   ],
+   "animation": "zoom-in",
+   "vignette": true,
+   "backgroundColor": "#2A2030",
+   "particles": "sparkles",
+   "particleColor": "#FFF6D5",
+   "particleCount": 18,
+   "particleIntensity": 0.45
+  },
+  {
+   "id": "sc69",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 608.03,
+   "out_seconds": 611.11,
+   "images": [
+    "little-red-hen-storytime/bed_kids_laugh.png"
+   ],
+   "animation": "static",
+   "vignette": true,
+   "backgroundColor": "#2A2030",
+   "particles": "fireflies",
+   "particleColor": "#FFE082",
+   "particleCount": 18,
+   "particleIntensity": 0.45,
+   "lightingFrom": "rgba(255,190,120,0.10)",
+   "lightingTo": "transparent"
+  },
+  {
+   "id": "sc70",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 610.61,
+   "out_seconds": 617.89,
+   "images": [
+    "little-red-hen-storytime/h26.png"
+   ],
+   "animation": "drift-up",
+   "vignette": true,
+   "backgroundColor": "#2A2030",
+   "particles": "light-rays",
+   "particleColor": "#FFF3C4",
+   "particleCount": 18,
+   "particleIntensity": 0.45
+  },
+  {
+   "id": "sc71",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 617.39,
+   "out_seconds": 627.62,
+   "images": [
+    "little-red-hen-storytime/bed_wide.png"
+   ],
+   "animation": "zoom-in",
+   "vignette": true,
+   "backgroundColor": "#2A2030",
+   "particles": "fireflies",
+   "particleColor": "#FFE082",
+   "particleCount": 18,
+   "particleIntensity": 0.45,
+   "lightingFrom": "rgba(255,190,120,0.10)",
+   "lightingTo": "transparent"
+  },
+  {
+   "id": "sc72",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 627.12,
+   "out_seconds": 638.48,
+   "images": [
+    "little-red-hen-storytime/bed_mom_camera.png"
+   ],
+   "animation": "static",
+   "vignette": true,
+   "backgroundColor": "#2A2030",
+   "particles": "fireflies",
+   "particleColor": "#FFE082",
+   "particleCount": 18,
+   "particleIntensity": 0.45,
+   "lightingFrom": "rgba(255,190,120,0.10)",
+   "lightingTo": "transparent"
+  },
+  {
+   "id": "sc73",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 637.98,
+   "out_seconds": 641.31,
+   "images": [
+    "little-red-hen-storytime/bed_wide.png"
+   ],
+   "animation": "static",
+   "vignette": true,
+   "backgroundColor": "#2A2030",
+   "particles": "fireflies",
+   "particleColor": "#FFE082",
+   "particleCount": 18,
+   "particleIntensity": 0.45,
+   "lightingFrom": "rgba(255,190,120,0.10)",
+   "lightingTo": "transparent"
+  },
+  {
+   "id": "sc74",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 640.81,
+   "out_seconds": 647.81,
+   "images": [
+    "little-red-hen-storytime/h25.png"
+   ],
+   "animation": "ken-burns",
+   "vignette": true,
+   "backgroundColor": "#2A2030",
+   "particles": "sparkles",
+   "particleColor": "#FFF6D5",
+   "particleCount": 18,
+   "particleIntensity": 0.45
+  },
+  {
+   "id": "sc75",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 647.31,
+   "out_seconds": 654.56,
+   "images": [
+    "little-red-hen-storytime/bed_kids_excited.png"
+   ],
+   "animation": "ken-burns",
+   "vignette": true,
+   "backgroundColor": "#2A2030",
+   "particles": "sparkles",
+   "particleColor": "#FFF6D5",
+   "particleCount": 18,
+   "particleIntensity": 0.45,
+   "lightingFrom": "rgba(255,190,120,0.10)",
+   "lightingTo": "transparent"
+  },
+  {
+   "id": "sc76",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 654.06,
+   "out_seconds": 665.71,
+   "images": [
+    "little-red-hen-storytime/bed_sleepy.png"
+   ],
+   "animation": "zoom-out",
+   "vignette": true,
+   "backgroundColor": "#2A2030",
+   "particles": "fireflies",
+   "particleColor": "#FFE082",
+   "particleCount": 18,
+   "particleIntensity": 0.45,
+   "lightingFrom": "rgba(255,190,120,0.10)",
+   "lightingTo": "transparent"
+  }
+ ],
+ "overlays": [
+  {
+   "type": "story_title",
+   "in_seconds": 1.0,
+   "out_seconds": 7.0,
+   "text": "The Little Red Hen",
+   "subtitle": "Story Time with Mom"
+  },
+  {
+   "type": "countdown",
+   "in_seconds": 73.774,
+   "out_seconds": 79.274,
+   "text": "What color is the Little Red Hen?",
+   "accentColor": "#F08FA8"
+  },
+  {
+   "type": "countdown",
+   "in_seconds": 122.91,
+   "out_seconds": 129.41,
+   "text": "How many seeds?",
+   "accentColor": "#F08FA8"
+  },
+  {
+   "type": "count_badges",
+   "in_seconds": 122.91,
+   "out_seconds": 129.41,
+   "xs": [
+    0.2161,
+    0.3424,
+    0.5026,
+    0.6667,
+    0.7891
+   ],
+   "y": 0.3414,
+   "startDelaySeconds": 0.8,
+   "intervalSeconds": 0.98
+  },
+  {
+   "type": "countdown",
+   "in_seconds": 193.53,
+   "out_seconds": 199.03,
+   "text": "What did the friends say?",
+   "accentColor": "#F08FA8"
+  },
+  {
+   "type": "countdown",
+   "in_seconds": 227.864,
+   "out_seconds": 233.364,
+   "text": "What did the friends say?",
+   "accentColor": "#F08FA8"
+  },
+  {
+   "type": "countdown",
+   "in_seconds": 269.238,
+   "out_seconds": 275.738,
+   "text": "What do seeds need to grow?",
+   "accentColor": "#F08FA8"
+  },
+  {
+   "type": "countdown",
+   "in_seconds": 309.846,
+   "out_seconds": 315.346,
+   "text": "Then I will do it ...",
+   "accentColor": "#F08FA8"
+  },
+  {
+   "type": "countdown",
+   "in_seconds": 370.964,
+   "out_seconds": 377.464,
+   "text": "What will she make with the flour?",
+   "accentColor": "#F08FA8"
+  },
+  {
+   "type": "countdown",
+   "in_seconds": 396.728,
+   "out_seconds": 402.228,
+   "text": "What did the friends say?",
+   "accentColor": "#F08FA8"
+  },
+  {
+   "type": "countdown",
+   "in_seconds": 434.19,
+   "out_seconds": 440.69,
+   "text": "Who uses the hot oven?",
+   "accentColor": "#F08FA8"
+  },
+  {
+   "type": "countdown",
+   "in_seconds": 497.988,
+   "out_seconds": 504.488,
+   "text": "How does the Little Red Hen feel?",
+   "accentColor": "#F08FA8"
+  },
+  {
+   "type": "countdown",
+   "in_seconds": 547.908,
+   "out_seconds": 554.408,
+   "text": "What could the friends say?",
+   "accentColor": "#F08FA8"
+  },
+  {
+   "type": "countdown",
+   "in_seconds": 641.308,
+   "out_seconds": 647.808,
+   "text": "What was your favorite part?",
+   "accentColor": "#F08FA8"
+  },
+  {
+   "type": "story_title",
+   "in_seconds": 657.06,
+   "out_seconds": 665.4100000000001,
+   "text": "The End",
+   "subtitle": "Sweet dreams! 🌙"
+  }
+ ],
+ "audio": {
+  "narration": {
+   "src": "little-red-hen-storytime/mix.m4a",
+   "volume": 1
+  }
+ }
+}
