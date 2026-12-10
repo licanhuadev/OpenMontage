@@ -1,6 +1,6 @@
 ---
 name: ink-songs
-description: Make a kids' nursery-rhyme / sing-along music video in the hand-drawn Ink Theater stick-figure style, starring the series family (Mom, Lily, Max and Bunny) moving with real motion capture, with a sung song from ACE-Step, rendered with HyperFrames — like "Rain, Rain, Go Away" on the Kids' Bedtime Picture Book Stories channel. Use this whenever the user asks for a kids' song, nursery rhyme, sing-along, toddler song, kids' music video, or "another one like Rain, Rain, Go Away" (e.g. Twinkle Twinkle, Row Your Boat, Wheels on the Bus), including a mobile / YouTube Shorts version of one, even if they don't mention ink, mocap or the characters. Not for narrated bedtime stories (those use the watercolor storytime kit).
+description: Make a kids' nursery-rhyme / sing-along music video in the hand-drawn Ink Theater stick-figure style, starring the series family (Mom, Lily, Max and Bunny) moving with real motion capture, with a sung song from ACE-Step, rendered with HyperFrames — like "Rain, Rain, Go Away" on the Doodle Family Sing-Along channel (@DoodleFamilySingAlong). Use this whenever the user asks for a kids' song, nursery rhyme, sing-along, toddler song, kids' music video, or "another one like Rain, Rain, Go Away" (e.g. Twinkle Twinkle, Row Your Boat, Wheels on the Bus), including a mobile / YouTube Shorts version of one, even if they don't mention ink, mocap or the characters. Not for narrated bedtime stories (those use the watercolor storytime kit).
 ---
 
 # Ink Songs: kids' sing-along videos

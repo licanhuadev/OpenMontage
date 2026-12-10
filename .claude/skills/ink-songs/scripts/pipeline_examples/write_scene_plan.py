@@ -98,7 +98,7 @@ SCENES = [
      "Outro: 'Rain, rain, come again / Water all the flowers then'. Little flowers draw themselves by the puddles. The family waves goodbye to the last cloud, then to the viewer.",
      [ca("mom", "warm", ["wave"]), ca("lily", "warm", ["wave"]), ca("max", "warm", ["wave"])]),
     ("s15_end", P2 + 137, 300, "p2_end", "call_to_action", "wide",
-     "End card. Family stands together under the rainbow. 'The End' writes on; 'Kids' Bedtime Picture Book Stories' fades in. Fade to white.",
+     "End card. Family stands together under the rainbow. 'The End' writes on; 'Doodle Family Sing-Along' fades in. Fade to white.",
      [ca("mom", "content", ["stand"]), ca("lily", "content", ["stand"]), ca("max", "content", ["stand"])]),
 ]
 

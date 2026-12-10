@@ -12,7 +12,7 @@ This creates `projects/<id>/build/` with the engine (`ink-theater.js`, `ink-pupp
 ## Page shell (`index.html`)
 
 - `#root` (1920×1080, or 1080×1920 for Shorts) → `section#scene` with one SVG: a `#boil` filter (`#boilTurb`), a `#winClip` clip path for the window, and the layer groups `#world > #garden, #outside (clipped), #room, #cast, #fx`. Everything in `#world` is in world coordinates; the camera transforms `#world`.
-- HTML caption divs over the SVG (webfonts don't apply to SVG text in HyperFrames): `#title`, `#sub`, `#lyrics` (container), `#theend`, `#channel` ("Kids' Bedtime Picture Book Stories"), `#fade`.
+- HTML caption divs over the SVG (webfonts don't apply to SVG text in HyperFrames): `#title`, `#sub`, `#lyrics` (container), `#theend`, `#channel` ("Doodle Family Sing-Along"), `#fade`.
 - `<audio id="el-song" … data-track-index="10">` at the root. Extra audio (spoken lines) gets its own root-level `<audio>` on track 11+.
 - Ends with `window.__timelines["main"] = window.buildFilm();`.
 
