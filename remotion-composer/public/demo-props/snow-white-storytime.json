@@ -1,0 +1,1621 @@
+{
+ "cuts": [
+  {
+   "id": "sc01",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 0,
+   "out_seconds": 10.35,
+   "images": [
+    "snow-white-storytime/bed_wide.png"
+   ],
+   "animation": "zoom-in",
+   "vignette": true,
+   "backgroundColor": "#2A2030",
+   "particles": "fireflies",
+   "particleColor": "#FFE082",
+   "particleCount": 18,
+   "particleIntensity": 0.45,
+   "lightingFrom": "rgba(255,190,120,0.10)",
+   "lightingTo": "transparent"
+  },
+  {
+   "id": "sc02",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 9.85,
+   "out_seconds": 30.28,
+   "images": [
+    "snow-white-storytime/bed_mom_camera.png"
+   ],
+   "animation": "static",
+   "vignette": true,
+   "backgroundColor": "#2A2030",
+   "particles": "fireflies",
+   "particleColor": "#FFE082",
+   "particleCount": 18,
+   "particleIntensity": 0.45,
+   "lightingFrom": "rgba(255,190,120,0.10)",
+   "lightingTo": "transparent"
+  },
+  {
+   "id": "sc03",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 29.78,
+   "out_seconds": 36.77,
+   "images": [
+    "snow-white-storytime/bed_kids_excited.png"
+   ],
+   "animation": "ken-burns",
+   "vignette": true,
+   "backgroundColor": "#2A2030",
+   "particles": "sparkles",
+   "particleColor": "#FFF6D5",
+   "particleCount": 18,
+   "particleIntensity": 0.45,
+   "lightingFrom": "rgba(255,190,120,0.10)",
+   "lightingTo": "transparent"
+  },
+  {
+   "id": "sc04",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 36.27,
+   "out_seconds": 44.39,
+   "images": [
+    "snow-white-storytime/s01.png"
+   ],
+   "animation": "drift-down",
+   "vignette": true,
+   "backgroundColor": "#2A2030",
+   "particles": "mist",
+   "particleColor": "#FFFFFF",
+   "particleCount": 18,
+   "particleIntensity": 0.45
+  },
+  {
+   "id": "sc05",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 43.89,
+   "out_seconds": 51.13,
+   "images": [
+    "snow-white-storytime/s02.png"
+   ],
+   "animation": "pan-right",
+   "vignette": true,
+   "backgroundColor": "#2A2030",
+   "particles": "mist",
+   "particleColor": "#FFFFFF",
+   "particleCount": 18,
+   "particleIntensity": 0.45
+  },
+  {
+   "id": "sc06",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 50.63,
+   "out_seconds": 63.82,
+   "images": [
+    "snow-white-storytime/s03.png"
+   ],
+   "animation": "zoom-in",
+   "vignette": true,
+   "backgroundColor": "#2A2030",
+   "particles": "sparkles",
+   "particleColor": "#FFF6D5",
+   "particleCount": 18,
+   "particleIntensity": 0.45
+  },
+  {
+   "id": "sc07",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 63.32,
+   "out_seconds": 68.71,
+   "images": [
+    "snow-white-storytime/bed_mom_camera.png"
+   ],
+   "animation": "static",
+   "vignette": true,
+   "backgroundColor": "#2A2030",
+   "particles": "fireflies",
+   "particleColor": "#FFE082",
+   "particleCount": 18,
+   "particleIntensity": 0.45,
+   "lightingFrom": "rgba(255,190,120,0.10)",
+   "lightingTo": "transparent"
+  },
+  {
+   "id": "sc08",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 68.21,
+   "out_seconds": 74.21,
+   "images": [
+    "snow-white-storytime/s01.png"
+   ],
+   "animation": "zoom-out",
+   "vignette": true,
+   "backgroundColor": "#2A2030",
+   "particles": "mist",
+   "particleColor": "#FFFFFF",
+   "particleCount": 18,
+   "particleIntensity": 0.45
+  },
+  {
+   "id": "sc09",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 73.71,
+   "out_seconds": 79.57,
+   "images": [
+    "snow-white-storytime/bed_kids_excited.png"
+   ],
+   "animation": "ken-burns",
+   "vignette": true,
+   "backgroundColor": "#2A2030",
+   "particles": "sparkles",
+   "particleColor": "#FFF6D5",
+   "particleCount": 18,
+   "particleIntensity": 0.45,
+   "lightingFrom": "rgba(255,190,120,0.10)",
+   "lightingTo": "transparent"
+  },
+  {
+   "id": "sc10",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 79.07,
+   "out_seconds": 90.12,
+   "images": [
+    "snow-white-storytime/s04.png"
+   ],
+   "animation": "zoom-in",
+   "vignette": true,
+   "backgroundColor": "#2A2030",
+   "particles": "sparkles",
+   "particleColor": "#FFF6D5",
+   "particleCount": 18,
+   "particleIntensity": 0.45
+  },
+  {
+   "id": "sc11",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 89.62,
+   "out_seconds": 99.33,
+   "images": [
+    "snow-white-storytime/s05.png"
+   ],
+   "animation": "pan-left",
+   "vignette": true,
+   "backgroundColor": "#2A2030",
+   "particles": "light-rays",
+   "particleColor": "#FFF3C4",
+   "particleCount": 18,
+   "particleIntensity": 0.45
+  },
+  {
+   "id": "sc12",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 98.83,
+   "out_seconds": 110.24,
+   "images": [
+    "snow-white-storytime/s06.png"
+   ],
+   "animation": "zoom-in",
+   "vignette": true,
+   "backgroundColor": "#2A2030",
+   "particles": "sparkles",
+   "particleColor": "#FFF6D5",
+   "particleCount": 18,
+   "particleIntensity": 0.45
+  },
+  {
+   "id": "sc13",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 109.74,
+   "out_seconds": 114.13,
+   "images": [
+    "snow-white-storytime/bed_mom_camera.png"
+   ],
+   "animation": "static",
+   "vignette": true,
+   "backgroundColor": "#2A2030",
+   "particles": "fireflies",
+   "particleColor": "#FFE082",
+   "particleCount": 18,
+   "particleIntensity": 0.45,
+   "lightingFrom": "rgba(255,190,120,0.10)",
+   "lightingTo": "transparent"
+  },
+  {
+   "id": "sc14",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 113.63,
+   "out_seconds": 119.63,
+   "images": [
+    "snow-white-storytime/s06.png"
+   ],
+   "animation": "zoom-out",
+   "vignette": true,
+   "backgroundColor": "#2A2030",
+   "particles": "sparkles",
+   "particleColor": "#FFF6D5",
+   "particleCount": 18,
+   "particleIntensity": 0.45
+  },
+  {
+   "id": "sc15",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 119.13,
+   "out_seconds": 127.15,
+   "images": [
+    "snow-white-storytime/bed_kids_excited.png"
+   ],
+   "animation": "ken-burns",
+   "vignette": true,
+   "backgroundColor": "#2A2030",
+   "particles": "sparkles",
+   "particleColor": "#FFF6D5",
+   "particleCount": 18,
+   "particleIntensity": 0.45,
+   "lightingFrom": "rgba(255,190,120,0.10)",
+   "lightingTo": "transparent"
+  },
+  {
+   "id": "sc16",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 126.65,
+   "out_seconds": 137.74,
+   "images": [
+    "snow-white-storytime/s05.png"
+   ],
+   "animation": "drift-up",
+   "vignette": true,
+   "backgroundColor": "#2A2030",
+   "particles": "light-rays",
+   "particleColor": "#FFF3C4",
+   "particleCount": 18,
+   "particleIntensity": 0.45
+  },
+  {
+   "id": "sc17",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 137.24,
+   "out_seconds": 148.92,
+   "images": [
+    "snow-white-storytime/s07.png"
+   ],
+   "animation": "pan-right",
+   "vignette": true,
+   "backgroundColor": "#2A2030",
+   "particles": "petals",
+   "particleColor": "#F8C8DC",
+   "particleCount": 18,
+   "particleIntensity": 0.45
+  },
+  {
+   "id": "sc18",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 148.42,
+   "out_seconds": 159.79,
+   "images": [
+    "snow-white-storytime/s08.png"
+   ],
+   "animation": "zoom-in",
+   "vignette": true,
+   "backgroundColor": "#2A2030",
+   "particles": "sparkles",
+   "particleColor": "#FFF6D5",
+   "particleCount": 18,
+   "particleIntensity": 0.45
+  },
+  {
+   "id": "sc19",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 159.29,
+   "out_seconds": 164.58,
+   "images": [
+    "snow-white-storytime/bed_kids_worried.png"
+   ],
+   "animation": "static",
+   "vignette": true,
+   "backgroundColor": "#2A2030",
+   "particles": "fireflies",
+   "particleColor": "#FFE082",
+   "particleCount": 18,
+   "particleIntensity": 0.45,
+   "lightingFrom": "rgba(255,190,120,0.10)",
+   "lightingTo": "transparent"
+  },
+  {
+   "id": "sc20",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 164.08,
+   "out_seconds": 178.54,
+   "images": [
+    "snow-white-storytime/s09.png"
+   ],
+   "animation": "pan-left",
+   "vignette": true,
+   "backgroundColor": "#2A2030",
+   "particles": "mist",
+   "particleColor": "#FFFFFF",
+   "particleCount": 18,
+   "particleIntensity": 0.45
+  },
+  {
+   "id": "sc21",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 178.04,
+   "out_seconds": 189.34,
+   "images": [
+    "snow-white-storytime/s10.png"
+   ],
+   "animation": "pan-right",
+   "vignette": true,
+   "backgroundColor": "#2A2030",
+   "particles": "mist",
+   "particleColor": "#FFFFFF",
+   "particleCount": 18,
+   "particleIntensity": 0.45
+  },
+  {
+   "id": "sc22",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 188.84,
+   "out_seconds": 194.84,
+   "images": [
+    "snow-white-storytime/s10.png"
+   ],
+   "animation": "zoom-out",
+   "vignette": true,
+   "backgroundColor": "#2A2030",
+   "particles": "mist",
+   "particleColor": "#FFFFFF",
+   "particleCount": 18,
+   "particleIntensity": 0.45
+  },
+  {
+   "id": "sc23",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 194.34,
+   "out_seconds": 201.38,
+   "images": [
+    "snow-white-storytime/bed_wide.png"
+   ],
+   "animation": "ken-burns",
+   "vignette": true,
+   "backgroundColor": "#2A2030",
+   "particles": "fireflies",
+   "particleColor": "#FFE082",
+   "particleCount": 18,
+   "particleIntensity": 0.45,
+   "lightingFrom": "rgba(255,190,120,0.10)",
+   "lightingTo": "transparent"
+  },
+  {
+   "id": "sc24",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 200.88,
+   "out_seconds": 213.24,
+   "images": [
+    "snow-white-storytime/s11.png"
+   ],
+   "animation": "zoom-in",
+   "vignette": true,
+   "backgroundColor": "#2A2030",
+   "particles": "light-rays",
+   "particleColor": "#FFF3C4",
+   "particleCount": 18,
+   "particleIntensity": 0.45
+  },
+  {
+   "id": "sc25",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 212.74,
+   "out_seconds": 220.68,
+   "images": [
+    "snow-white-storytime/s12.png"
+   ],
+   "animation": "zoom-in",
+   "vignette": true,
+   "backgroundColor": "#2A2030",
+   "particles": "mist",
+   "particleColor": "#FFFFFF",
+   "particleCount": 18,
+   "particleIntensity": 0.45
+  },
+  {
+   "id": "sc26",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 220.18,
+   "out_seconds": 231.54,
+   "images": [
+    "snow-white-storytime/s13.png"
+   ],
+   "animation": "pan-right",
+   "vignette": true,
+   "backgroundColor": "#2A2030",
+   "particles": "fireflies",
+   "particleColor": "#FFE082",
+   "particleCount": 18,
+   "particleIntensity": 0.45
+  },
+  {
+   "id": "sc27",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 231.04,
+   "out_seconds": 236.72,
+   "images": [
+    "snow-white-storytime/bed_mom_camera.png"
+   ],
+   "animation": "static",
+   "vignette": true,
+   "backgroundColor": "#2A2030",
+   "particles": "fireflies",
+   "particleColor": "#FFE082",
+   "particleCount": 18,
+   "particleIntensity": 0.45,
+   "lightingFrom": "rgba(255,190,120,0.10)",
+   "lightingTo": "transparent"
+  },
+  {
+   "id": "sc28",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 236.22,
+   "out_seconds": 245.22,
+   "images": [
+    "snow-white-storytime/s14.png"
+   ],
+   "animation": "static",
+   "vignette": true,
+   "backgroundColor": "#2A2030",
+   "particles": "fireflies",
+   "particleColor": "#FFE082",
+   "particleCount": 18,
+   "particleIntensity": 0.45
+  },
+  {
+   "id": "sc29",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 244.72,
+   "out_seconds": 253.78,
+   "images": [
+    "snow-white-storytime/bed_kids_excited.png"
+   ],
+   "animation": "ken-burns",
+   "vignette": true,
+   "backgroundColor": "#2A2030",
+   "particles": "sparkles",
+   "particleColor": "#FFF6D5",
+   "particleCount": 18,
+   "particleIntensity": 0.45,
+   "lightingFrom": "rgba(255,190,120,0.10)",
+   "lightingTo": "transparent"
+  },
+  {
+   "id": "sc30",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 253.28,
+   "out_seconds": 263.9,
+   "images": [
+    "snow-white-storytime/s15.png"
+   ],
+   "animation": "drift-down",
+   "vignette": true,
+   "backgroundColor": "#2A2030",
+   "particles": "fireflies",
+   "particleColor": "#FFE082",
+   "particleCount": 18,
+   "particleIntensity": 0.45
+  },
+  {
+   "id": "sc31",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 263.4,
+   "out_seconds": 269.4,
+   "images": [
+    "snow-white-storytime/s12.png"
+   ],
+   "animation": "zoom-out",
+   "vignette": true,
+   "backgroundColor": "#2A2030",
+   "particles": "mist",
+   "particleColor": "#FFFFFF",
+   "particleCount": 18,
+   "particleIntensity": 0.45
+  },
+  {
+   "id": "sc32",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 268.9,
+   "out_seconds": 277.41,
+   "images": [
+    "snow-white-storytime/bed_wide.png"
+   ],
+   "animation": "static",
+   "vignette": true,
+   "backgroundColor": "#2A2030",
+   "particles": "fireflies",
+   "particleColor": "#FFE082",
+   "particleCount": 18,
+   "particleIntensity": 0.45,
+   "lightingFrom": "rgba(255,190,120,0.10)",
+   "lightingTo": "transparent"
+  },
+  {
+   "id": "sc33_clip",
+   "source": "snow-white-storytime/s16.mp4",
+   "in_seconds": 276.91,
+   "out_seconds": 282.41,
+   "transition_in": "fade",
+   "transition_out": "fade",
+   "transition_duration": 0.5,
+   "backgroundColor": "#2A2030"
+  },
+  {
+   "id": "sc33_hold",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 281.91,
+   "out_seconds": 289.55,
+   "images": [
+    "snow-white-storytime/s16.png"
+   ],
+   "animation": "zoom-in",
+   "vignette": true,
+   "backgroundColor": "#2A2030",
+   "particles": "sparkles",
+   "particleColor": "#FFF6D5",
+   "particleCount": 18,
+   "particleIntensity": 0.45
+  },
+  {
+   "id": "sc34",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 289.05,
+   "out_seconds": 296.48,
+   "images": [
+    "snow-white-storytime/s17.png"
+   ],
+   "animation": "pan-right",
+   "vignette": true,
+   "backgroundColor": "#2A2030",
+   "particles": "sparkles",
+   "particleColor": "#FFF6D5",
+   "particleCount": 18,
+   "particleIntensity": 0.45
+  },
+  {
+   "id": "sc35",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 295.98,
+   "out_seconds": 300.72,
+   "images": [
+    "snow-white-storytime/bed_kids_excited.png"
+   ],
+   "animation": "static",
+   "vignette": true,
+   "backgroundColor": "#2A2030",
+   "particles": "sparkles",
+   "particleColor": "#FFF6D5",
+   "particleCount": 18,
+   "particleIntensity": 0.45,
+   "lightingFrom": "rgba(255,190,120,0.10)",
+   "lightingTo": "transparent"
+  },
+  {
+   "id": "sc36",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 300.22,
+   "out_seconds": 307.7,
+   "images": [
+    "snow-white-storytime/s18.png"
+   ],
+   "animation": "zoom-in",
+   "vignette": true,
+   "backgroundColor": "#2A2030",
+   "particles": "fireflies",
+   "particleColor": "#FFE082",
+   "particleCount": 18,
+   "particleIntensity": 0.45
+  },
+  {
+   "id": "sc37",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 307.2,
+   "out_seconds": 319.41,
+   "images": [
+    "snow-white-storytime/s19.png"
+   ],
+   "animation": "ken-burns",
+   "vignette": true,
+   "backgroundColor": "#2A2030",
+   "particles": "fireflies",
+   "particleColor": "#FFE082",
+   "particleCount": 18,
+   "particleIntensity": 0.45
+  },
+  {
+   "id": "sc38",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 318.91,
+   "out_seconds": 328.83,
+   "images": [
+    "snow-white-storytime/s20.png"
+   ],
+   "animation": "pan-left",
+   "vignette": true,
+   "backgroundColor": "#2A2030",
+   "particles": "petals",
+   "particleColor": "#F8C8DC",
+   "particleCount": 18,
+   "particleIntensity": 0.45
+  },
+  {
+   "id": "sc39",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 328.33,
+   "out_seconds": 338.97,
+   "images": [
+    "snow-white-storytime/s21.png"
+   ],
+   "animation": "zoom-in",
+   "vignette": true,
+   "backgroundColor": "#2A2030",
+   "particles": "petals",
+   "particleColor": "#F8C8DC",
+   "particleCount": 18,
+   "particleIntensity": 0.45
+  },
+  {
+   "id": "sc40",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 338.47,
+   "out_seconds": 344.61,
+   "images": [
+    "snow-white-storytime/bed_mom_camera.png"
+   ],
+   "animation": "static",
+   "vignette": true,
+   "backgroundColor": "#2A2030",
+   "particles": "fireflies",
+   "particleColor": "#FFE082",
+   "particleCount": 18,
+   "particleIntensity": 0.45,
+   "lightingFrom": "rgba(255,190,120,0.10)",
+   "lightingTo": "transparent"
+  },
+  {
+   "id": "sc41",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 344.11,
+   "out_seconds": 350.11,
+   "images": [
+    "snow-white-storytime/s21.png"
+   ],
+   "animation": "zoom-out",
+   "vignette": true,
+   "backgroundColor": "#2A2030",
+   "particles": "petals",
+   "particleColor": "#F8C8DC",
+   "particleCount": 18,
+   "particleIntensity": 0.45
+  },
+  {
+   "id": "sc42",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 349.61,
+   "out_seconds": 357.32,
+   "images": [
+    "snow-white-storytime/bed_kids_excited.png"
+   ],
+   "animation": "ken-burns",
+   "vignette": true,
+   "backgroundColor": "#2A2030",
+   "particles": "sparkles",
+   "particleColor": "#FFF6D5",
+   "particleCount": 18,
+   "particleIntensity": 0.45,
+   "lightingFrom": "rgba(255,190,120,0.10)",
+   "lightingTo": "transparent"
+  },
+  {
+   "id": "sc43",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 356.82,
+   "out_seconds": 363.59,
+   "images": [
+    "snow-white-storytime/bed_wide.png"
+   ],
+   "animation": "static",
+   "vignette": true,
+   "backgroundColor": "#2A2030",
+   "particles": "fireflies",
+   "particleColor": "#FFE082",
+   "particleCount": 18,
+   "particleIntensity": 0.45,
+   "lightingFrom": "rgba(255,190,120,0.10)",
+   "lightingTo": "transparent"
+  },
+  {
+   "id": "sc44",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 363.09,
+   "out_seconds": 374.05,
+   "images": [
+    "snow-white-storytime/s22.png"
+   ],
+   "animation": "zoom-in",
+   "vignette": true,
+   "backgroundColor": "#2A2030",
+   "particles": "sparkles",
+   "particleColor": "#FFF6D5",
+   "particleCount": 18,
+   "particleIntensity": 0.45
+  },
+  {
+   "id": "sc45",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 373.55,
+   "out_seconds": 383.72,
+   "images": [
+    "snow-white-storytime/s23.png"
+   ],
+   "animation": "pan-right",
+   "vignette": true,
+   "backgroundColor": "#2A2030",
+   "particles": "sparkles",
+   "particleColor": "#FFF6D5",
+   "particleCount": 18,
+   "particleIntensity": 0.45
+  },
+  {
+   "id": "sc46",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 383.22,
+   "out_seconds": 388.58,
+   "images": [
+    "snow-white-storytime/bed_kids_excited.png"
+   ],
+   "animation": "static",
+   "vignette": true,
+   "backgroundColor": "#2A2030",
+   "particles": "sparkles",
+   "particleColor": "#FFF6D5",
+   "particleCount": 18,
+   "particleIntensity": 0.45,
+   "lightingFrom": "rgba(255,190,120,0.10)",
+   "lightingTo": "transparent"
+  },
+  {
+   "id": "sc47",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 388.08,
+   "out_seconds": 398.73,
+   "images": [
+    "snow-white-storytime/s24.png"
+   ],
+   "animation": "zoom-in",
+   "vignette": true,
+   "backgroundColor": "#2A2030",
+   "particles": "petals",
+   "particleColor": "#F8C8DC",
+   "particleCount": 18,
+   "particleIntensity": 0.45
+  },
+  {
+   "id": "sc48",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 398.23,
+   "out_seconds": 413.12,
+   "images": [
+    "snow-white-storytime/s25.png"
+   ],
+   "animation": "drift-down",
+   "vignette": true,
+   "backgroundColor": "#2A2030",
+   "particles": "petals",
+   "particleColor": "#F8C8DC",
+   "particleCount": 18,
+   "particleIntensity": 0.45
+  },
+  {
+   "id": "sc49",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 412.62,
+   "out_seconds": 426.96,
+   "images": [
+    "snow-white-storytime/s26.png"
+   ],
+   "animation": "ken-burns",
+   "vignette": true,
+   "backgroundColor": "#2A2030",
+   "particles": "light-rays",
+   "particleColor": "#FFF3C4",
+   "particleCount": 18,
+   "particleIntensity": 0.45
+  },
+  {
+   "id": "sc50",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 426.46,
+   "out_seconds": 439.6,
+   "images": [
+    "snow-white-storytime/s27.png"
+   ],
+   "animation": "zoom-in",
+   "vignette": true,
+   "backgroundColor": "#2A2030",
+   "particles": "sparkles",
+   "particleColor": "#FFF6D5",
+   "particleCount": 18,
+   "particleIntensity": 0.45
+  },
+  {
+   "id": "sc51",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 439.1,
+   "out_seconds": 448.4,
+   "images": [
+    "snow-white-storytime/s28.png"
+   ],
+   "animation": "drift-down",
+   "vignette": true,
+   "backgroundColor": "#2A2030",
+   "particles": "fireflies",
+   "particleColor": "#FFE082",
+   "particleCount": 18,
+   "particleIntensity": 0.45
+  },
+  {
+   "id": "sc52",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 447.9,
+   "out_seconds": 455.35,
+   "images": [
+    "snow-white-storytime/s29.png"
+   ],
+   "animation": "ken-burns",
+   "vignette": true,
+   "backgroundColor": "#2A2030",
+   "particles": "light-rays",
+   "particleColor": "#FFF3C4",
+   "particleCount": 18,
+   "particleIntensity": 0.45
+  },
+  {
+   "id": "sc53_clip",
+   "source": "snow-white-storytime/s30.mp4",
+   "in_seconds": 454.85,
+   "out_seconds": 461.232,
+   "transition_in": "fade",
+   "transition_out": "fade",
+   "transition_duration": 0.5,
+   "backgroundColor": "#2A2030"
+  },
+  {
+   "id": "sc53_hold",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 460.732,
+   "out_seconds": 463.1,
+   "images": [
+    "snow-white-storytime/s30.png"
+   ],
+   "animation": "zoom-in",
+   "vignette": true,
+   "backgroundColor": "#2A2030",
+   "particles": "sparkles",
+   "particleColor": "#FFF6D5",
+   "particleCount": 18,
+   "particleIntensity": 0.45
+  },
+  {
+   "id": "sc54",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 462.6,
+   "out_seconds": 468.6,
+   "images": [
+    "snow-white-storytime/s30.png"
+   ],
+   "animation": "zoom-out",
+   "vignette": true,
+   "backgroundColor": "#2A2030"
+  },
+  {
+   "id": "sc55",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 468.1,
+   "out_seconds": 476.4,
+   "images": [
+    "snow-white-storytime/bed_kids_excited.png"
+   ],
+   "animation": "ken-burns",
+   "vignette": true,
+   "backgroundColor": "#2A2030",
+   "particles": "sparkles",
+   "particleColor": "#FFF6D5",
+   "particleCount": 18,
+   "particleIntensity": 0.45,
+   "lightingFrom": "rgba(255,190,120,0.10)",
+   "lightingTo": "transparent"
+  },
+  {
+   "id": "sc56",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 475.9,
+   "out_seconds": 488.33,
+   "images": [
+    "snow-white-storytime/s31.png"
+   ],
+   "animation": "zoom-in",
+   "vignette": true,
+   "backgroundColor": "#2A2030",
+   "particles": "sparkles",
+   "particleColor": "#FFF6D5",
+   "particleCount": 18,
+   "particleIntensity": 0.45
+  },
+  {
+   "id": "sc57",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 487.83,
+   "out_seconds": 493.83,
+   "images": [
+    "snow-white-storytime/s32.png"
+   ],
+   "animation": "static",
+   "vignette": true,
+   "backgroundColor": "#2A2030",
+   "particles": "sparkles",
+   "particleColor": "#FFF6D5",
+   "particleCount": 18,
+   "particleIntensity": 0.45
+  },
+  {
+   "id": "sc58",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 493.33,
+   "out_seconds": 499.86,
+   "images": [
+    "snow-white-storytime/bed_kids_excited.png"
+   ],
+   "animation": "ken-burns",
+   "vignette": true,
+   "backgroundColor": "#2A2030",
+   "particles": "sparkles",
+   "particleColor": "#FFF6D5",
+   "particleCount": 18,
+   "particleIntensity": 0.45,
+   "lightingFrom": "rgba(255,190,120,0.10)",
+   "lightingTo": "transparent"
+  },
+  {
+   "id": "sc59",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 499.36,
+   "out_seconds": 510.18,
+   "images": [
+    "snow-white-storytime/s31.png"
+   ],
+   "animation": "pan-left",
+   "vignette": true,
+   "backgroundColor": "#2A2030",
+   "particles": "sparkles",
+   "particleColor": "#FFF6D5",
+   "particleCount": 18,
+   "particleIntensity": 0.45
+  },
+  {
+   "id": "sc60",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 509.68,
+   "out_seconds": 519.41,
+   "images": [
+    "snow-white-storytime/s33.png"
+   ],
+   "animation": "drift-down",
+   "vignette": true,
+   "backgroundColor": "#2A2030",
+   "particles": "petals",
+   "particleColor": "#F8C8DC",
+   "particleCount": 18,
+   "particleIntensity": 0.45
+  },
+  {
+   "id": "sc61",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 518.91,
+   "out_seconds": 522.12,
+   "images": [
+    "snow-white-storytime/bed_kids_worried.png"
+   ],
+   "animation": "static",
+   "vignette": true,
+   "backgroundColor": "#2A2030",
+   "particles": "fireflies",
+   "particleColor": "#FFE082",
+   "particleCount": 18,
+   "particleIntensity": 0.45,
+   "lightingFrom": "rgba(255,190,120,0.10)",
+   "lightingTo": "transparent"
+  },
+  {
+   "id": "sc62",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 521.62,
+   "out_seconds": 541.93,
+   "images": [
+    "snow-white-storytime/s34.png"
+   ],
+   "animation": "zoom-out",
+   "vignette": true,
+   "backgroundColor": "#2A2030",
+   "particles": "mist",
+   "particleColor": "#FFFFFF",
+   "particleCount": 18,
+   "particleIntensity": 0.45
+  },
+  {
+   "id": "sc63",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 541.43,
+   "out_seconds": 553.06,
+   "images": [
+    "snow-white-storytime/s35.png"
+   ],
+   "animation": "pan-right",
+   "vignette": true,
+   "backgroundColor": "#2A2030",
+   "particles": "mist",
+   "particleColor": "#FFFFFF",
+   "particleCount": 18,
+   "particleIntensity": 0.45
+  },
+  {
+   "id": "sc64",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 552.56,
+   "out_seconds": 562.1,
+   "images": [
+    "snow-white-storytime/s36.png"
+   ],
+   "animation": "drift-up",
+   "vignette": true,
+   "backgroundColor": "#2A2030",
+   "particles": "petals",
+   "particleColor": "#F8C8DC",
+   "particleCount": 18,
+   "particleIntensity": 0.45
+  },
+  {
+   "id": "sc65",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 561.6,
+   "out_seconds": 572.22,
+   "images": [
+    "snow-white-storytime/s37.png"
+   ],
+   "animation": "pan-left",
+   "vignette": true,
+   "backgroundColor": "#2A2030",
+   "particles": "light-rays",
+   "particleColor": "#FFF3C4",
+   "particleCount": 18,
+   "particleIntensity": 0.45
+  },
+  {
+   "id": "sc66",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 571.72,
+   "out_seconds": 579.56,
+   "images": [
+    "snow-white-storytime/s38.png"
+   ],
+   "animation": "zoom-in",
+   "vignette": true,
+   "backgroundColor": "#2A2030",
+   "particles": "petals",
+   "particleColor": "#F8C8DC",
+   "particleCount": 18,
+   "particleIntensity": 0.45
+  },
+  {
+   "id": "sc67",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 579.06,
+   "out_seconds": 585.06,
+   "images": [
+    "snow-white-storytime/s38.png"
+   ],
+   "animation": "zoom-out",
+   "vignette": true,
+   "backgroundColor": "#2A2030",
+   "particles": "petals",
+   "particleColor": "#F8C8DC",
+   "particleCount": 18,
+   "particleIntensity": 0.45
+  },
+  {
+   "id": "sc68",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 584.56,
+   "out_seconds": 590.33,
+   "images": [
+    "snow-white-storytime/bed_kids_excited.png"
+   ],
+   "animation": "ken-burns",
+   "vignette": true,
+   "backgroundColor": "#2A2030",
+   "particles": "sparkles",
+   "particleColor": "#FFF6D5",
+   "particleCount": 18,
+   "particleIntensity": 0.45,
+   "lightingFrom": "rgba(255,190,120,0.10)",
+   "lightingTo": "transparent"
+  },
+  {
+   "id": "sc69",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 589.83,
+   "out_seconds": 595.07,
+   "images": [
+    "snow-white-storytime/s38b.png"
+   ],
+   "animation": "zoom-in",
+   "vignette": true,
+   "backgroundColor": "#2A2030",
+   "particles": "sparkles",
+   "particleColor": "#FFF6D5",
+   "particleCount": 18,
+   "particleIntensity": 0.45
+  },
+  {
+   "id": "sc70_clip",
+   "source": "snow-white-storytime/s39.mp4",
+   "in_seconds": 594.57,
+   "out_seconds": 600.952,
+   "transition_in": "fade",
+   "transition_out": "fade",
+   "transition_duration": 0.5,
+   "backgroundColor": "#2A2030"
+  },
+  {
+   "id": "sc70_hold",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 600.452,
+   "out_seconds": 606.46,
+   "images": [
+    "snow-white-storytime/s39.png"
+   ],
+   "animation": "zoom-in",
+   "vignette": true,
+   "backgroundColor": "#2A2030",
+   "particles": "sparkles",
+   "particleColor": "#FFF6D5",
+   "particleCount": 18,
+   "particleIntensity": 0.45
+  },
+  {
+   "id": "sc71",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 605.96,
+   "out_seconds": 617.61,
+   "images": [
+    "snow-white-storytime/s40.png"
+   ],
+   "animation": "pan-right",
+   "vignette": true,
+   "backgroundColor": "#2A2030",
+   "particles": "mist",
+   "particleColor": "#FFFFFF",
+   "particleCount": 18,
+   "particleIntensity": 0.45
+  },
+  {
+   "id": "sc72_clip",
+   "source": "snow-white-storytime/s41.mp4",
+   "in_seconds": 617.11,
+   "out_seconds": 623.492,
+   "transition_in": "fade",
+   "transition_out": "fade",
+   "transition_duration": 0.5,
+   "backgroundColor": "#2A2030"
+  },
+  {
+   "id": "sc72_hold",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 622.992,
+   "out_seconds": 631.19,
+   "images": [
+    "snow-white-storytime/s41.png"
+   ],
+   "animation": "zoom-in",
+   "vignette": true,
+   "backgroundColor": "#2A2030",
+   "particles": "sparkles",
+   "particleColor": "#FFF6D5",
+   "particleCount": 18,
+   "particleIntensity": 0.45
+  },
+  {
+   "id": "sc73",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 630.69,
+   "out_seconds": 634.4,
+   "images": [
+    "snow-white-storytime/bed_mom_camera.png"
+   ],
+   "animation": "static",
+   "vignette": true,
+   "backgroundColor": "#2A2030",
+   "particles": "fireflies",
+   "particleColor": "#FFE082",
+   "particleCount": 18,
+   "particleIntensity": 0.45,
+   "lightingFrom": "rgba(255,190,120,0.10)",
+   "lightingTo": "transparent"
+  },
+  {
+   "id": "sc74",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 633.9,
+   "out_seconds": 640.9,
+   "images": [
+    "snow-white-storytime/s41.png"
+   ],
+   "animation": "zoom-out",
+   "vignette": true,
+   "backgroundColor": "#2A2030",
+   "particles": "sparkles",
+   "particleColor": "#FFF6D5",
+   "particleCount": 18,
+   "particleIntensity": 0.45
+  },
+  {
+   "id": "sc75",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 640.4,
+   "out_seconds": 648.62,
+   "images": [
+    "snow-white-storytime/bed_kids_excited.png"
+   ],
+   "animation": "ken-burns",
+   "vignette": true,
+   "backgroundColor": "#2A2030",
+   "particles": "sparkles",
+   "particleColor": "#FFF6D5",
+   "particleCount": 18,
+   "particleIntensity": 0.45,
+   "lightingFrom": "rgba(255,190,120,0.10)",
+   "lightingTo": "transparent"
+  },
+  {
+   "id": "sc76",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 648.12,
+   "out_seconds": 655.9,
+   "images": [
+    "snow-white-storytime/s42.png"
+   ],
+   "animation": "drift-up",
+   "vignette": true,
+   "backgroundColor": "#2A2030",
+   "particles": "light-rays",
+   "particleColor": "#FFF3C4",
+   "particleCount": 18,
+   "particleIntensity": 0.45
+  },
+  {
+   "id": "sc77",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 655.4,
+   "out_seconds": 666.87,
+   "images": [
+    "snow-white-storytime/bed_wide.png"
+   ],
+   "animation": "zoom-in",
+   "vignette": true,
+   "backgroundColor": "#2A2030",
+   "particles": "fireflies",
+   "particleColor": "#FFE082",
+   "particleCount": 18,
+   "particleIntensity": 0.45,
+   "lightingFrom": "rgba(255,190,120,0.10)",
+   "lightingTo": "transparent"
+  },
+  {
+   "id": "sc78",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 666.37,
+   "out_seconds": 678.31,
+   "images": [
+    "snow-white-storytime/bed_mom_camera.png"
+   ],
+   "animation": "static",
+   "vignette": true,
+   "backgroundColor": "#2A2030",
+   "particles": "fireflies",
+   "particleColor": "#FFE082",
+   "particleCount": 18,
+   "particleIntensity": 0.45,
+   "lightingFrom": "rgba(255,190,120,0.10)",
+   "lightingTo": "transparent"
+  },
+  {
+   "id": "sc79",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 677.81,
+   "out_seconds": 681.14,
+   "images": [
+    "snow-white-storytime/bed_wide.png"
+   ],
+   "animation": "static",
+   "vignette": true,
+   "backgroundColor": "#2A2030",
+   "particles": "fireflies",
+   "particleColor": "#FFE082",
+   "particleCount": 18,
+   "particleIntensity": 0.45,
+   "lightingFrom": "rgba(255,190,120,0.10)",
+   "lightingTo": "transparent"
+  },
+  {
+   "id": "sc80",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 680.64,
+   "out_seconds": 687.64,
+   "images": [
+    "snow-white-storytime/s41.png"
+   ],
+   "animation": "ken-burns",
+   "vignette": true,
+   "backgroundColor": "#2A2030",
+   "particles": "sparkles",
+   "particleColor": "#FFF6D5",
+   "particleCount": 18,
+   "particleIntensity": 0.45
+  },
+  {
+   "id": "sc81",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 687.14,
+   "out_seconds": 694.13,
+   "images": [
+    "snow-white-storytime/bed_kids_excited.png"
+   ],
+   "animation": "ken-burns",
+   "vignette": true,
+   "backgroundColor": "#2A2030",
+   "particles": "sparkles",
+   "particleColor": "#FFF6D5",
+   "particleCount": 18,
+   "particleIntensity": 0.45,
+   "lightingFrom": "rgba(255,190,120,0.10)",
+   "lightingTo": "transparent"
+  },
+  {
+   "id": "sc82",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 693.63,
+   "out_seconds": 705.28,
+   "images": [
+    "snow-white-storytime/bed_sleepy.png"
+   ],
+   "animation": "zoom-out",
+   "vignette": true,
+   "backgroundColor": "#2A2030",
+   "particles": "fireflies",
+   "particleColor": "#FFE082",
+   "particleCount": 18,
+   "particleIntensity": 0.45,
+   "lightingFrom": "rgba(255,190,120,0.10)",
+   "lightingTo": "transparent"
+  }
+ ],
+ "overlays": [
+  {
+   "type": "story_title",
+   "in_seconds": 1.0,
+   "out_seconds": 7.0,
+   "text": "Snow White",
+   "subtitle": "Story Time with Mom"
+  },
+  {
+   "type": "countdown",
+   "in_seconds": 68.71,
+   "out_seconds": 74.21,
+   "text": "What color is snow?",
+   "accentColor": "#F08FA8"
+  },
+  {
+   "type": "countdown",
+   "in_seconds": 114.126,
+   "out_seconds": 119.626,
+   "text": "Mirror, mirror, on the ...",
+   "accentColor": "#F08FA8"
+  },
+  {
+   "type": "countdown",
+   "in_seconds": 189.338,
+   "out_seconds": 194.838,
+   "text": "How did Snow White feel?",
+   "accentColor": "#F08FA8"
+  },
+  {
+   "type": "countdown",
+   "in_seconds": 236.722,
+   "out_seconds": 245.222,
+   "text": "Count the little beds!",
+   "accentColor": "#F08FA8"
+  },
+  {
+   "type": "count_badges",
+   "in_seconds": 236.722,
+   "out_seconds": 245.22,
+   "xs": [
+    0.09,
+    0.226,
+    0.352,
+    0.47,
+    0.6,
+    0.75,
+    0.9
+   ],
+   "y": 0.585,
+   "startDelaySeconds": 0.8,
+   "intervalSeconds": 0.99
+  },
+  {
+   "type": "countdown",
+   "in_seconds": 263.9,
+   "out_seconds": 269.4,
+   "text": "Who lives in the tiny house?",
+   "accentColor": "#F08FA8"
+  },
+  {
+   "type": "countdown",
+   "in_seconds": 344.606,
+   "out_seconds": 350.106,
+   "text": "What do you do if a stranger knocks?",
+   "accentColor": "#F08FA8"
+  },
+  {
+   "type": "countdown",
+   "in_seconds": 463.1,
+   "out_seconds": 468.6,
+   "text": "What will she bring next?",
+   "accentColor": "#F08FA8"
+  },
+  {
+   "type": "countdown",
+   "in_seconds": 488.326,
+   "out_seconds": 493.826,
+   "text": "What color is the apple?",
+   "accentColor": "#F08FA8"
+  },
+  {
+   "type": "countdown",
+   "in_seconds": 579.558,
+   "out_seconds": 585.058,
+   "text": "What did the prince do?",
+   "accentColor": "#F08FA8"
+  },
+  {
+   "type": "countdown",
+   "in_seconds": 634.4,
+   "out_seconds": 640.9,
+   "text": "Who would you invite to your party?",
+   "accentColor": "#F08FA8"
+  },
+  {
+   "type": "countdown",
+   "in_seconds": 681.14,
+   "out_seconds": 687.64,
+   "text": "What was your favorite part?",
+   "accentColor": "#F08FA8"
+  },
+  {
+   "type": "name_row",
+   "in_seconds": 289.85,
+   "out_seconds": 296.18,
+   "names": [
+    "Pip",
+    "Bumble",
+    "Tock",
+    "Juniper",
+    "Moss",
+    "Clover",
+    "Button"
+   ],
+   "intervalSeconds": 0.45
+  },
+  {
+   "type": "story_title",
+   "in_seconds": 696.63,
+   "out_seconds": 704.98,
+   "text": "The End",
+   "subtitle": "Sweet dreams! 🌙"
+  }
+ ],
+ "audio": {
+  "narration": {
+   "src": "snow-white-storytime/mix.m4a",
+   "volume": 1
+  }
+ }
+}

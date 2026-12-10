@@ -1,0 +1,1530 @@
+{
+ "cuts": [
+  {
+   "id": "sc01_clip",
+   "source": "three-little-pigs-storytime/bed_wide.mp4",
+   "in_seconds": 0,
+   "out_seconds": 5.882,
+   "transition_in": "fade",
+   "transition_out": "fade",
+   "transition_duration": 0.5,
+   "backgroundColor": "#2A2030"
+  },
+  {
+   "id": "sc01_hold",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 5.382,
+   "out_seconds": 10.78,
+   "images": [
+    "three-little-pigs-storytime/bed_wide.png"
+   ],
+   "animation": "zoom-in",
+   "vignette": true,
+   "backgroundColor": "#2A2030",
+   "particles": "sparkles",
+   "particleColor": "#FFF6D5",
+   "particleCount": 18,
+   "particleIntensity": 0.45,
+   "lightingFrom": "rgba(255,190,120,0.10)",
+   "lightingTo": "transparent"
+  },
+  {
+   "id": "sc02",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 10.28,
+   "out_seconds": 33.26,
+   "images": [
+    "three-little-pigs-storytime/bed_mom_camera.png"
+   ],
+   "animation": "static",
+   "vignette": true,
+   "backgroundColor": "#2A2030",
+   "particles": "fireflies",
+   "particleColor": "#FFE082",
+   "particleCount": 18,
+   "particleIntensity": 0.45,
+   "lightingFrom": "rgba(255,190,120,0.10)",
+   "lightingTo": "transparent"
+  },
+  {
+   "id": "sc03",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 32.76,
+   "out_seconds": 39.74,
+   "images": [
+    "three-little-pigs-storytime/bed_kids_excited.png"
+   ],
+   "animation": "ken-burns",
+   "vignette": true,
+   "backgroundColor": "#2A2030",
+   "particles": "sparkles",
+   "particleColor": "#FFF6D5",
+   "particleCount": 18,
+   "particleIntensity": 0.45,
+   "lightingFrom": "rgba(255,190,120,0.10)",
+   "lightingTo": "transparent"
+  },
+  {
+   "id": "sc04",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 39.24,
+   "out_seconds": 46.86,
+   "images": [
+    "three-little-pigs-storytime/p01.png"
+   ],
+   "animation": "pan-right",
+   "vignette": true,
+   "backgroundColor": "#2A2030",
+   "particles": "petals",
+   "particleColor": "#F8C8DC",
+   "particleCount": 18,
+   "particleIntensity": 0.45
+  },
+  {
+   "id": "sc05",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 46.36,
+   "out_seconds": 56.87,
+   "images": [
+    "three-little-pigs-storytime/p02.png"
+   ],
+   "animation": "static",
+   "vignette": true,
+   "backgroundColor": "#2A2030",
+   "particles": "sparkles",
+   "particleColor": "#FFF6D5",
+   "particleCount": 18,
+   "particleIntensity": 0.45
+  },
+  {
+   "id": "sc06",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 56.37,
+   "out_seconds": 62.21,
+   "images": [
+    "three-little-pigs-storytime/bed_mom_camera.png"
+   ],
+   "animation": "static",
+   "vignette": true,
+   "backgroundColor": "#2A2030",
+   "particles": "fireflies",
+   "particleColor": "#FFE082",
+   "particleCount": 18,
+   "particleIntensity": 0.45,
+   "lightingFrom": "rgba(255,190,120,0.10)",
+   "lightingTo": "transparent"
+  },
+  {
+   "id": "sc07",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 61.71,
+   "out_seconds": 67.71,
+   "images": [
+    "three-little-pigs-storytime/p02.png"
+   ],
+   "animation": "static",
+   "vignette": true,
+   "backgroundColor": "#2A2030",
+   "particles": "sparkles",
+   "particleColor": "#FFF6D5",
+   "particleCount": 18,
+   "particleIntensity": 0.45
+  },
+  {
+   "id": "sc08",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 67.21,
+   "out_seconds": 73.6,
+   "images": [
+    "three-little-pigs-storytime/bed_kids_excited.png"
+   ],
+   "animation": "ken-burns",
+   "vignette": true,
+   "backgroundColor": "#2A2030",
+   "particles": "sparkles",
+   "particleColor": "#FFF6D5",
+   "particleCount": 18,
+   "particleIntensity": 0.45,
+   "lightingFrom": "rgba(255,190,120,0.10)",
+   "lightingTo": "transparent"
+  },
+  {
+   "id": "sc09",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 73.1,
+   "out_seconds": 87.52,
+   "images": [
+    "three-little-pigs-storytime/p03.png"
+   ],
+   "animation": "zoom-in",
+   "vignette": true,
+   "backgroundColor": "#2A2030",
+   "particles": "light-rays",
+   "particleColor": "#FFF3C4",
+   "particleCount": 18,
+   "particleIntensity": 0.45
+  },
+  {
+   "id": "sc10_clip",
+   "source": "three-little-pigs-storytime/p04.mp4",
+   "in_seconds": 87.02,
+   "out_seconds": 93.402,
+   "transition_in": "fade",
+   "transition_out": "fade",
+   "transition_duration": 0.5,
+   "backgroundColor": "#2A2030"
+  },
+  {
+   "id": "sc10_hold",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 92.902,
+   "out_seconds": 94.78,
+   "images": [
+    "three-little-pigs-storytime/p04.png"
+   ],
+   "animation": "zoom-in",
+   "vignette": true,
+   "backgroundColor": "#2A2030",
+   "particles": "sparkles",
+   "particleColor": "#FFF6D5",
+   "particleCount": 18,
+   "particleIntensity": 0.45
+  },
+  {
+   "id": "sc11",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 94.28,
+   "out_seconds": 105.35,
+   "images": [
+    "three-little-pigs-storytime/p05.png"
+   ],
+   "animation": "zoom-in",
+   "vignette": true,
+   "backgroundColor": "#2A2030",
+   "particles": "sparkles",
+   "particleColor": "#FFF6D5",
+   "particleCount": 18,
+   "particleIntensity": 0.45
+  },
+  {
+   "id": "sc12",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 104.85,
+   "out_seconds": 116.6,
+   "images": [
+    "three-little-pigs-storytime/p06.png"
+   ],
+   "animation": "pan-right",
+   "vignette": true,
+   "backgroundColor": "#2A2030",
+   "particles": "petals",
+   "particleColor": "#F8C8DC",
+   "particleCount": 18,
+   "particleIntensity": 0.45
+  },
+  {
+   "id": "sc13",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 116.1,
+   "out_seconds": 129.22,
+   "images": [
+    "three-little-pigs-storytime/p07.png"
+   ],
+   "animation": "ken-burns",
+   "vignette": true,
+   "backgroundColor": "#2A2030",
+   "particles": "petals",
+   "particleColor": "#F8C8DC",
+   "particleCount": 18,
+   "particleIntensity": 0.45
+  },
+  {
+   "id": "sc14",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 128.72,
+   "out_seconds": 131.83,
+   "images": [
+    "three-little-pigs-storytime/bed_mom_camera.png"
+   ],
+   "animation": "static",
+   "vignette": true,
+   "backgroundColor": "#2A2030",
+   "particles": "fireflies",
+   "particleColor": "#FFE082",
+   "particleCount": 18,
+   "particleIntensity": 0.45,
+   "lightingFrom": "rgba(255,190,120,0.10)",
+   "lightingTo": "transparent"
+  },
+  {
+   "id": "sc15",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 131.33,
+   "out_seconds": 137.33,
+   "images": [
+    "three-little-pigs-storytime/p08.png"
+   ],
+   "animation": "zoom-out",
+   "vignette": true,
+   "backgroundColor": "#2A2030",
+   "particles": "sparkles",
+   "particleColor": "#FFF6D5",
+   "particleCount": 18,
+   "particleIntensity": 0.45
+  },
+  {
+   "id": "sc16",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 136.83,
+   "out_seconds": 142.82,
+   "images": [
+    "three-little-pigs-storytime/bed_kids_excited.png"
+   ],
+   "animation": "ken-burns",
+   "vignette": true,
+   "backgroundColor": "#2A2030",
+   "particles": "sparkles",
+   "particleColor": "#FFF6D5",
+   "particleCount": 18,
+   "particleIntensity": 0.45,
+   "lightingFrom": "rgba(255,190,120,0.10)",
+   "lightingTo": "transparent"
+  },
+  {
+   "id": "sc17",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 142.32,
+   "out_seconds": 148.99,
+   "images": [
+    "three-little-pigs-storytime/p08.png"
+   ],
+   "animation": "drift-up",
+   "vignette": true,
+   "backgroundColor": "#2A2030",
+   "particles": "petals",
+   "particleColor": "#F8C8DC",
+   "particleCount": 18,
+   "particleIntensity": 0.45
+  },
+  {
+   "id": "sc18",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 148.49,
+   "out_seconds": 156.96,
+   "images": [
+    "three-little-pigs-storytime/p09.png"
+   ],
+   "animation": "pan-left",
+   "vignette": true,
+   "backgroundColor": "#2A2030",
+   "particles": "light-rays",
+   "particleColor": "#FFF3C4",
+   "particleCount": 18,
+   "particleIntensity": 0.45
+  },
+  {
+   "id": "sc19",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 156.46,
+   "out_seconds": 165.9,
+   "images": [
+    "three-little-pigs-storytime/p10.png"
+   ],
+   "animation": "ken-burns",
+   "vignette": true,
+   "backgroundColor": "#2A2030",
+   "particles": "petals",
+   "particleColor": "#F8C8DC",
+   "particleCount": 18,
+   "particleIntensity": 0.45
+  },
+  {
+   "id": "sc20",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 165.4,
+   "out_seconds": 169.95,
+   "images": [
+    "three-little-pigs-storytime/bed_mom_camera.png"
+   ],
+   "animation": "static",
+   "vignette": true,
+   "backgroundColor": "#2A2030",
+   "particles": "fireflies",
+   "particleColor": "#FFE082",
+   "particleCount": 18,
+   "particleIntensity": 0.45,
+   "lightingFrom": "rgba(255,190,120,0.10)",
+   "lightingTo": "transparent"
+  },
+  {
+   "id": "sc21",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 169.45,
+   "out_seconds": 175.45,
+   "images": [
+    "three-little-pigs-storytime/p11.png"
+   ],
+   "animation": "zoom-in",
+   "vignette": true,
+   "backgroundColor": "#2A2030",
+   "particles": "petals",
+   "particleColor": "#F8C8DC",
+   "particleCount": 18,
+   "particleIntensity": 0.45
+  },
+  {
+   "id": "sc22",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 174.95,
+   "out_seconds": 182.9,
+   "images": [
+    "three-little-pigs-storytime/bed_kids_excited.png"
+   ],
+   "animation": "ken-burns",
+   "vignette": true,
+   "backgroundColor": "#2A2030",
+   "particles": "sparkles",
+   "particleColor": "#FFF6D5",
+   "particleCount": 18,
+   "particleIntensity": 0.45,
+   "lightingFrom": "rgba(255,190,120,0.10)",
+   "lightingTo": "transparent"
+  },
+  {
+   "id": "sc23",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 182.4,
+   "out_seconds": 190.96,
+   "images": [
+    "three-little-pigs-storytime/p11.png"
+   ],
+   "animation": "pan-right",
+   "vignette": true,
+   "backgroundColor": "#2A2030",
+   "particles": "petals",
+   "particleColor": "#F8C8DC",
+   "particleCount": 18,
+   "particleIntensity": 0.45
+  },
+  {
+   "id": "sc24",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 190.46,
+   "out_seconds": 202.2,
+   "images": [
+    "three-little-pigs-storytime/p12.png"
+   ],
+   "animation": "drift-down",
+   "vignette": true,
+   "backgroundColor": "#2A2030",
+   "particles": "fireflies",
+   "particleColor": "#FFE082",
+   "particleCount": 18,
+   "particleIntensity": 0.45
+  },
+  {
+   "id": "sc25",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 201.7,
+   "out_seconds": 208.41,
+   "images": [
+    "three-little-pigs-storytime/p13.png"
+   ],
+   "animation": "pan-right",
+   "vignette": true,
+   "backgroundColor": "#2A2030",
+   "particles": "light-rays",
+   "particleColor": "#FFF3C4",
+   "particleCount": 18,
+   "particleIntensity": 0.45
+  },
+  {
+   "id": "sc26",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 207.91,
+   "out_seconds": 219.27,
+   "images": [
+    "three-little-pigs-storytime/bed_kids_excited.png"
+   ],
+   "animation": "static",
+   "vignette": true,
+   "backgroundColor": "#2A2030",
+   "particles": "fireflies",
+   "particleColor": "#FFE082",
+   "particleCount": 18,
+   "particleIntensity": 0.45,
+   "lightingFrom": "rgba(255,190,120,0.10)",
+   "lightingTo": "transparent"
+  },
+  {
+   "id": "sc27",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 218.77,
+   "out_seconds": 229.76,
+   "images": [
+    "three-little-pigs-storytime/p14.png"
+   ],
+   "animation": "zoom-in",
+   "vignette": true,
+   "backgroundColor": "#2A2030",
+   "particles": "sparkles",
+   "particleColor": "#FFF6D5",
+   "particleCount": 18,
+   "particleIntensity": 0.45
+  },
+  {
+   "id": "sc28",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 229.26,
+   "out_seconds": 241.77,
+   "images": [
+    "three-little-pigs-storytime/p15.png"
+   ],
+   "animation": "pan-left",
+   "vignette": true,
+   "backgroundColor": "#2A2030",
+   "particles": "petals",
+   "particleColor": "#F8C8DC",
+   "particleCount": 18,
+   "particleIntensity": 0.45
+  },
+  {
+   "id": "sc29",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 241.27,
+   "out_seconds": 253.1,
+   "images": [
+    "three-little-pigs-storytime/p16.png"
+   ],
+   "animation": "pan-right",
+   "vignette": true,
+   "backgroundColor": "#2A2030",
+   "particles": "light-rays",
+   "particleColor": "#FFF3C4",
+   "particleCount": 18,
+   "particleIntensity": 0.45
+  },
+  {
+   "id": "sc30",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 252.6,
+   "out_seconds": 258.6,
+   "images": [
+    "three-little-pigs-storytime/p16.png"
+   ],
+   "animation": "zoom-out",
+   "vignette": true,
+   "backgroundColor": "#2A2030",
+   "particles": "light-rays",
+   "particleColor": "#FFF3C4",
+   "particleCount": 18,
+   "particleIntensity": 0.45
+  },
+  {
+   "id": "sc31",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 258.1,
+   "out_seconds": 265.42,
+   "images": [
+    "three-little-pigs-storytime/bed_kids_excited.png"
+   ],
+   "animation": "ken-burns",
+   "vignette": true,
+   "backgroundColor": "#2A2030",
+   "particles": "sparkles",
+   "particleColor": "#FFF6D5",
+   "particleCount": 18,
+   "particleIntensity": 0.45,
+   "lightingFrom": "rgba(255,190,120,0.10)",
+   "lightingTo": "transparent"
+  },
+  {
+   "id": "sc32_clip",
+   "source": "three-little-pigs-storytime/p17.mp4",
+   "in_seconds": 264.92,
+   "out_seconds": 271.302,
+   "transition_in": "fade",
+   "transition_out": "fade",
+   "transition_duration": 0.5,
+   "backgroundColor": "#2A2030"
+  },
+  {
+   "id": "sc32_hold",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 270.802,
+   "out_seconds": 273.93,
+   "images": [
+    "three-little-pigs-storytime/p17.png"
+   ],
+   "animation": "zoom-in",
+   "vignette": true,
+   "backgroundColor": "#2A2030",
+   "particles": "sparkles",
+   "particleColor": "#FFF6D5",
+   "particleCount": 18,
+   "particleIntensity": 0.45
+  },
+  {
+   "id": "sc33",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 273.43,
+   "out_seconds": 281.65,
+   "images": [
+    "three-little-pigs-storytime/p17.png"
+   ],
+   "animation": "zoom-in",
+   "vignette": true,
+   "backgroundColor": "#2A2030",
+   "particles": "mist",
+   "particleColor": "#FFFFFF",
+   "particleCount": 18,
+   "particleIntensity": 0.45
+  },
+  {
+   "id": "sc34",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 281.15,
+   "out_seconds": 295.63,
+   "images": [
+    "three-little-pigs-storytime/bed_kids_worried.png"
+   ],
+   "animation": "static",
+   "vignette": true,
+   "backgroundColor": "#2A2030",
+   "particles": "fireflies",
+   "particleColor": "#FFE082",
+   "particleCount": 18,
+   "particleIntensity": 0.45,
+   "lightingFrom": "rgba(255,190,120,0.10)",
+   "lightingTo": "transparent"
+  },
+  {
+   "id": "sc35",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 295.13,
+   "out_seconds": 308.24,
+   "images": [
+    "three-little-pigs-storytime/p18.png"
+   ],
+   "animation": "zoom-in",
+   "vignette": true,
+   "backgroundColor": "#2A2030",
+   "particles": "petals",
+   "particleColor": "#F8C8DC",
+   "particleCount": 18,
+   "particleIntensity": 0.45
+  },
+  {
+   "id": "sc36",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 307.74,
+   "out_seconds": 316.51,
+   "images": [
+    "three-little-pigs-storytime/p19.png"
+   ],
+   "animation": "ken-burns",
+   "vignette": true,
+   "backgroundColor": "#2A2030",
+   "particles": "petals",
+   "particleColor": "#F8C8DC",
+   "particleCount": 18,
+   "particleIntensity": 0.45
+  },
+  {
+   "id": "sc37",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 316.01,
+   "out_seconds": 322.75,
+   "images": [
+    "three-little-pigs-storytime/bed_mom_camera.png"
+   ],
+   "animation": "static",
+   "vignette": true,
+   "backgroundColor": "#2A2030",
+   "particles": "fireflies",
+   "particleColor": "#FFE082",
+   "particleCount": 18,
+   "particleIntensity": 0.45,
+   "lightingFrom": "rgba(255,190,120,0.10)",
+   "lightingTo": "transparent"
+  },
+  {
+   "id": "sc38",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 322.25,
+   "out_seconds": 328.25,
+   "images": [
+    "three-little-pigs-storytime/p20.png"
+   ],
+   "animation": "zoom-out",
+   "vignette": true,
+   "backgroundColor": "#2A2030",
+   "particles": "petals",
+   "particleColor": "#F8C8DC",
+   "particleCount": 18,
+   "particleIntensity": 0.45
+  },
+  {
+   "id": "sc39",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 327.75,
+   "out_seconds": 333.63,
+   "images": [
+    "three-little-pigs-storytime/bed_kids_huff.png"
+   ],
+   "animation": "ken-burns",
+   "vignette": true,
+   "backgroundColor": "#2A2030",
+   "particles": "sparkles",
+   "particleColor": "#FFF6D5",
+   "particleCount": 18,
+   "particleIntensity": 0.45,
+   "lightingFrom": "rgba(255,190,120,0.10)",
+   "lightingTo": "transparent"
+  },
+  {
+   "id": "sc40_clip",
+   "source": "three-little-pigs-storytime/p21.mp4",
+   "in_seconds": 333.13,
+   "out_seconds": 339.512,
+   "transition_in": "fade",
+   "transition_out": "fade",
+   "transition_duration": 0.5,
+   "backgroundColor": "#2A2030"
+  },
+  {
+   "id": "sc40_hold",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 339.012,
+   "out_seconds": 346.53,
+   "images": [
+    "three-little-pigs-storytime/p21.png"
+   ],
+   "animation": "zoom-in",
+   "vignette": true,
+   "backgroundColor": "#2A2030",
+   "particles": "sparkles",
+   "particleColor": "#FFF6D5",
+   "particleCount": 18,
+   "particleIntensity": 0.45
+  },
+  {
+   "id": "sc41",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 346.03,
+   "out_seconds": 357.54,
+   "images": [
+    "three-little-pigs-storytime/p22.png"
+   ],
+   "animation": "zoom-in",
+   "vignette": true,
+   "backgroundColor": "#2A2030",
+   "particles": "mist",
+   "particleColor": "#FFFFFF",
+   "particleCount": 18,
+   "particleIntensity": 0.45
+  },
+  {
+   "id": "sc42",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 357.04,
+   "out_seconds": 367.39,
+   "images": [
+    "three-little-pigs-storytime/p23.png"
+   ],
+   "animation": "ken-burns",
+   "vignette": true,
+   "backgroundColor": "#2A2030",
+   "particles": "mist",
+   "particleColor": "#FFFFFF",
+   "particleCount": 18,
+   "particleIntensity": 0.45
+  },
+  {
+   "id": "sc43",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 366.89,
+   "out_seconds": 375.16,
+   "images": [
+    "three-little-pigs-storytime/bed_mom_camera.png"
+   ],
+   "animation": "static",
+   "vignette": true,
+   "backgroundColor": "#2A2030",
+   "particles": "fireflies",
+   "particleColor": "#FFE082",
+   "particleCount": 18,
+   "particleIntensity": 0.45,
+   "lightingFrom": "rgba(255,190,120,0.10)",
+   "lightingTo": "transparent"
+  },
+  {
+   "id": "sc44",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 374.66,
+   "out_seconds": 380.66,
+   "images": [
+    "three-little-pigs-storytime/p24.png"
+   ],
+   "animation": "zoom-out",
+   "vignette": true,
+   "backgroundColor": "#2A2030",
+   "particles": "mist",
+   "particleColor": "#FFFFFF",
+   "particleCount": 18,
+   "particleIntensity": 0.45
+  },
+  {
+   "id": "sc45",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 380.16,
+   "out_seconds": 387.92,
+   "images": [
+    "three-little-pigs-storytime/bed_kids_huff.png"
+   ],
+   "animation": "ken-burns",
+   "vignette": true,
+   "backgroundColor": "#2A2030",
+   "particles": "sparkles",
+   "particleColor": "#FFF6D5",
+   "particleCount": 18,
+   "particleIntensity": 0.45,
+   "lightingFrom": "rgba(255,190,120,0.10)",
+   "lightingTo": "transparent"
+  },
+  {
+   "id": "sc46_clip",
+   "source": "three-little-pigs-storytime/p25.mp4",
+   "in_seconds": 387.42,
+   "out_seconds": 393.802,
+   "transition_in": "fade",
+   "transition_out": "fade",
+   "transition_duration": 0.5,
+   "backgroundColor": "#2A2030"
+  },
+  {
+   "id": "sc46_hold",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 393.302,
+   "out_seconds": 401.49,
+   "images": [
+    "three-little-pigs-storytime/p25.png"
+   ],
+   "animation": "zoom-in",
+   "vignette": true,
+   "backgroundColor": "#2A2030",
+   "particles": "sparkles",
+   "particleColor": "#FFF6D5",
+   "particleCount": 18,
+   "particleIntensity": 0.45
+  },
+  {
+   "id": "sc47",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 400.99,
+   "out_seconds": 410.94,
+   "images": [
+    "three-little-pigs-storytime/p26.png"
+   ],
+   "animation": "zoom-in",
+   "vignette": true,
+   "backgroundColor": "#2A2030",
+   "particles": "light-rays",
+   "particleColor": "#FFF3C4",
+   "particleCount": 18,
+   "particleIntensity": 0.45
+  },
+  {
+   "id": "sc48",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 410.44,
+   "out_seconds": 424.24,
+   "images": [
+    "three-little-pigs-storytime/p27.png"
+   ],
+   "animation": "pan-right",
+   "vignette": true,
+   "backgroundColor": "#2A2030",
+   "particles": "mist",
+   "particleColor": "#FFFFFF",
+   "particleCount": 18,
+   "particleIntensity": 0.45
+  },
+  {
+   "id": "sc49_clip",
+   "source": "three-little-pigs-storytime/p28.mp4",
+   "in_seconds": 423.74,
+   "out_seconds": 427.954,
+   "transition_in": "fade",
+   "transition_out": "fade",
+   "transition_duration": 0.5,
+   "backgroundColor": "#2A2030"
+  },
+  {
+   "id": "sc49_hold",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 427.454,
+   "out_seconds": 438.08,
+   "images": [
+    "three-little-pigs-storytime/p28.png"
+   ],
+   "animation": "zoom-in",
+   "vignette": true,
+   "backgroundColor": "#2A2030",
+   "particles": "sparkles",
+   "particleColor": "#FFF6D5",
+   "particleCount": 18,
+   "particleIntensity": 0.45
+  },
+  {
+   "id": "sc50",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 437.58,
+   "out_seconds": 443.58,
+   "images": [
+    "three-little-pigs-storytime/p28.png"
+   ],
+   "animation": "zoom-out",
+   "vignette": true,
+   "backgroundColor": "#2A2030",
+   "particles": "mist",
+   "particleColor": "#FFFFFF",
+   "particleCount": 18,
+   "particleIntensity": 0.45
+  },
+  {
+   "id": "sc51",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 443.08,
+   "out_seconds": 452.52,
+   "images": [
+    "three-little-pigs-storytime/bed_kids_excited.png"
+   ],
+   "animation": "ken-burns",
+   "vignette": true,
+   "backgroundColor": "#2A2030",
+   "particles": "sparkles",
+   "particleColor": "#FFF6D5",
+   "particleCount": 18,
+   "particleIntensity": 0.45,
+   "lightingFrom": "rgba(255,190,120,0.10)",
+   "lightingTo": "transparent"
+  },
+  {
+   "id": "sc52",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 452.02,
+   "out_seconds": 459.62,
+   "images": [
+    "three-little-pigs-storytime/p29.png"
+   ],
+   "animation": "drift-down",
+   "vignette": true,
+   "backgroundColor": "#2A2030",
+   "particles": "petals",
+   "particleColor": "#F8C8DC",
+   "particleCount": 18,
+   "particleIntensity": 0.45
+  },
+  {
+   "id": "sc53",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 459.12,
+   "out_seconds": 473.26,
+   "images": [
+    "three-little-pigs-storytime/p30.png"
+   ],
+   "animation": "zoom-in",
+   "vignette": true,
+   "backgroundColor": "#2A2030",
+   "particles": "fireflies",
+   "particleColor": "#FFE082",
+   "particleCount": 18,
+   "particleIntensity": 0.45
+  },
+  {
+   "id": "sc54",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 472.76,
+   "out_seconds": 481.32,
+   "images": [
+    "three-little-pigs-storytime/p31.png"
+   ],
+   "animation": "drift-up",
+   "vignette": true,
+   "backgroundColor": "#2A2030",
+   "particles": "mist",
+   "particleColor": "#FFFFFF",
+   "particleCount": 18,
+   "particleIntensity": 0.45
+  },
+  {
+   "id": "sc55",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 480.82,
+   "out_seconds": 493.7,
+   "images": [
+    "three-little-pigs-storytime/p32.png"
+   ],
+   "animation": "pan-left",
+   "vignette": true,
+   "backgroundColor": "#2A2030",
+   "particles": "fireflies",
+   "particleColor": "#FFE082",
+   "particleCount": 18,
+   "particleIntensity": 0.45
+  },
+  {
+   "id": "sc56",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 493.2,
+   "out_seconds": 500.68,
+   "images": [
+    "three-little-pigs-storytime/p33.png"
+   ],
+   "animation": "drift-down",
+   "vignette": true,
+   "backgroundColor": "#2A2030",
+   "particles": "mist",
+   "particleColor": "#FFFFFF",
+   "particleCount": 18,
+   "particleIntensity": 0.45
+  },
+  {
+   "id": "sc57",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 500.18,
+   "out_seconds": 506.18,
+   "images": [
+    "three-little-pigs-storytime/p33.png"
+   ],
+   "animation": "zoom-out",
+   "vignette": true,
+   "backgroundColor": "#2A2030",
+   "particles": "mist",
+   "particleColor": "#FFFFFF",
+   "particleCount": 18,
+   "particleIntensity": 0.45
+  },
+  {
+   "id": "sc58",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 505.68,
+   "out_seconds": 511.78,
+   "images": [
+    "three-little-pigs-storytime/bed_kids_excited.png"
+   ],
+   "animation": "ken-burns",
+   "vignette": true,
+   "backgroundColor": "#2A2030",
+   "particles": "sparkles",
+   "particleColor": "#FFF6D5",
+   "particleCount": 18,
+   "particleIntensity": 0.45,
+   "lightingFrom": "rgba(255,190,120,0.10)",
+   "lightingTo": "transparent"
+  },
+  {
+   "id": "sc59_clip",
+   "source": "three-little-pigs-storytime/p34.mp4",
+   "in_seconds": 511.28,
+   "out_seconds": 517.662,
+   "transition_in": "fade",
+   "transition_out": "fade",
+   "transition_duration": 0.5,
+   "backgroundColor": "#2A2030"
+  },
+  {
+   "id": "sc59_hold",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 517.162,
+   "out_seconds": 518.99,
+   "images": [
+    "three-little-pigs-storytime/p34.png"
+   ],
+   "animation": "zoom-in",
+   "vignette": true,
+   "backgroundColor": "#2A2030",
+   "particles": "sparkles",
+   "particleColor": "#FFF6D5",
+   "particleCount": 18,
+   "particleIntensity": 0.45
+  },
+  {
+   "id": "sc60_clip",
+   "source": "three-little-pigs-storytime/p35.mp4",
+   "in_seconds": 518.49,
+   "out_seconds": 524.872,
+   "transition_in": "fade",
+   "transition_out": "fade",
+   "transition_duration": 0.5,
+   "backgroundColor": "#2A2030"
+  },
+  {
+   "id": "sc60_hold",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 524.372,
+   "out_seconds": 530.99,
+   "images": [
+    "three-little-pigs-storytime/p35.png"
+   ],
+   "animation": "zoom-in",
+   "vignette": true,
+   "backgroundColor": "#2A2030",
+   "particles": "sparkles",
+   "particleColor": "#FFF6D5",
+   "particleCount": 18,
+   "particleIntensity": 0.45
+  },
+  {
+   "id": "sc61",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 530.49,
+   "out_seconds": 536.32,
+   "images": [
+    "three-little-pigs-storytime/bed_kids_laugh.png"
+   ],
+   "animation": "ken-burns",
+   "vignette": true,
+   "backgroundColor": "#2A2030",
+   "particles": "sparkles",
+   "particleColor": "#FFF6D5",
+   "particleCount": 18,
+   "particleIntensity": 0.45,
+   "lightingFrom": "rgba(255,190,120,0.10)",
+   "lightingTo": "transparent"
+  },
+  {
+   "id": "sc62",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 535.82,
+   "out_seconds": 546.78,
+   "images": [
+    "three-little-pigs-storytime/p36.png"
+   ],
+   "animation": "pan-right",
+   "vignette": true,
+   "backgroundColor": "#2A2030",
+   "particles": "light-rays",
+   "particleColor": "#FFF3C4",
+   "particleCount": 18,
+   "particleIntensity": 0.45
+  },
+  {
+   "id": "sc63_clip",
+   "source": "three-little-pigs-storytime/p37.mp4",
+   "in_seconds": 546.28,
+   "out_seconds": 550.78,
+   "transition_in": "fade",
+   "transition_out": "fade",
+   "transition_duration": 0.5,
+   "backgroundColor": "#2A2030"
+  },
+  {
+   "id": "sc63_hold",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 550.28,
+   "out_seconds": 556.23,
+   "images": [
+    "three-little-pigs-storytime/p37.png"
+   ],
+   "animation": "zoom-in",
+   "vignette": true,
+   "backgroundColor": "#2A2030",
+   "particles": "sparkles",
+   "particleColor": "#FFF6D5",
+   "particleCount": 18,
+   "particleIntensity": 0.45
+  },
+  {
+   "id": "sc64",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 555.73,
+   "out_seconds": 565.23,
+   "images": [
+    "three-little-pigs-storytime/p38.png"
+   ],
+   "animation": "zoom-in",
+   "vignette": true,
+   "backgroundColor": "#2A2030",
+   "particles": "sparkles",
+   "particleColor": "#FFF6D5",
+   "particleCount": 18,
+   "particleIntensity": 0.45
+  },
+  {
+   "id": "sc65",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 564.73,
+   "out_seconds": 568.94,
+   "images": [
+    "three-little-pigs-storytime/bed_mom_camera.png"
+   ],
+   "animation": "static",
+   "vignette": true,
+   "backgroundColor": "#2A2030",
+   "particles": "fireflies",
+   "particleColor": "#FFE082",
+   "particleCount": 18,
+   "particleIntensity": 0.45,
+   "lightingFrom": "rgba(255,190,120,0.10)",
+   "lightingTo": "transparent"
+  },
+  {
+   "id": "sc66",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 568.44,
+   "out_seconds": 575.44,
+   "images": [
+    "three-little-pigs-storytime/p39.png"
+   ],
+   "animation": "zoom-out",
+   "vignette": true,
+   "backgroundColor": "#2A2030",
+   "particles": "sparkles",
+   "particleColor": "#FFF6D5",
+   "particleCount": 18,
+   "particleIntensity": 0.45
+  },
+  {
+   "id": "sc67",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 574.94,
+   "out_seconds": 584.5,
+   "images": [
+    "three-little-pigs-storytime/bed_kids_laugh.png"
+   ],
+   "animation": "ken-burns",
+   "vignette": true,
+   "backgroundColor": "#2A2030",
+   "particles": "sparkles",
+   "particleColor": "#FFF6D5",
+   "particleCount": 18,
+   "particleIntensity": 0.45,
+   "lightingFrom": "rgba(255,190,120,0.10)",
+   "lightingTo": "transparent"
+  },
+  {
+   "id": "sc68_clip",
+   "source": "three-little-pigs-storytime/p40.mp4",
+   "in_seconds": 584.0,
+   "out_seconds": 590.382,
+   "transition_in": "fade",
+   "transition_out": "fade",
+   "transition_duration": 0.5,
+   "backgroundColor": "#2A2030"
+  },
+  {
+   "id": "sc68_hold",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 589.882,
+   "out_seconds": 593.75,
+   "images": [
+    "three-little-pigs-storytime/p40.png"
+   ],
+   "animation": "zoom-in",
+   "vignette": true,
+   "backgroundColor": "#2A2030",
+   "particles": "sparkles",
+   "particleColor": "#FFF6D5",
+   "particleCount": 18,
+   "particleIntensity": 0.45
+  },
+  {
+   "id": "sc69",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 593.25,
+   "out_seconds": 605.01,
+   "images": [
+    "three-little-pigs-storytime/bed_wide.png"
+   ],
+   "animation": "zoom-in",
+   "vignette": true,
+   "backgroundColor": "#2A2030",
+   "particles": "fireflies",
+   "particleColor": "#FFE082",
+   "particleCount": 18,
+   "particleIntensity": 0.45,
+   "lightingFrom": "rgba(255,190,120,0.10)",
+   "lightingTo": "transparent"
+  },
+  {
+   "id": "sc70",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 604.51,
+   "out_seconds": 615.42,
+   "images": [
+    "three-little-pigs-storytime/bed_mom_camera.png"
+   ],
+   "animation": "static",
+   "vignette": true,
+   "backgroundColor": "#2A2030",
+   "particles": "fireflies",
+   "particleColor": "#FFE082",
+   "particleCount": 18,
+   "particleIntensity": 0.45,
+   "lightingFrom": "rgba(255,190,120,0.10)",
+   "lightingTo": "transparent"
+  },
+  {
+   "id": "sc71",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 614.92,
+   "out_seconds": 618.25,
+   "images": [
+    "three-little-pigs-storytime/bed_wide.png"
+   ],
+   "animation": "static",
+   "vignette": true,
+   "backgroundColor": "#2A2030",
+   "particles": "fireflies",
+   "particleColor": "#FFE082",
+   "particleCount": 18,
+   "particleIntensity": 0.45,
+   "lightingFrom": "rgba(255,190,120,0.10)",
+   "lightingTo": "transparent"
+  },
+  {
+   "id": "sc72",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 617.75,
+   "out_seconds": 624.75,
+   "images": [
+    "three-little-pigs-storytime/p37.png"
+   ],
+   "animation": "ken-burns",
+   "vignette": true,
+   "backgroundColor": "#2A2030",
+   "particles": "petals",
+   "particleColor": "#F8C8DC",
+   "particleCount": 18,
+   "particleIntensity": 0.45
+  },
+  {
+   "id": "sc73",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 624.25,
+   "out_seconds": 629.8,
+   "images": [
+    "three-little-pigs-storytime/bed_kids_excited.png"
+   ],
+   "animation": "ken-burns",
+   "vignette": true,
+   "backgroundColor": "#2A2030",
+   "particles": "sparkles",
+   "particleColor": "#FFF6D5",
+   "particleCount": 18,
+   "particleIntensity": 0.45,
+   "lightingFrom": "rgba(255,190,120,0.10)",
+   "lightingTo": "transparent"
+  },
+  {
+   "id": "sc74",
+   "source": "",
+   "type": "anime_scene",
+   "in_seconds": 629.3,
+   "out_seconds": 640.95,
+   "images": [
+    "three-little-pigs-storytime/bed_sleepy.png"
+   ],
+   "animation": "zoom-out",
+   "vignette": true,
+   "backgroundColor": "#2A2030",
+   "particles": "fireflies",
+   "particleColor": "#FFE082",
+   "particleCount": 18,
+   "particleIntensity": 0.45,
+   "lightingFrom": "rgba(255,190,120,0.10)",
+   "lightingTo": "transparent"
+  }
+ ],
+ "overlays": [
+  {
+   "type": "story_title",
+   "in_seconds": 1.0,
+   "out_seconds": 7.0,
+   "text": "The Three Little Pigs",
+   "subtitle": "Story Time with Mom"
+  },
+  {
+   "type": "countdown",
+   "in_seconds": 62.212,
+   "out_seconds": 67.712,
+   "text": "How many little pigs?",
+   "accentColor": "#F08FA8"
+  },
+  {
+   "type": "count_badges",
+   "in_seconds": 62.212,
+   "out_seconds": 67.71,
+   "xs": [
+    0.265,
+    0.47,
+    0.73
+   ],
+   "y": 0.8,
+   "startDelaySeconds": 0.8,
+   "intervalSeconds": 1.3
+  },
+  {
+   "type": "countdown",
+   "in_seconds": 131.832,
+   "out_seconds": 137.332,
+   "text": "What is Pip's house made of?",
+   "accentColor": "#F08FA8"
+  },
+  {
+   "type": "countdown",
+   "in_seconds": 169.952,
+   "out_seconds": 175.452,
+   "text": "What color is Puddle's hat?",
+   "accentColor": "#F08FA8"
+  },
+  {
+   "type": "countdown",
+   "in_seconds": 253.096,
+   "out_seconds": 258.596,
+   "text": "Which house is the strongest?",
+   "accentColor": "#F08FA8"
+  },
+  {
+   "type": "countdown",
+   "in_seconds": 322.746,
+   "out_seconds": 328.246,
+   "text": "I'll huff, and I'll puff, and I'll ...",
+   "accentColor": "#F08FA8"
+  },
+  {
+   "type": "countdown",
+   "in_seconds": 375.158,
+   "out_seconds": 380.658,
+   "text": "Take a big breath... HUFF and PUFF!",
+   "accentColor": "#F08FA8"
+  },
+  {
+   "type": "countdown",
+   "in_seconds": 438.082,
+   "out_seconds": 443.582,
+   "text": "Did the brick house fall down?",
+   "accentColor": "#F08FA8"
+  },
+  {
+   "type": "countdown",
+   "in_seconds": 500.676,
+   "out_seconds": 506.176,
+   "text": "What did the wolf land in?",
+   "accentColor": "#F08FA8"
+  },
+  {
+   "type": "countdown",
+   "in_seconds": 568.94,
+   "out_seconds": 575.44,
+   "text": "What would you build your house with?",
+   "accentColor": "#F08FA8"
+  },
+  {
+   "type": "countdown",
+   "in_seconds": 618.248,
+   "out_seconds": 624.748,
+   "text": "What was your favorite part?",
+   "accentColor": "#F08FA8"
+  },
+  {
+   "type": "name_row",
+   "in_seconds": 47.16,
+   "out_seconds": 56.57,
+   "names": [
+    "Pip",
+    "Puddle",
+    "Bramble"
+   ],
+   "intervalSeconds": 0.45
+  },
+  {
+   "type": "story_title",
+   "in_seconds": 632.3,
+   "out_seconds": 640.6500000000001,
+   "text": "The End",
+   "subtitle": "Sweet dreams! 🌙"
+  }
+ ],
+ "audio": {
+  "narration": {
+   "src": "three-little-pigs-storytime/mix.m4a",
+   "volume": 1
+  }
+ }
+}
