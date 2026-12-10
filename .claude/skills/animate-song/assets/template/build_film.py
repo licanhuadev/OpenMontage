@@ -182,8 +182,10 @@ def build():
                       for i, (x, y) in enumerate([(420, 720), (610, 640), (900, 700), (1180, 650), (1420, 720),
                                                   (1650, 660), (1500, 560), (760, 560)]))
 
+    clip_lens = json.loads((CAST / "lily" / "library" / "library.json").read_text())["clips"]   # same for every character
     html = TEMPLATE.replace("%VIDS%", "\n".join(vids_html)).replace("%LYRICS%", "\n".join(lyr_html)) \
-        .replace("%FLIES%", flies).replace("%CUES%", json.dumps([[a, b] for a, b, _ in cues])).replace("%DURATION%", f"{DURATION:g}")
+        .replace("%FLIES%", flies).replace("%FWD%", json.dumps(clip_lens)) \
+        .replace("%CUES%", json.dumps([[a, b] for a, b, _ in cues])).replace("%DURATION%", f"{DURATION:g}")
     (FILM / "index.html").write_text(html, encoding="utf-8")
     print("film written:", len(cues), "lyric lines,", track - 2, "library clips")
 
@@ -263,6 +265,7 @@ TEMPLATE = r"""<!doctype html>
       if (document.fonts && document.fonts.load) document.fonts.load("90px InkHand");
       var tl = gsap.timeline({ paused: true });
       var CUES = %CUES%;
+      var CLIP = %FWD%;   // library clip lengths: <move> (forward half) and <move>_rev
 
       // ---------- helpers ----------
       function twinkle(glow, sparks, a, b) {
@@ -283,6 +286,15 @@ TEMPLATE = r"""<!doctype html>
       }
       function show(id, at) { tl.set(id, { opacity: 1 }, at); }
       function slide(id, at, dur, x, ease) { tl.to(id, { x: x, duration: dur, ease: ease || "none" }, at); }
+      // travel on a round-trip move: slide only while the forward half plays (the reversed half steps backwards),
+      // `trips` round trips from `at` (= the move's start in plans.py); full=true slides through both halves
+      // (hops look the same reversed).
+      function travel(id, at, move, dx, trips, full) {
+        var f = CLIP[move], r = CLIP[move + "_rev"] || 0, per = dx / trips;
+        for (var k = 0; k < trips; k++) {
+          tl.to(id, { x: (per >= 0 ? "+=" : "-=") + Math.abs(per), duration: full ? f + r : f, ease: "sine.inOut" }, at + k * (f + r));
+        }
+      }
       function burst(ids, at) {
         ids.forEach(function (s, i) {
           tl.fromTo(s, { scale: 0.2, opacity: 0, rotation: 0 }, { scale: 1.2, opacity: 1, rotation: 90, duration: 0.35, ease: "back.out(2)", immediateRender: false }, at + i * 0.08);
@@ -298,8 +310,8 @@ TEMPLATE = r"""<!doctype html>
       reveal(".v-bed_lily", 4.4);
       reveal(".v-bed_max", 11.6);
       // Lily tiptoes to the window (verse 2)
-      slide(".v-bed_lily", 40.0, 6.5, -380, "sine.inOut");
-      slide(".v-bed_lily", 74.0, 4.0, -180, "sine.inOut");
+      travel(".v-bed_lily", 40.0, "shuffle", -380, 1);
+      travel(".v-bed_lily", 73.5, "shuffle", -180, 1);
       // a crayon cloud drifts across the window glass ('clouds go past')
       tl.set("#cloud", { x: 80, y: 150, opacity: 0 }, 49.0);
       tl.to("#cloud", { opacity: 0.95, duration: 0.8 }, 49.0);
@@ -315,11 +327,11 @@ TEMPLATE = r"""<!doctype html>
       tl.to(".v-bed_bunny", { y: 295, duration: 1.0, ease: "power2.in" }, 131.0);
       // Mom colours in at the left and walks in
       tl.set(".v-bed_mom", { x: -700 }, 113.5);
-      show(".v-bed_mom", 113.6);
-      slide(".v-bed_mom", 114.2, 5.0, 0);
+      show(".v-bed_mom", 113.55);
+      travel(".v-bed_mom", 113.6, "walk", 700, 1);
       // everyone tiptoes out to the left
-      [".v-bed_mom", ".v-bed_lily", ".v-bed_max", ".v-bed_bunny"].forEach(function (id, i) {
-        tl.to(id, { x: "-=1500", duration: 8.0, ease: "power1.in" }, 136.0 + i * 0.25);
+      [".v-bed_mom", ".v-bed_lily", ".v-bed_max", ".v-bed_bunny"].forEach(function (id) {
+        travel(id, 136.0, "shuffle", -1500, 2);
       });
 
       // ---------- crayon wipe to the garden 149.4-151 ----------
@@ -332,10 +344,10 @@ TEMPLATE = r"""<!doctype html>
         tl.to("#ff" + f, { x: (f % 2 ? 60 : -50), y: (f % 3 ? -40 : 30), duration: 12, ease: "sine.inOut", repeat: 8, yoyo: true }, 151 + f * 0.6);
       }
       // the family comes out of the glowing door (left) onto the lawn
-      [[".v-garden_mom", -480, 150.5, 6.5], [".v-garden_lily", -700, 151.0, 6.0], [".v-garden_max", -900, 151.5, 5.0], [".v-garden_bunny", -1100, 152.0, 6.8]].forEach(function (c) {
+      [[".v-garden_mom", -480, 150.5, "walk"], [".v-garden_lily", -700, 151.0, "walk"], [".v-garden_max", -900, 151.5, "run"], [".v-garden_bunny", -1100, 152.0, "jump"]].forEach(function (c) {
         tl.set(c[0], { x: c[1] }, 150);
         show(c[0], 150.2);
-        slide(c[0], c[2], c[3], 0);
+        travel(c[0], c[2], c[3], -c[1], 1, c[3] === "jump");
       });
       flare("#glow-garden", 177.6);
       // shooting star + parade (instrumental)
@@ -352,8 +364,8 @@ TEMPLATE = r"""<!doctype html>
       flare("#glow-garden", 223.8);
       flare("#glow-garden", 230.1);
       // goodnight, back inside through the door
-      [".v-garden_mom", ".v-garden_lily", ".v-garden_max", ".v-garden_bunny"].forEach(function (id, i) {
-        tl.to(id, { x: -1500, duration: 12.5, ease: "power1.in" }, 250.0 + i * 0.3);
+      [".v-garden_mom", ".v-garden_lily", ".v-garden_max", ".v-garden_bunny"].forEach(function (id) {
+        travel(id, 250.0, "walk", -1500, 2);
       });
 
       // ---------- bedtime picture 262-300 ----------

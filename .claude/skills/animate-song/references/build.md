@@ -21,8 +21,10 @@ off its word: check `artifacts/library_schedule.json` for the hero moves (e.g. t
 3. **TEMPLATE (HTML + GSAP)**: the scenes and effects. Every element and tween is a pure function of time on
    one paused timeline `window.__timelines["main"]`. Helpers in the JS:
    - `reveal(".v-<block>", t)`: the character colours itself in from the feet up (crayon wipe).
-   - `show(sel, t)`, `slide(sel, t, dur, x, ease)`: walk in / tiptoe out (clips play in place). Finish a travel
-     slide inside the forward half of the walk/run/shuffle (~3 s): the reversed half steps backwards.
+   - `show(sel, t)`; `travel(sel, t, move, dx, trips, full)` for walking in / tiptoeing out (clips play in place):
+     it slides only during the forward half of each round trip (the reversed half steps backwards), so start it at
+     the move's start in `plans.py` and give the move `trips` round trips (6 s each for walk/shuffle, 4 s run);
+     `full=true` slides through both halves (hops). `slide()` is for moving a character who is not stepping.
    - `twinkle(glow, sparks, a, b)`, `flare(glow, t)`, `burst(sparks, t)`: star glow and sparkles.
    - backgrounds swap with a clip-path wipe (bedroom -> garden) or a cross-dissolve (-> sleeping picture);
      the last scene has a slow push-in, then "The End" and the channel name, then a fade.
