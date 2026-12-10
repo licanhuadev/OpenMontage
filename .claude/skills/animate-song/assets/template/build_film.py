@@ -135,13 +135,16 @@ def schedule(block):
     for sg in sorted(segs, key=lambda x: x["a"]):
         a = max(sg["a"], cur)
         idle_fill(cur, a)
-        n = max(1, round(sg["d"] / L[sg["c"]]))
+        # one round trip = <move> (idle -> mid-move) + <move>_rev (exact reverse, back to idle on the same spot)
+        unit = [sg["c"], sg["c"] + "_rev"] if sg["c"] + "_rev" in L else [sg["c"]]
+        n = max(1, round(sg["d"] / sum(L[c] for c in unit)))
         for _ in range(n):
-            if a >= t1:
-                break
-            d = min(L[sg["c"]], t1 - a)
-            out.append((sg["c"], a, d))
-            a += d
+            for c in unit:
+                if a >= t1:
+                    break
+                d = min(L[c], t1 - a)
+                out.append((c, a, d))
+                a += d
         cur = a
     idle_fill(cur, t1)
     return ch, [(c, round(a, 3), round(d, 3)) for c, a, d in out]

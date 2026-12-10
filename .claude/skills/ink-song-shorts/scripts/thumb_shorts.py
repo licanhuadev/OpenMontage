@@ -21,6 +21,7 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("video"); ap.add_argument("time", type=float); ap.add_argument("title"); ap.add_argument("out")
     ap.add_argument("--badge", default="SING ALONG!")
+    ap.add_argument("--top", type=int, default=1430, help="y of the title card (default 1430, below the cast)")
     a = ap.parse_args()
     frame = Path(tempfile.gettempdir()) / "ink_thumb_frame_v.png"
     subprocess.run(["ffmpeg", "-v", "error", "-y", "-ss", str(a.time), "-i", a.video, "-frames:v", "1", str(frame)], check=True)
@@ -34,7 +35,7 @@ def main():
         size -= 4; f1 = ImageFont.truetype(F, size)
     lh = int(size * 1.12)
     w = max(d.textlength(l, font=f1) for l in lines)
-    top, pad = 1430, 44
+    top, pad = a.top, 44
     d.rounded_rectangle([540 - w / 2 - pad, top - 26, 540 + w / 2 + pad, top + lh * len(lines) + 34], radius=60, fill=CREAM + (245,), outline=PINK, width=10)
     for i, l in enumerate(lines):
         lw = d.textlength(l, font=f1)

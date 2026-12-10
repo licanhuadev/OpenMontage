@@ -3,14 +3,23 @@
  "clips": {
   "idle_static": 3.0,
   "idle_breathe": 6.833,
-  "wave": 3.0,
-  "jump": 3.4,
-  "walk": 5.733,
-  "run": 3.8,
-  "twist": 5.0,
-  "dance_spin": 5.0,
-  "dance_glide": 6.8,
-  "march": 6.0,
-  "shuffle": 6.0
+  "wave": 1.8,
+  "jump": 2.5,
+  "walk": 3.0,
+  "run": 2.0,
+  "twist": 2.5,
+  "dance_spin": 2.5,
+  "dance_glide": 3.4,
+  "march": 3.0,
+  "shuffle": 3.0,
+  "wave_rev": 1.8,
+  "jump_rev": 2.5,
+  "walk_rev": 3.0,
+  "run_rev": 2.0,
+  "twist_rev": 2.5,
+  "dance_spin_rev": 2.5,
+  "dance_glide_rev": 3.4,
+  "march_rev": 3.0,
+  "shuffle_rev": 3.0
  }
 }

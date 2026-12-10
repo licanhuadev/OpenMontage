@@ -4,8 +4,9 @@ BLOCKS[id] = (character, t0, t1, breathe_offset, segments)
   - one block = one character on screen in one location, from t0 to t1 (GLOBAL film seconds)
   - segments: S(move, start_s, wanted_duration_s). build_film.schedule() plays the library clip
     round(wanted / clip length) times from `start`, and fills the gaps with idle clips.
-  - moves (library clip seconds): wave 3.0, jump 3.4 (one jump), walk 5.74, run 3.8, twist 5.0,
-    dance_spin 5.0, dance_glide 6.8, march 6.0, shuffle 6.0 (tiptoe). Idle: idle_breathe 6.83, idle_static 3.0.
+  - moves are round trips (<move> then <move>_rev, back to standing on the same spot), seconds per round trip:
+    wave 3.6, jump 5.0 (two hops), walk 6.0, run 4.0, twist 5.0, dance_spin 5.0, dance_glide 6.8, march 6.0,
+    shuffle 6.0 (tiptoe). Idle: idle_breathe 6.83, idle_static 3.0. A segment plays round(wanted / round trip) of them.
   - travel (walk in, tiptoe out) is a GSAP slide of the character's class in build_film's JS: clips play in place.
   - breathe_offset is unused by the library path (kept for the old per-film perform path).
 """

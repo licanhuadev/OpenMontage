@@ -20,7 +20,7 @@ bvh_projection_bodypart_groups:
   - RightLeg
   - RightFoot
   - RightToeBase
-  method: pca
+  method: sagittal   # always the front view (normal = z), like idle; pca flipped some clips to a side view
   name: Lower Limbs
 - bvh_joint_names:
   - Hips
