@@ -2,7 +2,7 @@
 
 ## The family (same people as the bedtime stories)
 
-The family comes from the **Kids' Bedtime Picture Book Stories** series (`projects/_series/kids-bedtime-stories/`). In the ink songs they are stick figures, but they are the same characters: same names, ages, personalities, voices and signature details.
+The family comes from the sister channel **Kids' Bedtime Picture Book Stories** (`projects/_series/kids-bedtime-stories/`). In the ink songs they are stick figures, but they are the same characters: same names, ages, personalities, voices and signature details.
 
 | id | Who | Picture-book look (from `characters/prompts.md`) | Ink design (`InkFamily.DESIGN`) | Voice (Edge TTS) |
 |---|---|---|---|---|

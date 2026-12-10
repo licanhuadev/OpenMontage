@@ -33,8 +33,8 @@ Match `assets/style_examples/`.
   - length and age range;
   - chapters (`0:00 …`, one per verse/section);
   - a "Parents:" line on what the song practises (names, weather words, counting);
-  - the channel line, "Kids' Bedtime Picture Book Stories";
-  - about 7 hashtags: #NurseryRhymes #KidsSongs #SingAlong #ToddlerSongs #Preschool #KidsStories + one for the song.
+  - the channel line, "Doodle Family Sing-Along" (and, if wanted, a pointer to the sister channel Kids' Bedtime Picture Book Stories for bedtime stories with the same family);
+  - about 7 hashtags: #NurseryRhymes #KidsSongs #SingAlong #ToddlerSongs #Preschool #DoodleFamilySingAlong + one for the song.
 - **Thumbnail:**
   ```
   python .claude/skills/ink-songs/scripts/thumb.py projects/<id>/renders/final.mp4 <time> "TITLE IN CAPS" projects/<id>/renders/thumbnail.png

@@ -64,7 +64,7 @@ BEATS = [
      "Little flowers draw themselves next to the puddles. The family waves goodbye to the last cloud, then to the viewer.",
      {"mom": ["wave"], "lily": ["wave"], "max": ["wave"]}),
     ("p2_end", "End card (instrumental tail)", 2, "[Instrumental]", 24,
-     "Family stands together under the rainbow. 'The End' writes on; channel name 'Kids' Bedtime Picture Book Stories' fades in.",
+     "Family stands together under the rainbow. 'The End' writes on; channel name 'Doodle Family Sing-Along' fades in.",
      {}),
 ]
 
