@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: under-one-minute-reels
+expected_outcome: |
+  An approval-gate plan for a 1080x1920 reel of 60 s or less, built on a newly generated short ACE-Step song that keeps at least one named-character moment and the sun/rainbow payoff.

@@ -2,6 +2,8 @@
 
 A Short is 1080×1920 and at most 3:00. The reference is the Rain Shorts edition (163 s), bundled as `assets/template-shorts/` (scaffold with `new_episode.py <id> --shorts`).
 
+Converting an existing episode? The **ink-song-shorts** skill (`.claude/skills/ink-song-shorts/`) walks through it end to end. It also has `scripts/vocal_map.py` (Demucs per-second singing map) and `scripts/thumb_shorts.py` (1080×1920 series thumbnail).
+
 ## Make a new song take; don't cut the landscape one
 
 The user tried and rejected cutting the 5-minute song down: butt-joined cuts gave sudden voice jumps, fading to silence felt weird, and stem-filled gaps didn't work either. So:

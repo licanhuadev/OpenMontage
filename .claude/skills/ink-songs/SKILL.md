@@ -56,5 +56,5 @@ These each cost a debugging round on the first episode; the kit handles most, bu
 
 ## Other variants
 
-- **Mobile / YouTube Shorts:** don't cut the landscape song down; generate a fresh single take that fits ≤3:00 and lay it out in portrait. Read `references/shorts.md`.
+- **Mobile / YouTube Shorts:** don't cut the landscape song down; generate a fresh single take that fits ≤3:00 and lay it out in portrait. Read `references/shorts.md`. To convert an *existing* episode into a Short (or a Reel/TikTok under a minute), use the **ink-song-shorts** skill: it reads the episode, replans the lyrics to fit, and adds a Demucs vocal map and a portrait thumbnail.
 - **Crayon cast** (`projects/_series/kids-ink-songs/crayon_cast/`): colour crayon drawings of the family rigged for Meta AnimatedDrawings, used on Twinkle Twinkle Little Star. That is the `animated-drawing` route, not this ink kit; use it only if the user asks for the crayon look.
