@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en" data-resolution="portrait">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.14.2/dist/gsap.min.js"></script>
+    <script src="ink-theater.js"></script>
+    <script src="ink-puppet.js"></script>
+    <script src="clips.js"></script>
+    <script src="ink-family.js"></script>
+    <script src="film.js"></script>
+    <style>
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      @font-face { font-family: "InkHand"; src: url("assets/patrickhand.ttf") format("truetype"); font-display: block; }
+      html, body { width: 1080px; height: 1920px; overflow: hidden; background: #fcfbf8; }
+      #root { position: relative; width: 1080px; height: 1920px; overflow: hidden; background: #fbe39a; }
+      #scene { position: absolute; inset: 0; width: 1080px; height: 1920px; overflow: hidden; background: #fcfbf8; }
+      #scene svg { position: absolute; inset: 0; display: block; width: 1080px; height: 1920px; }
+      .cap { position: absolute; left: 0; width: 1080px; padding: 0 50px; text-align: center; font-family: "InkHand", cursive; color: #333; opacity: 0; line-height: 1.1; }
+      .lyric { top: 1390px; font-size: 82px; }
+      .chant { top: 220px; font-size: 140px; color: #e0892a; }
+      #title { top: 230px; font-size: 120px; }
+      #sub { top: 380px; font-size: 52px; color: #8a857a; }
+      #theend { top: 1400px; font-size: 124px; }
+      #channel { top: 1550px; font-size: 44px; color: #8a857a; }
+      #fade { position: absolute; inset: 0; background: #fcfbf8; opacity: 0; }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="163" data-width="1080" data-height="1920">
+      <section id="scene" class="clip" data-start="0" data-duration="163" data-track-index="1">
+        <svg viewBox="0 0 1080 1920" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <filter id="boil" x="-20%" y="-20%" width="140%" height="140%">
+              <feTurbulence id="boilTurb" type="fractalNoise" baseFrequency="0.013" numOctaves="1" seed="1" result="n"/>
+              <feDisplacementMap in="SourceGraphic" in2="n" scale="2.8"/>
+            </filter>
+            <clipPath id="winClip"><rect x="166" y="176" width="588" height="462"/></clipPath>
+          </defs>
+          <g id="world">
+            <g id="garden"></g>
+            <g id="outside" clip-path="url(#winClip)"></g>
+            <g id="room"></g>
+            <g id="cast"></g>
+            <g id="fx"></g>
+          </g>
+        </svg>
+        <div id="title" class="cap">Rain, Rain, Go Away</div>
+        <div id="sub" class="cap">a rainy day sing-along</div>
+        <div id="lyrics"></div>
+        <div id="theend" class="cap">The End</div>
+        <div id="channel" class="cap">Kids' Bedtime Picture Book Stories</div>
+        <div id="fade"></div>
+      </section>
+      <audio id="el-song" src="assets/song.mp3" data-start="0" data-duration="163" data-track-index="10" data-volume="1"></audio>
+    </div>
+    <script>window.__timelines = window.__timelines || {}; window.__timelines["main"] = window.buildFilm();</script>
+  </body>
+</html>

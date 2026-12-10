@@ -1,6 +1,6 @@
 """Series thumbnail: cream pill title with pink outline + pink badge (same look as the bedtime-story channel).
 
-  python projects/_series/kids-ink-songs/scripts/thumb.py <final.mp4> <time_s> "TITLE IN CAPS" <out.png> [--badge "SING ALONG!"] [--size 92]
+  python .claude/skills/ink-songs/scripts/thumb.py <final.mp4> <time_s> "TITLE IN CAPS" <out.png> [--badge "SING ALONG!"] [--size 92]
 
 Pick a time with NO lyric line on screen and a readable action (a jump, a wave).
 The frame is cropped 1600x900 from (160, 40) to drop the lyric band, then scaled to 1280x720.

@@ -1,11 +1,12 @@
 """Scaffold a new Kids' Ink Sing-Along episode build folder.
 
-    python projects/_series/kids-ink-songs/scripts/new_episode.py <project-id> [--title "Song Title"] [--sub "a ... sing-along"] [--duration 300]
+    python .claude/skills/ink-songs/scripts/new_episode.py <project-id> [--title "Song Title"] [--sub "a ... sing-along"] [--duration 300] [--shorts]
 
 Creates projects/<project-id>/build/ with:
   - engine files (ink-theater.js, ink-puppet.js, clips.js) copied from ink-theater/
-  - kit/ink-family.js (series cast + mocap engine + scenery helpers)
-  - template index.html + film.js (the Rain, Rain, Go Away reference episode) to edit
+  - assets/kit/ink-family.js (series cast + mocap engine + scenery helpers)
+  - template index.html + film.js (the Rain, Rain, Go Away reference episode) to edit;
+    --shorts uses the 1080x1920 YouTube Shorts edition (slide/star transitions) instead
   - assets/patrickhand.ttf (handwriting font, OFL)
 Drop the song at build/assets/song.mp3, then edit film.js (SCENERY / PLANS / LYRICS / CAMERA).
 Re-copy clips.js after adding moves with `node ink-theater/mocap/add-motion.mjs`.
@@ -16,7 +17,7 @@ import shutil
 from pathlib import Path
 
 REPO = Path(__file__).resolve().parents[4]
-KIT = Path(__file__).resolve().parents[1]
+SKILL = Path(__file__).resolve().parents[1]  # .claude/skills/ink-songs
 
 
 def main():
@@ -25,6 +26,7 @@ def main():
     ap.add_argument("--title")
     ap.add_argument("--sub")
     ap.add_argument("--duration", type=float)
+    ap.add_argument("--shorts", action="store_true", help="portrait 1080x1920 Shorts template")
     ap.add_argument("--force", action="store_true", help="overwrite an existing build/film.js")
     a = ap.parse_args()
 
@@ -33,13 +35,13 @@ def main():
     for src in ("ink-theater/ink-theater.js", "ink-theater/ink-puppet.js", "ink-theater/mocap/clips.js"):
         shutil.copy2(REPO / src, build)
     shutil.copy2(REPO / "ink-theater/assets/patrickhand.ttf", build / "assets")
-    shutil.copy2(KIT / "kit/ink-family.js", build)
+    shutil.copy2(SKILL / "assets/kit/ink-family.js", build)
     for name in ("index.html", "film.js"):
         dst = build / name
         if dst.exists() and not a.force:
             print(f"keep existing {dst.name} (use --force to overwrite)")
             continue
-        shutil.copy2(KIT / "template" / name, dst)
+        shutil.copy2(SKILL / ("assets/template-shorts" if a.shorts else "assets/template") / name, dst)
 
     html = (build / "index.html").read_text(encoding="utf-8")
     if a.title:
