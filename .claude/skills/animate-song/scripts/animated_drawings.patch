@@ -1,0 +1,139 @@
+diff --git a/animated_drawings/config.py b/animated_drawings/config.py
+index 52bfafc..c6f147d 100644
+--- a/animated_drawings/config.py
++++ b/animated_drawings/config.py
+@@ -230,7 +230,7 @@ class ControllerConfig():
+             self.output_video_path: Union[None, str] = controller_cfg['OUTPUT_VIDEO_PATH']
+             assert isinstance(self.output_video_path, (NoneType, str)), 'type is not None or str'
+             if isinstance(self.output_video_path, str):
+-                assert Path(self.output_video_path).suffix in ('.gif', '.mp4'), 'output video extension not .gif or .mp4 '
++                assert Path(self.output_video_path).suffix in ('.gif', '.mp4', '.frames'), 'output video extension not .gif, .mp4 or .frames '
+         except (AssertionError, ValueError) as e:
+             msg = f'Error in OUTPUT_VIDEO_PATH config parameter: {e}'
+             logging.critical(msg)
+diff --git a/animated_drawings/controller/video_render_controller.py b/animated_drawings/controller/video_render_controller.py
+index 2080e64..9331169 100644
+--- a/animated_drawings/controller/video_render_controller.py
++++ b/animated_drawings/controller/video_render_controller.py
+@@ -147,6 +147,8 @@ class VideoWriter():
+             return GIFWriter(controller)
+         elif output_p.suffix == '.mp4':
+             return MP4Writer(controller)
++        elif output_p.suffix == '.frames':
++            return PNGSequenceWriter(controller)
+         else:
+             msg = f'Unsupported output video file extension ({output_p.suffix}). Only .gif and .mp4 are supported.'
+             logging.critical(msg)
+@@ -181,6 +183,26 @@ class GIFWriter(VideoWriter):
+         ims[0].save(self.output_p, save_all=True, append_images=ims[1:], duration=self.duration, disposal=2, loop=0)
+ 
+ 
++class PNGSequenceWriter(VideoWriter):
++    """ OpenMontage patch: write each frame as a straight-alpha RGBA PNG into <name>.frames/ (smooth crayon edges). """
++
++    def __init__(self, controller: VideoRenderController) -> None:
++        assert isinstance(controller.cfg.output_video_path, str)
++        self.out_dir = Path(controller.cfg.output_video_path)
++        self.out_dir.mkdir(exist_ok=True, parents=True)
++        for old in self.out_dir.glob('f_*.png'):
++            old.unlink()
++        (self.out_dir / 'fps.txt').write_text(str(round(1 / controller.delta_t)))
++        self.n = 0
++
++    def process_frame(self, frame: npt.NDArray[np.uint8]) -> None:
++        cv2.imwrite(str(self.out_dir / f'f_{self.n:05d}.png'), frame)  # BGRA -> PNG with alpha
++        self.n += 1
++
++    def cleanup(self) -> None:
++        pass
++
++
+ class MP4Writer(VideoWriter):
+     """ Video writer for creating mp4 videos with cv2.VideoWriter """
+     def __init__(self, controller: VideoRenderController) -> None:
+diff --git a/animated_drawings/model/animated_drawing.py b/animated_drawings/model/animated_drawing.py
+index 341f8c5..1adb47e 100644
+--- a/animated_drawings/model/animated_drawing.py
++++ b/animated_drawings/model/animated_drawing.py
+@@ -399,7 +399,13 @@ class AnimatedDrawing(Transform, TimeManager):
+         for idx, bodypart_group_dict in enumerate(self.retarget_cfg.char_bodypart_groups):
+             bodypart_depth: np.float32 = np.mean([joint_depths[joint_name] for joint_name in bodypart_group_dict['bvh_depth_drivers']])
+             _bodypart_render_order.append((idx, bodypart_depth))
+-        _bodypart_render_order.sort(key=lambda x: float(x[1]))
++        # optional fixed layering: groups with 'render_order' sort by it (higher = drawn later = on top),
++        # mocap depth only breaks ties (e.g. keep arms always in front of the torso/trousers)
++        groups = self.retarget_cfg.char_bodypart_groups
++        if all('render_order' in g for g in groups):
++            _bodypart_render_order.sort(key=lambda x: (float(groups[x[0]]['render_order']), float(x[1])))
++        else:
++            _bodypart_render_order.sort(key=lambda x: float(x[1]))
+ 
+         # Add vertices belonging to joints in each segment group in the order they will be rendered
+         indices: List[npt.NDArray[np.int32]] = []
+diff --git a/torchserve/Dockerfile b/torchserve/Dockerfile
+index 886010d..c7f7198 100644
+--- a/torchserve/Dockerfile
++++ b/torchserve/Dockerfile
+@@ -1,46 +1,33 @@
+ # syntax = docker/dockerfile:1.2
++# Patched for 2026: the original miniconda base can no longer solve python 3.8,
++# and Debian bullseye moved off the main mirrors. Plain python:3.8 + pinned snapshot.
++FROM python:3.8-bullseye
++
++RUN echo "deb [check-valid-until=no] http://snapshot.debian.org/archive/debian/20240211T000000Z bullseye main" > /etc/apt/sources.list && \
++    echo "deb [check-valid-until=no] http://snapshot.debian.org/archive/debian-security/20240211T000000Z bullseye-security main" >> /etc/apt/sources.list && \
++    echo "deb [check-valid-until=no] http://snapshot.debian.org/archive/debian/20240211T000000Z bullseye-updates main" >> /etc/apt/sources.list && \
++    rm -f /etc/apt/sources.list.d/* && \
++    mkdir -p /usr/share/man/man1 && apt-get update && \
++    DEBIAN_FRONTEND=noninteractive apt-get install --no-install-recommends -y default-jre && \
++    rm -rf /var/lib/apt/lists/*
+ 
+-FROM continuumio/miniconda3:24.1.2-0
+-
+-# install os dependencies
+-RUN mkdir -p /usr/share/man/man1
+-RUN apt-get update && \
+-    DEBIAN_FRONTEND=noninteractive apt-get install --no-install-recommends -y \
+-    ca-certificates \
+-    curl \
+-    vim \
+-    sudo \
+-    default-jre \
+-    git \
+-    gcc \
+-    build-essential \
+-    && rm -rf /var/lib/apt/lists/*
+-
+-RUN conda install python=3.8.13 -y
+-
+-
+-# install python dependencies
+ RUN pip install openmim
+-RUN pip install torch==2.0.0
++RUN pip install torch==2.0.0 torchvision==0.15.1 --index-url https://download.pytorch.org/whl/cpu
+ RUN mim install mmcv-full==1.7.0
+ RUN pip install mmdet==2.27.0
+ RUN pip install torchserve
+ 
+-# bugfix for xtcocoapi, an mmpose dependency
+ RUN git clone https://github.com/jin-s13/xtcocoapi.git
+ WORKDIR xtcocoapi
+ RUN pip install -r requirements.txt
+ RUN python setup.py install
+ WORKDIR /
+ RUN pip install mmpose==0.29.0
+-RUN pip install torchvision==0.15.1  # solve torch version problem
+-RUN pip install numpy==1.24.4  #solve numpy version problem
++RUN pip install numpy==1.24.4
+ 
+-# prep torchserve
+ RUN mkdir -p /home/torchserve/model-store
+-RUN wget https://github.com/facebookresearch/AnimatedDrawings/releases/download/v0.0.1/drawn_humanoid_detector.mar -P /home/torchserve/model-store/
+-RUN wget https://github.com/facebookresearch/AnimatedDrawings/releases/download/v0.0.1/drawn_humanoid_pose_estimator.mar -P /home/torchserve/model-store/
++RUN wget -q https://github.com/facebookresearch/AnimatedDrawings/releases/download/v0.0.1/drawn_humanoid_detector.mar -P /home/torchserve/model-store/
++RUN wget -q https://github.com/facebookresearch/AnimatedDrawings/releases/download/v0.0.1/drawn_humanoid_pose_estimator.mar -P /home/torchserve/model-store/
+ COPY config.properties /home/torchserve/config.properties
+ 
+-# starting command
+-CMD /opt/conda/bin/torchserve --start --disable-token-auth --ts-config /home/torchserve/config.properties && sleep infinity
++CMD torchserve --start --disable-token-auth --ts-config /home/torchserve/config.properties && sleep infinity
