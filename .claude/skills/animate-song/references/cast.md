@@ -17,21 +17,29 @@ kit); keep their looks consistent with it when drawing scenes that show them (e.
 
 ## Moves (library clips, `assets/cast/<name>/library/`)
 
-Each clip starts and ends on the same relaxed standing pose, so any chain idle -> move -> idle is seamless.
+Every move is a **round trip**: `<move>.webm` eases (0.9 s, quaternion slerp) from the exact standing pose into
+the move, starting at the mocap frame closest to standing, and stops mid-move; `<move>_rev.webm` is the same
+frames played backwards, so it comes home to the standing pose on the same spot. The builders always play
+`<move>` then `<move>_rev` (and repeat the pair for longer segments), so idle -> move -> idle -> next move has no
+snap. Seconds below are the whole round trip; `library.json` lists each half.
 
-| Clip | Seconds | Reads as | Notes |
+| Clip | Round trip (s) | Reads as | Notes |
 |---|---|---|---|
 | `idle_static` | 3.0 | standing still | constant: can be cut anywhere |
 | `idle_breathe` | 6.83 | standing, gentle sway | use for longer waits |
-| `wave` | 3.0 | one big wave | greeting, "goodnight", reaching up to a star |
-| `jump` | 3.4 | one jump | hops, counting ("one, two, three" = 2 clips + sparkles) |
-| `walk` | 5.74 | walking in place | slide the character for travel |
-| `run` | 3.8 | running in place | slide faster |
+| `wave` | 3.6 | waving | greeting, "goodnight", reaching up to a star |
+| `jump` | 5.0 | two hops (one forward, one reversed) | hops, counting with sparkles |
+| `walk` | 6.0 | walking in place | slide the character for travel; the reversed half steps backwards, so finish the slide in the first ~4 s |
+| `run` | 4.0 | running in place | slide faster, same caveat |
 | `twist` | 5.0 | twisting dance / sway | kids' happy dance; quiet sway at low tempo |
 | `dance_spin` | 5.0 | spin | fast spins can squash an arm (paper-puppet warp) |
 | `dance_glide` | 6.8 | gliding dance | Mom's signature move |
 | `march` | 6.0 | marching | parades |
 | `shuffle` | 6.0 | tiptoe | sneaking, peeking, tiptoeing out |
+
+The legs are always drawn in the front view (`cmu_una_front.yaml`: Lower Limbs `sagittal`). With AnimatedDrawings'
+default `pca` some clips (wave, jump, twist, shuffle) switched to a side view with crossed legs and popped at
+every join.
 
 Not available: sitting (the `sit` clip bends the legs badly), lying down, touching or holding hands (each
 character is a separate clip). Show those with a painted still (e.g. the Twinkle sleeping picture) instead.

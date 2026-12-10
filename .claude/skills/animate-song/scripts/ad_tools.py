@@ -63,14 +63,29 @@ def load_clip(motion):
 
 
 def _mix(A, B, k):
+    """Blend two BVH frames: root position linearly, every joint rotation by quaternion slerp.
+    (Per-channel Euler lerp briefly twisted limbs the long way round: one-frame pops while easing into a move.)"""
     if k <= 0:
         return A
     if k >= 1:
         return B
+    from scipy.spatial.transform import Rotation as Rot
     out = [A[0] + (B[0] - A[0]) * k, A[1] + (B[1] - A[1]) * k, A[2] + (B[2] - A[2]) * k]
-    for a, b in zip(A[3:], B[3:]):  # euler angles: shortest way round
-        d = (b - a + 180.0) % 360.0 - 180.0
-        out.append(a + d * k)
+    ea = [A[i:i + 3] for i in range(3, len(A), 3)]
+    eb = [B[i:i + 3] for i in range(3, len(B), 3)]
+    qa = Rot.from_euler("ZYX", ea, degrees=True).as_quat()      # CHANNELS ... Zrotation Yrotation Xrotation
+    qb = Rot.from_euler("ZYX", eb, degrees=True).as_quat()
+    dot = (qa * qb).sum(1, keepdims=True)
+    qb = qb * (dot >= 0) - qb * (dot < 0)                          # shortest arc
+    dot = abs(dot).clip(-1, 1)
+    th = __import__("numpy").arccos(dot)
+    sn = __import__("numpy").sin(th)
+    small = sn < 1e-6
+    wa = __import__("numpy").where(small, 1 - k, __import__("numpy").sin((1 - k) * th) / __import__("numpy").where(small, 1, sn))
+    wb = __import__("numpy").where(small, k, __import__("numpy").sin(k * th) / __import__("numpy").where(small, 1, sn))
+    q = qa * wa + qb * wb
+    for e in Rot.from_quat(q).as_euler("ZYX", degrees=True):
+        out.extend(float(v) for v in e)
     return out
 
 
@@ -165,12 +180,16 @@ def render(name, motion, out, start=0.0, secs=None, w=600, h=800, cam=None, bvh=
 
 
 # ---------------- prerendered clip library ----------------
-# Every clip starts and ends on the exact idle pose, so the composition can cut idle -> move -> idle with no pop.
-# Moves loop inside their clip; repeat a clip back-to-back for longer actions.
-LIB = {  # move: (clip seconds, loop inside the clip)
-    "wave": (3.0, True), "jump": (3.4, False), "walk": (5.74, True), "run": (3.8, True), "twist": (5.0, True),
-    "dance_spin": (5.0, True), "dance_glide": (6.8, True), "march": (6.0, True), "shuffle": (6.0, True),
+# Round-trip clips: <move>.webm eases from the exact idle pose into the move (RAMP s) and stops mid-move;
+# <move>_rev.webm is the same frames played backwards, so it returns frame by frame to the idle pose at the same
+# spot. Films always play <move> then <move>_rev, so there is no snap between actions (the old 0.3 s blend back
+# to idle read as a jump).
+LIB = {  # move: (forward clip seconds, loop inside the clip, start in the mocap s = the frame closest to standing)
+    "wave": (1.8, True, 2.43), "jump": (2.5, False, 0.87), "walk": (3.0, True, 2.2), "run": (2.0, True, 0.03),
+    "twist": (2.5, True, 0.3), "dance_spin": (2.5, True, 5.77), "dance_glide": (3.4, True, 5.8),
+    "march": (3.0, True, 2.63), "shuffle": (3.0, True, 17.23),
 }
+RAMP = 0.9   # ease from the idle pose into the move
 IDLE_STATIC_S = 3.0   # constant idle pose: cut anywhere
 BREATHE = ("dance_glide", 0.14)  # idle_breathe = one glide cycle at 14%, ramped in/out so it starts/ends on idle
 
@@ -192,16 +211,24 @@ def library_bvhs():
     L = len(bf)
     out["idle_breathe"] = _write_bvh(header, [_mix(idle, bf[n], BREATHE[1] * min(_ss(n / FPS / 0.6), _ss((L - n) / FPS / 0.6)))
                                               for n in range(L)], "lib_idle_breathe")
-    for m, (secs, loop) in LIB.items():
+    for m, (secs, loop, off) in LIB.items():
         fr = load_clip(m)[1]
+        o = int(round(off * FPS))
         N = int(round(secs * FPS))
         frames = []
         for n in range(N):
-            k = n % len(fr) if loop else min(n, len(fr) - 1)
-            w = min(_ss(n / FPS / 0.3), _ss((N - 1 - n) / FPS / 0.3))
-            frames.append(_mix(idle, fr[k], w))
+            # frame 0 of every CMU clip is a T-pose reference frame: never play it, also not when looping
+            k = 1 + (o - 1 + n) % (len(fr) - 1) if loop else min(max(o + n, 1), len(fr) - 1)
+            frames.append(_mix(idle, fr[k], _ss(n / FPS / RAMP)))   # ease in, no ease out: _rev brings it home
         out[m] = _write_bvh(header, frames, f"lib_{m}")
     return out
+
+
+def reverse_clip(src, dst):
+    """Exact frame reverse of a VP9-alpha clip (decoded with libvpx so the alpha survives)."""
+    subprocess.run(["ffmpeg", "-v", "error", "-y", "-c:v", "libvpx-vp9", "-i", str(src), "-vf", "reverse",
+                    "-c:v", "libvpx-vp9", "-pix_fmt", "yuva420p", "-b:v", "0", "-crf", "24", "-row-mt", "1",
+                    "-auto-alt-ref", "0", str(dst)], check=True)
 
 
 def library(name, out_dir, only=None):
@@ -215,6 +242,10 @@ def library(name, out_dir, only=None):
         if only and clip not in only:
             continue
         render(name, f"lib_{clip}", out_dir / f"{clip}.webm", bvh=bvh)
+    for m in LIB:
+        lens[m + "_rev"] = lens[m]
+        if not only or m in only:
+            reverse_clip(out_dir / f"{m}.webm", out_dir / f"{m}_rev.webm")
     (out_dir / "library.json").write_text(json.dumps({"fps": FPS, "clips": lens}, indent=1))
 
 

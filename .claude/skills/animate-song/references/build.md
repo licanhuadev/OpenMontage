@@ -8,7 +8,9 @@ quickest path is to edit them section by section.
 `BLOCKS[id] = (character, t0, t1, 0, [S(move, start, wanted_duration), ...])`, times in **global film seconds**.
 A block is one character in one location (Twinkle: `bed_lily` 4-150 s, `garden_lily` 150-263 s). Write moves from
 the scene plan, anchored to the vocal timings (a wave on the character's name, jumps on a count). Overlapping
-segments are pushed later; gaps become idle. Repeats = round(wanted / clip length).
+segments are pushed later; gaps become idle. Each move plays as a round trip (`<move>` then `<move>_rev`, back to
+standing on the same spot); repeats = round(wanted / round-trip length). A round trip can push the next move
+off its word: check `artifacts/library_schedule.json` for the hero moves (e.g. the wave on a name).
 
 ## build_film.py: layout, scenes, effects
 
@@ -19,7 +21,10 @@ segments are pushed later; gaps become idle. Repeats = round(wanted / clip lengt
 3. **TEMPLATE (HTML + GSAP)**: the scenes and effects. Every element and tween is a pure function of time on
    one paused timeline `window.__timelines["main"]`. Helpers in the JS:
    - `reveal(".v-<block>", t)`: the character colours itself in from the feet up (crayon wipe).
-   - `show(sel, t)`, `slide(sel, t, dur, x, ease)`: walk in / tiptoe out (clips play in place).
+   - `show(sel, t)`; `travel(sel, t, move, dx, trips, full)` for walking in / tiptoeing out (clips play in place):
+     it slides only during the forward half of each round trip (the reversed half steps backwards), so start it at
+     the move's start in `plans.py` and give the move `trips` round trips (6 s each for walk/shuffle, 4 s run);
+     `full=true` slides through both halves (hops). `slide()` is for moving a character who is not stepping.
    - `twinkle(glow, sparks, a, b)`, `flare(glow, t)`, `burst(sparks, t)`: star glow and sparkles.
    - backgrounds swap with a clip-path wipe (bedroom -> garden) or a cross-dissolve (-> sleeping picture);
      the last scene has a slow push-in, then "The End" and the channel name, then a fade.

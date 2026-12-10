@@ -1,6 +1,6 @@
 ---
 name: animate-song
-description: Make a kids' song / nursery-rhyme / lullaby music video in the CRAYON style — the family (Mom, Lily, Max and Bunny) as a child's crayon drawings that colour themselves in and move with real motion capture (Meta AnimatedDrawings rigs + a prerendered mocap clip library, so no character rendering per film), over crayon backgrounds, with a sung ACE-Step song, rendered with HyperFrames — like "Twinkle, Twinkle, Little Star" on Kids' Bedtime Picture Book Stories. Use this whenever the user asks for a crayon / animated-drawing / AnimatedDrawings / "like Twinkle Twinkle" kids' song or lullaby, wants to reuse the crayon characters or their clip library, or asks for another bedtime-channel sing-along with the crayon family, even if they don't say "skill". Not for the ink stick-figure songs (ink-songs skill, Doodle Family Sing-Along) or narrated bedtime stories (watercolor storytime kit).
+description: Make a kids' song / nursery-rhyme / lullaby music video in the CRAYON style — the family (Mom, Lily, Max and Bunny) as a child's crayon drawings that colour themselves in and move with real motion capture (Meta AnimatedDrawings rigs + a prerendered mocap clip library, so no character rendering per film), over crayon backgrounds, with a sung ACE-Step song, rendered with HyperFrames — like "Twinkle, Twinkle, Little Star" on Kids' Bedtime Picture Book Stories. Use this whenever the user asks for a crayon / animated-drawing / AnimatedDrawings / "like Twinkle Twinkle" kids' song or lullaby, wants to reuse the crayon characters or their clip library, or asks for another bedtime-channel sing-along with the crayon family, including a vertical / mobile / YouTube Shorts version of a crayon song (under 3 minutes), even if they don't say "skill". Not for the ink stick-figure songs (ink-songs skill, Doodle Family Sing-Along) or narrated bedtime stories (watercolor storytime kit).
 ---
 
 # Animate Song: crayon-cast sing-alongs
@@ -20,16 +20,18 @@ engine; confirm only the song, the verse ideas (which character gets which verse
 | Path | Use |
 |---|---|
 | `assets/cast/<mom,lily,max,bunny>/` | rig (`char_cfg.yaml`), cut-out (`texture.png`, `mask.png`), drawing, joint overlay |
-| `assets/cast/<name>/library/` | **the prerendered clips** (idle_static, idle_breathe, wave, jump, walk, run, twist, dance_spin, dance_glide, march, shuffle) + `library.json` lengths |
+| `assets/cast/<name>/library/` | **the prerendered clips** (idle_static, idle_breathe, and each move as a round trip: `wave` + `wave_rev`, jump, walk, run, twist, dance_spin, dance_glide, march, shuffle) + `library.json` lengths |
 | `assets/template/plans.py`, `build_film.py` | the Twinkle film: character moves per block, and the HyperFrames builder (layout, scenes, FX, lyric alignment, clip scheduling) |
-| `assets/style_examples/` | Twinkle thumbnail, description, contact sheet, cast sheet |
-| `scripts/new_episode.py` | scaffold `projects/<id>/` with the two template files |
+| `assets/template-shorts/` | the Twinkle **Short** (1080x1920, 168 s): portrait builder + example sections/lyrics |
+| `assets/style_examples/` | Twinkle thumbnail, description, contact sheet, cast sheet; `*_shorts.*` for the Short |
+| `scripts/new_episode.py` | scaffold `projects/<id>/` with the template files (`--shorts` for a Short) |
 | `scripts/thumb.py` | crayon-style thumbnail from a film frame |
 | `scripts/ad_tools.py`, `fix_masks.py`, `*.patch`, `cmu_una*.yaml` | AnimatedDrawings tooling: only to re-render a library or add a character |
 | `scripts/pipeline_examples/` | the Twinkle checkpoint writers (proposal -> publish) |
 | `references/cast.md` | who the family are, sizes, every move with its length and what it reads as, scene prompts |
 | `references/build.md` | editing `plans.py` and `build_film.py`, lyrics, lint, render, contact-sheet QA |
 | `references/pipeline.md` | gates and schema traps, the ACE-Step song recipe, the YouTube package |
+| `references/shorts.md` | **YouTube Shorts**: replan, one fresh song take, portrait layout, slide/star transitions, package |
 | `references/library.md` | re-rendering the library, adding a move or a character (Docker + rigging) |
 
 Song tools are shared with the ink kit: `.claude/skills/ink-songs/scripts/song_tools.py` (`words` for timings).
@@ -58,12 +60,19 @@ approved. Read `references/pipeline.md` first.
 9. **Package:** CRF 19 upload copy, thumbnail (`thumb.py`), description in the house style, then the assets / edit
    / compose / publish checkpoints. **Never upload**; the channel is Kids' Bedtime Picture Book Stories.
 
+## Shorts
+
+For a vertical / mobile / Shorts version (usually of an existing episode), read `references/shorts.md`: it
+follows the ink-song-shorts rules (one new ACE-Step take written for the Short, never cut the long song;
+under 3:00; slide and star transitions in the gaps between verses) with the same cast and clip library.
+
 ## Things that will bite you
 
 - **Don't re-render characters for a film.** If a move looks wrong, change the plan or the layout. Re-render a
   library only for a rig or render fix (`references/library.md`), one character at a time.
-- **Every move passes through the standing pose.** That is what makes the joins seamless; plan moves as
-  separate beats (wave, then spin), not as a continuous blend, and round durations to whole clips.
+- **Every move is a round trip.** `<move>` eases out of the standing pose, `<move>_rev` plays it backwards home
+  to the same pose and spot; the builders always schedule the pair, so the joins are seamless. Plan moves as
+  separate beats (wave, then spin) and round durations to whole round trips (`references/cast.md`).
 - **Clips play in place.** Walking in, running out, a parade across the lawn: slide the character's class with GSAP.
 - **Tween the class, not a clip:** one character is 30-60 `<video>` pieces sharing `.v-<block>`.
 - **ACE-Step drops verses and swaps names.** One good take in four is normal; transcribe every take.
