@@ -1,6 +1,6 @@
 """Vertical (1080x1920) Shorts thumbnail in the series look: cream pill title with pink outline + pink badge.
 
-  python scripts/thumb_shorts.py <final.mp4> <time_s> "LINE 1|LINE 2" <out.png> [--badge "SING ALONG!"]
+  python .claude/skills/ink-songs/scripts/thumb_shorts.py <final.mp4> <time_s> "LINE 1|LINE 2" <out.png> [--badge "SING ALONG!"]
 
 The frame is cropped slightly (x 60..1020, y 60..1767) and scaled back to 1080x1920 so the cast reads larger;
 the title sits in the empty lower band (no lyric on screen at the chosen time).
