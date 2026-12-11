@@ -51,7 +51,7 @@ python .claude/skills/ink-songs/scripts/song_tools.py words words.json part1.fla
 
 Build `LYRICS` in `film.js` as `[start, end, text]`, using whisper's word times only as anchors (it mishears sung words: "Rain" as "Ring"); the text is always your lyric sheet. Add the part-1 length (150 s) to every part-2 time. Show a line from its first word to the next line's first word.
 
-For finer mapping (e.g. where exactly the voice stops in an instrumental), separate the vocals with Demucs (`--two-stems=vocals`) and look at the vocal level.
+For a finer edge (e.g. where exactly the voice comes back after an instrumental, where whisper often invents "thanks for watching"), crop 20–30 s around it with ffmpeg, transcribe just that clip with word timestamps and `condition_on_previous_text=False`, and add the crop start back. Don't separate vocals with Demucs; the word timings are enough.
 
 ## Spoken lines (optional): the family's own voices
 

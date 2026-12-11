@@ -21,11 +21,12 @@ crayon cast.
    not "bouncy"). Then:
    - word timings: `PYTHONIOENCODING=utf-8 python .claude/skills/ink-songs/scripts/song_tools.py words <takes>/words_all.json <takes>/s*.flac`
      (without the env var it crashes on Windows printing a 🎶);
-   - vocal map per take: `python .claude/skills/ink-song-shorts/scripts/vocal_map.py <take> --out <takes>/sep`
-     (first run builds a Demucs venv; if it fails once on a uv trampoline error, just run it again).
+   - section edges from those word timings (first word to last word + ~0.5 s); where whisper invents words over an
+     instrumental, re-transcribe a cropped 20-30 s clip and add the crop start back. Don't use Demucs: the take is
+     one whole song with no joins.
    Pick the take that sings every name in its own verse **and** leaves a gap of 3-5 s between verses (the slides
    need it). Twinkle: seed 31337, verses at 10/36/62/88/114/140 s, singing ends 161 s.
-4. **sections.json** (`assets/music/`): `dur`, verse edges `v1..v6` ([sung start, end] from the vocal map),
+4. **sections.json** (`assets/music/`): `dur`, verse edges `v1..v6` ([sung start, end] from the word timings),
    `names` (word time of each name), scene cues (`in_lily`, `out`, `spin`, `reach`, `home`, `end`) and
    transitions `tr1..tr4` in the middle of the gaps. Copy the chosen take's words to `assets/music/words.json`
    (`{"part1": [...]}`) and trim the song:
