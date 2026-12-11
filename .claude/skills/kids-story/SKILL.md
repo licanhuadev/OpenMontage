@@ -63,13 +63,20 @@ Research, edit and compose are ungated: run `checkpoint.py <id> <stage>`. The ch
 
 The user looks closely and catches every slip, so check each candidate before you pick it:
 - **Counts:** exactly the number of animals or objects the story says. Watch for one parrot that should be two, merged animals, or a doubled ship.
-- **Anatomy:** no beak missing, no human fingers on wings or claws, no extra tails or legs.
+- **Anatomy:** count each character's eyes, ears and legs. A face in profile shows one eye, and the user reads that as a missing eye, so ask for faces turned toward the viewer. Also check for a missing beak, human fingers on wings or claws, extra tails, and an animal standing on two legs in boots.
+- **Design details:** the hero's fixed features match every time (the Gingerbread Man's three buttons in a line, not two, and not on his hips).
+- **Hidden things:** look inside stoves, windows, doorways and the background. A toy asleep in the fire, or a second grandfather in the doorway, is easy to miss at sheet size.
 - **Text:** no garbled writing (on hulls, signs, hats) and no speech bubbles.
 - **Story match:** the right state (asleep vs. awake), the prop the narration mentions, the right mood.
 
-If neither candidate passes, rewrite the prompt and run it again at batch 4. The fixes that work:
-- Say "only one X".
-- Place each item ("one on the left, one in the middle…").
+Contact sheets are too small for these checks. Look at each candidate at about 1150 px wide, and before the assets gate look again at every pick, six to a sheet.
+
+**When a candidate is right except for one detail, edit it rather than redrawing it.** Run `flux2-klein-9b-edit` with the picture as image 1 and one change (references/pipeline.md, "Fixing a picture by editing"). On the Gingerbread Man, moving his buttons this way kept everything else exactly as it was. Redrawing the same picture took 3–4 rounds, because each redraw brought new slips (a doubled grandfather, two buttons again, four farmers).
+
+Redraw only when the whole picture is wrong. Then rewrite the prompt and run it again at batch 4. The fixes that work:
+- Say "only one X", or "only two grown-ups in the whole picture".
+- Place each item ("one on the left, one in the middle…"), including buttons and eyes.
+- Put a must-have detail in its own sentence near the end of the prompt. The same detail buried in a character description gets ignored.
 - Name what the character is doing instead of what to avoid.
 - Say "No bird in the picture" when the parrot shouldn't be there.
 
@@ -82,6 +89,6 @@ Each of these cost a round on earlier episodes:
 - **Gateway output files appear only after `get_job`.** A finished job has no file on disk until you call `get_job` on it, so call it before you copy or wait on files.
 - **Count badges are positioned on the rendered frame, not the source picture.** The camera move crops and shifts the picture. The badges also must not touch the question pill at the top. After the render, grab a frame late in the counting pause and adjust `COUNT_BADGES`. Then re-render only that stretch (`--frames=a-b --muted`) and overlay it into the master with ffmpeg, copying the audio unchanged. Don't re-render the whole hour.
 - **Wan clips morph late.** Hands, crowds and small animals melt after 2–3 s. Pick calm wide shots or a single character for clips, check frames at 0.5, 2.5 and 4.6 s, and use `CLIP_TRIM` in `story.py` to keep only the clean start.
-- **Long renders hide progress.** With `--log=error` there's no progress bar, and the partial file can't be read until it's finished. Expect about 70 minutes for 12 minutes of video at `--concurrency=20`. Keep TEMP and TMP on D:, because C: is nearly full.
+- **Long renders hide progress.** With `--log=error` there's no progress bar, and the partial file can't be read until it's finished. Expect roughly 25 minutes for 12 minutes of video at `--concurrency=28 --gl=angle` (a 300-frame test ran ~3x faster than the old 70-minute renders without `--gl=angle`). Keep TEMP and TMP on D:, because C: is nearly full.
 - **Voices run about 0.93× the word-count estimate.** A 12.9-minute script estimate became a 12-minute video. Aim the estimate at 12.5–13.5 minutes.
 - **Open JSON as UTF-8.** Windows defaults to gbk; the scripts already handle it, but code you add must too.
