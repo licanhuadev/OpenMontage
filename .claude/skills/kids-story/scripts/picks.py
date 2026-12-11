@@ -5,7 +5,7 @@
 
 assets/images/picks.txt has one line per picture: `<key> <job_id> image_<n>`; a later line for the
 same key wins, so append a redo's pick instead of editing. Gateway files only exist on disk after
-get_job has been called for that job.
+get_job has been called for that job. Edit results (flux2-klein-9b-edit, ~1360x768) are scaled to 1536x864.
 """
 import shutil
 import sys
@@ -13,6 +13,8 @@ import sys
 from PIL import Image, ImageDraw, ImageFont
 
 from _story import GATEWAY_OUTPUTS, load_story, paths, project_id
+
+SIZE = (1536, 864)  # every story picture; flux2-klein-txt2img makes this size directly
 
 pid = project_id()
 cmd = sys.argv[2] if len(sys.argv) > 2 else "copy"
@@ -31,7 +33,11 @@ if cmd == "copy":
         if not src.exists():
             missing.append(f"{k}: {src} (call get_job on {job} first)")
             continue
-        shutil.copy(src, P["img"] / f"{k}.png")
+        im = Image.open(src)
+        if im.size == SIZE:
+            shutil.copy(src, P["img"] / f"{k}.png")
+        else:  # flux2-klein-9b-edit returns ~1 MP (1360x768); scale it to the episode's picture size
+            im.convert("RGB").resize(SIZE, Image.LANCZOS).save(P["img"] / f"{k}.png")
     todo = [k for k in s.PICTURES if not (P["img"] / f"{k}.png").exists()]
     print(f"copied {len(picks) - len(missing)}; still missing: {todo or 'none'}")
     for m in missing:

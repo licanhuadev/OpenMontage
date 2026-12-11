@@ -59,7 +59,9 @@ python $S/gen_voices.py $ID > projects/$ID/assets/audio/gen_voices.log 2>&1     
 3. Queue all pictures with `wait_s=0`, plus the 2 music takes. Keep a `key → job_id` list in `assets/images/map.txt`.
 4. View each finished job with `get_job` and `return_image=true`, and **check every candidate** (SKILL.md, "Checking pictures"). Batch-4 jobs are the risky ones (counts, groups).
 5. Record each pick as you decide: append `<key> <job_id> image_<n>` to `assets/images/picks.txt`.
-6. For a picture that fails, rewrite its prompt in story.py and queue it again at batch 4 with a new seed. Fix story.py rather than the JSON, so the record stays true.
+6. For a picture that fails, choose how to fix it:
+   - **One detail wrong:** edit the picture (see "Fixing a picture by editing" below).
+   - **Whole picture wrong:** rewrite its prompt in story.py and queue it again at batch 4 with a new seed. Fix story.py rather than the JSON, so the record stays true.
 7. Run `python $S/picks.py $ID copy`. It reports keys still missing, and jobs whose files aren't on disk yet: **files appear only after `get_job`**, so call `get_job` on those.
 8. **Music:**
    - Copy both takes' flac files to `assets/music/` (paths come from `get_job`).
@@ -80,6 +82,21 @@ python $S/gen_voices.py $ID > projects/$ID/assets/audio/gen_voices.log 2>&1     
     ```
 11. Send the user the picks sheets and the clip-frame sheet, and give the real total minutes. Say which pictures you redid and why, and any compromise (e.g. "p20 has no shell; the narration there doesn't mention it").
 
+### Fixing a picture by editing
+
+Use `flux2-klein-9b-edit` (read its `describe_workflow` once). Its params are `prompt`, `image_1`…`image_6`, `seed` and `steps` (4).
+
+1. The gateway rejects local paths, so serve the candidate over http: put a copy in a folder, run `python -m http.server 8765 --bind 127.0.0.1` there in the background, and pass `image_1: http://127.0.0.1:8765/<file>.png`.
+2. Write one change per edit as plain sentences. First the change, then what stays the same:
+   > In image 1, change only the Gingerbread Man's buttons: give him exactly three small round red candy buttons in a straight vertical line down the middle of his tummy, one near his neck, one in the middle of his tummy and one just above his legs, and paint over the two red buttons on his hips with plain golden-brown cookie. Keep everything else in image 1 exactly the same: his face, pose and icing, the grandmother and grandfather in the doorway, the cottage, the pumpkins, the soft watercolor and pencil style, the colours and the sunny light.
+3. Run 2 seeds. One may leave a smudge where something was painted over, so compare each result with the original at full size.
+4. Record the pick as `<key> <job_id> image_1` in `picks.txt`. The edit comes out about 1360×768, and `picks.py copy` scales it to 1536×864; at that size it looked as sharp as the original.
+5. Add a note in story.py beside the picture's prompt saying the pick is an edited redraw, so a later regeneration knows to re-apply the edit.
+
+**Character references for a new picture.** Pass approved pictures as image 1 and image 2 and describe the new scene in full ("The orange fox from image 1 … The Gingerbread Man from image 2 …"). In a test, the fox kept its face, ears, tail and black legs from p16 far more closely than a text-only redraw does. Two caveats:
+- The result borrows image 1's background, so describe the new setting in detail.
+- Counts still aren't guaranteed: the Gingerbread Man showed two buttons. Check the candidate like any other.
+
 ## 5. Edit
 
 ```
@@ -91,11 +108,11 @@ Check the mix: `ffmpeg -i projects/$ID/assets/audio/mix.m4a -af ebur128=peak=tru
 
 ## 6. Compose: render, check, fix
 
-Render in the background (about 70 min for a 12-minute episode):
+Render in the background (roughly 25 min for a 12-minute episode with --gl=angle):
 ```
 cd remotion-composer && mkdir -p /d/tmp/remotion && TEMP='D:\tmp\remotion' TMP='D:\tmp\remotion' \
   npx remotion render src/index.tsx Explainer ../projects/$ID/renders/<id_with_underscores>.mp4 \
-  --props=public/demo-props/$ID.json --concurrency=20 --log=error > ../projects/$ID/renders/render.log 2>&1
+  --props=public/demo-props/$ID.json --concurrency=28 --gl=angle --log=error > ../projects/$ID/renders/render.log 2>&1
 ```
 - Export the 1080p master only; no 720p copy.
 - While it runs, the only progress sign is the growing `D:/tmp/remotion/react-motion-render*/pre-encode.mp4`.
@@ -114,7 +131,7 @@ Look at `review/render_frames.jpg` and `review/pauses.jpg`. Typical problems are
 2. Find the overlay's `in_seconds` and `out_seconds` in the props. Frames = seconds × 30.
 3. Render only that stretch, with a little margin, from `remotion-composer`:
    ```
-   npx remotion render src/index.tsx Explainer D:/tmp/remotion/fix.mp4 --props=public/demo-props/$ID.json --concurrency=20 --frames=<a>-<b> --muted
+   npx remotion render src/index.tsx Explainer D:/tmp/remotion/fix.mp4 --props=public/demo-props/$ID.json --concurrency=28 --frames=<a>-<b> --gl=angle --muted
    ```
 4. Splice it in, re-encoding the video and copying the audio unchanged:
    ```
