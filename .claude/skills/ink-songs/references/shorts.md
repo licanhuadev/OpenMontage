@@ -2,7 +2,7 @@
 
 A Short is 1080×1920 and at most 3:00. The reference is the Rain Shorts edition (163 s), bundled as `assets/template-shorts/` (scaffold with `new_episode.py <id> --shorts`).
 
-Converting an existing episode? The **ink-song-shorts** skill (`.claude/skills/ink-song-shorts/`) walks through it end to end. It also has `scripts/vocal_map.py` (Demucs per-second singing map) and `scripts/thumb_shorts.py` (1080×1920 series thumbnail).
+Converting an existing episode? The **ink-song-shorts** skill (`.claude/skills/ink-song-shorts/`) walks through it end to end. It also has `scripts/thumb_shorts.py` (1080×1920 series thumbnail).
 
 ## Make a new song take; don't cut the landscape one
 
@@ -12,7 +12,7 @@ The user tried and rejected cutting the 5-minute song down: butt-joined cuts gav
 - Put `[Instrumental]` between sections; each gives a natural ~5 s break for a transition.
 - Generate **one ACE-Step take of about 165 s** (fits the 240 s limit), bpm 112, series style prompt + `hand claps, bouncy`.
 - Check names as usual (of 4 seeds only seed 7 had Lily → Max → Mommy in the right verses). A short `[Outro]` line may be dropped; let the instrumental tail carry the "Hooray" and The End.
-- Map the vocals: Demucs `--two-stems=vocals` (it ran from a uv venv in the scratchpad; `uv run --with` failed), plus per-line timings from `song_tools.py words`. Choreograph directly on the take's timeline; no time remapping.
+- Time the sections from the word timings (`song_tools.py words`); re-transcribe a cropped clip where whisper invents words over an instrumental. Don't use Demucs: the take is one whole song with no joins. Choreograph directly on the take's timeline; no time remapping.
 
 ## Portrait layout
 

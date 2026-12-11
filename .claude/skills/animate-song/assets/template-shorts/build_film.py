@@ -7,7 +7,7 @@ Crayon cast from the animate-song skill: every character is a chain of PRERENDER
 (.claude/skills/animate-song/assets/cast/<name>/library, idle -> move -> idle). No character rendering.
 
 Scenes: window (v1-v2) -slide-> bed (v3) -slide-> door (v4) -star-> garden (v5-v6) -star-> sleeping picture.
-Everything is timed from T (section edges of the chosen ACE-Step take, from the vocal map + word timings).
+Everything is timed from T (section edges of the chosen ACE-Step take, from its word timings).
 
     python build_film.py
 """

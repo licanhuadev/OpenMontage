@@ -7,7 +7,7 @@ description: Companion to the ink-songs skill. Turn an existing Kids' Ink Sing-A
 
 Re-make a finished ink sing-along (desktop, ~5 min, 1920×1080) as a **vertical YouTube Short**: 1080×1920, **≤ 180 s** (YouTube's Shorts maximum), one natural continuous song, same family and look.
 
-This skill builds on the **ink-songs** skill (`.claude/skills/ink-songs/`), which owns the series kit, scaffold, song tools and the portrait template. Read its `SKILL.md` and `references/shorts.md` first. This skill adds the workflow for converting an *existing* episode, plus two helpers: `scripts/vocal_map.py` and `scripts/thumb_shorts.py`.
+This skill builds on the **ink-songs** skill (`.claude/skills/ink-songs/`), which owns the series kit, scaffold, song tools and the portrait template. Read its `SKILL.md` and `references/shorts.md` first. This skill adds the workflow for converting an *existing* episode, plus a helper, `scripts/thumb_shorts.py`.
 
 The reference result is the Rain, Rain, Go Away Short (163 s), made from `projects/rain-rain-go-away/`. `projects/` is gitignored, so that project may exist in only one checkout, or none. Its film is bundled as `.claude/skills/ink-songs/assets/template-shorts/film.js`. Read it before writing a new film; it is the shape every new Short should take.
 
@@ -82,7 +82,7 @@ Rain went from 10 sung blocks to 7.
 
 Other settings:
 - **Tempo:** bpm about 10% faster than the desktop song (100 → 112) for a bouncier feel. Add `hand claps, bouncy` to the series style prompt.
-- **Breaks:** ACE-Step leaves about 5 s of music between 4-line verses even without a tag. That's enough room for a slide (Rain's Lily → Max → Mommy slides used these untagged gaps). Add an `[Instrumental]` line where you want a longer breath: before the big change (the star into a new set) and around the payoff. Either way, every transition goes in a gap, and the vocal map shows where the gaps really are.
+- **Breaks:** ACE-Step leaves about 5 s of music between 4-line verses even without a tag. That's enough room for a slide (Rain's Lily → Max → Mommy slides used these untagged gaps). Add an `[Instrumental]` line where you want a longer breath: before the big change (the star into a new set) and around the payoff. Either way, every transition goes in a gap, and the word timings show where the gaps really are. A take can also sing verses back to back: the Twinkle Short's seed 7 left under 1 s between its first three verses, so its slides had to be shortened (`HALF` 0.6) to fit. If slides between character verses matter, put an `[Instrumental]` line between those verses too.
 - **Outro:** a short `[Outro]` line is often dropped by ACE-Step, which leaves an instrumental tail. That's fine: the tail carries the celebration and The End. Don't put an important lyric there.
 
 Use `templates/lyrics.example.txt` as the pattern.
@@ -118,13 +118,15 @@ python .claude/skills/ink-songs/scripts/song_tools.py words <takes>/words_all.js
 
 This takes about 10 min on CPU, so run it in the background. Pick the take where every name lands in its own verse, in order. If none qualifies, run 4 more seeds before settling.
 
-Then map exactly where the singing sits:
+Then write down a section table from the chosen take's word timings:
+- **Sung start** of a section is its first word.
+- **Sung end** is its last word + about 0.5 s.
+- **Breaks** are the gaps between sections.
+- **The music end** is the take's length; ACE-Step leaves an instrumental tail after the last line.
 
-```bash
-python .claude/skills/ink-song-shorts/scripts/vocal_map.py <takes>/s<seed>.flac
-```
+**Don't use Demucs or vocal separation.** The user ruled it out: the song is one whole regenerated take with no joins, so the word timings are enough.
 
-Write down a section table (sung start–end per verse, the breaks, where the music ends). Whisper word times are only anchors; it mishears sung words and invents "thanks for watching" over instrumentals. The vocal map is the truth for section edges.
+Whisper mishears sung words and invents phrases over instrumentals ("thanks for watching", "subscribe"), often right where a section starts. Where a section edge is unclear, re-transcribe just that stretch: crop 20–30 s with ffmpeg (`-ss <start> -t 25`), transcribe it with word timestamps and `condition_on_previous_text=False`, and add `<start>` back to the times. On the Twinkle Short this pinned the bridge's "Look!" (92.5 s), which the full pass had hidden under "thanks for watching".
 
 Trim and fade the take to the film length:
 
