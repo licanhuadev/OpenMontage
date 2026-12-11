@@ -1,0 +1,177 @@
+{
+ "version": "1.0",
+ "concept_options": [
+  {
+   "id": "c1",
+   "title": "Yo-Ho, Where Did Coco Go?",
+   "hook": "Help Captain Barnaby call his lost parrot: 'Yo-ho, yo-ho, where did Coco go?'",
+   "narrative_structure": "story",
+   "visual_approach": "Series look: soft watercolor storybook stills with slow pans, ~4 wan-i2v clips (ship rocking, feathers drifting, waves at the island, Coco flying home), bedroom scenes between chapters, 'Your turn!' countdowns.",
+   "suggested_playbook": "anime-ghibli",
+   "target_audience": "Kindergarten (ages 4-6), ideally with a grown-up",
+   "target_platform": "youtube",
+   "target_duration_seconds": 720,
+   "key_points": [
+    "Join-in calling rhyme every chapter",
+    "Follow the colored feathers (count + colors)",
+    "If you're lost: stay where you are and call out",
+    "Friends help each other"
+   ],
+   "core_message": "When you're lost, stay put and call out; the people who love you will find you.",
+   "tone": "warm, cozy, playful; the captain is kind and a little clumsy, never scary",
+   "grounded_in": [
+    "dialogic reading PEER/CROWD",
+    "repetitive refrain",
+    "child lost-safety guidance"
+   ],
+   "why_this_works": "A ready-made join-in refrain like 'Not I!', plus counting clues and a useful real-life lesson."
+  },
+  {
+   "id": "c2",
+   "title": "X Marks the Spot: The Parrot Treasure Map",
+   "hook": "Coco left a map! Can you follow it to the X?",
+   "narrative_structure": "story",
+   "visual_approach": "Same look, built around a watercolor map that fills in step by step.",
+   "target_duration_seconds": 660,
+   "grounded_in": [
+    "seek-and-find picture books"
+   ],
+   "why_this_works": "Great map/sequencing game, but no safety lesson and less worry-to-relief arc."
+  },
+  {
+   "id": "c3",
+   "title": "Coco's Big Day Out",
+   "hook": "The same adventure told from the parrot's side.",
+   "narrative_structure": "story",
+   "visual_approach": "Same look, alternating captain and Coco chapters.",
+   "target_duration_seconds": 660,
+   "grounded_in": [
+    "dual-perspective picture books"
+   ],
+   "why_this_works": "Fun twist, but harder for 4-year-olds to follow two viewpoints."
+  }
+ ],
+ "selected_concept": {
+  "concept_id": "c1",
+  "rationale": "Recommended: fits the series pattern (join-in refrain, counting, safety, gentle ending).",
+  "modifications": [
+   "Birthday twist from c2/c3: Coco flew off to find a shiny shell for the captain's birthday, chased a butterfly, got lost, and remembered the rule"
+  ]
+ },
+ "production_plan": {
+  "pipeline": "animation",
+  "playbook": "anime-ghibli",
+  "stages": [
+   {
+    "stage": "script",
+    "tools": [],
+    "approach": "Agent-written original script: Mom, Lily and Max frame the story; ~10 'Your turn!' pauses; join-in rhyme; lost-safety pause; birthday-surprise ending."
+   },
+   {
+    "stage": "assets",
+    "tools": [
+     {
+      "tool_name": "comfy-gateway:flux2-klein-txt2img",
+      "role": "character reference sheets and scene stills",
+      "available": true,
+      "estimated_cost_usd": 0
+     },
+     {
+      "tool_name": "comfy-gateway:qwen-image-edit",
+      "role": "keep characters consistent across scenes",
+      "available": true,
+      "estimated_cost_usd": 0
+     },
+     {
+      "tool_name": "comfy-gateway:wan-i2v",
+      "role": "short motion clips for key moments",
+      "available": true,
+      "estimated_cost_usd": 0
+     },
+     {
+      "tool_name": "comfy-gateway:ace-step-music",
+      "role": "lullaby score",
+      "available": true,
+      "estimated_cost_usd": 0
+     },
+     {
+      "tool_name": "edge_tts",
+      "role": "Mom and kids voices",
+      "available": true,
+      "estimated_cost_usd": 0
+     }
+    ],
+    "approach": "Character reference sheets first, then scene stills edited from references for consistency; a few short wan-i2v motion clips for key moments; lullaby score; Edge TTS per line.",
+    "fallback_if_unavailable": "Ask user before any provider swap"
+   },
+   {
+    "stage": "compose",
+    "tools": [
+     {
+      "tool_name": "video_compose (remotion)",
+      "role": "render scenes, countdown overlay, captions",
+      "available": true,
+      "estimated_cost_usd": 0
+     },
+     {
+      "tool_name": "audio_mixer",
+      "role": "mix voices, music, ducking",
+      "available": true,
+      "estimated_cost_usd": 0
+     }
+    ],
+    "approach": "Remotion still-image scenes with slow pans/parallax, custom countdown overlay, captions."
+   }
+  ],
+  "delivery_promise": {
+   "promise_type": "motion_led",
+   "motion_required": true,
+   "tone_mode": "cozy children's storybook",
+   "quality_floor": "presentable",
+   "approved_fallback": null
+  },
+  "renderer_family": "animation-first",
+  "composition_mode": "templated",
+  "art_direction": "Soft watercolor picture-book, pencil linework; same lamp-lit bedroom and family as the series. Story world: sunny pastel sea, a small round wooden ship 'The Jolly Jellybean' with patched sails, a palm-tree island with a lighthouse. Captain Barnaby: round, kind, curly ginger beard, red-and-white striped shirt, blue coat, big floppy hat with a feather (no eyepatch, no sword). Coco: small parrot, green body, red head, blue and yellow wing tips. Island helpers: a seagull, a crab, a sea turtle.",
+  "music_source": {
+   "source_type": "ai_generated",
+   "provider": "comfy-gateway ace-step-music",
+   "mood_direction": "gentle, slightly bouncy music-box and soft piano lullaby, low under narration",
+   "estimated_cost_usd": 0
+  },
+  "voice_selection": {
+   "provider": "edge_tts",
+   "voice_id": "Mom en-US-AvaNeural (-8%); Lily en-US-AnaNeural; Max en-GB-MaisieNeural (-5%, -30Hz); Captain voiced by Mom (lower, rate -10%, pitch -40Hz); Coco voiced by Mom (higher, rate +5%, pitch +40Hz)",
+   "rationale": "Series voices unchanged; character voices by Mom as in Three Little Pigs",
+   "estimated_cost_usd": 0,
+   "delivery_style": "warm, unhurried storytelling; excited kid answers",
+   "pacing_policy": "~130 wpm for Mom; 5s viewer pause before kids answer",
+   "sample_approval_required": false
+  },
+  "decision_log_ref": "decision_log.json",
+  "render_runtime": "remotion"
+ },
+ "cost_estimate": {
+  "total_estimated_usd": 0,
+  "line_items": [
+   {
+    "tool": "comfy-gateway (local ComfyUI)",
+    "operation": "~40 images, ~10 short clips, 1 music track",
+    "estimated_usd": 0,
+    "notes": "Local GPU time only"
+   },
+   {
+    "tool": "edge_tts",
+    "operation": "~160 voice lines",
+    "estimated_usd": 0,
+    "notes": "Free online service, no key"
+   }
+  ],
+  "budget_verdict": "within_budget"
+ },
+ "approval": {
+  "status": "approved",
+  "user_notes": "User approved as drafted on 2026-12-09: c1 + birthday twist, Remotion, Mom voices Captain and Coco.",
+  "approved_budget_usd": 0
+ }
+}

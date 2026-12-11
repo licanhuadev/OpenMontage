@@ -1,0 +1,172 @@
+{
+ "version": "1.0",
+ "project_id": "pirate-lost-parrot-storytime",
+ "decisions": [
+  {
+   "decision_id": "d1",
+   "stage": "proposal",
+   "category": "pipeline_selection",
+   "subject": "Pipeline",
+   "options_considered": [
+    {
+     "option_id": "animation",
+     "label": "animation (production)",
+     "score": 0.9,
+     "reason": "Illustrated storybook with image animation"
+    },
+    {
+     "option_id": "character-animation",
+     "label": "character-animation (beta)",
+     "score": 0.6,
+     "reason": "Rigged cartoon characters",
+     "rejected_because": "Beta; rigged SVG look doesn't fit watercolor storybook"
+    }
+   ],
+   "selected": "animation",
+   "reason": "Watercolor stills + motion via Remotion",
+   "user_visible": true,
+   "user_approved": true
+  },
+  {
+   "decision_id": "d2",
+   "stage": "proposal",
+   "category": "render_runtime_selection",
+   "subject": "Render runtime",
+   "options_considered": [
+    {
+     "option_id": "remotion",
+     "label": "Remotion",
+     "score": 0.9,
+     "reason": "Long image-led video with captions and overlays"
+    },
+    {
+     "option_id": "hyperframes",
+     "label": "HyperFrames",
+     "score": 0.6,
+     "reason": "Playful HTML/GSAP",
+     "rejected_because": "Series overlays (title, countdown, count badges) exist only in Remotion; slower for a 12-min render; user approved Remotion"
+    },
+    {
+     "option_id": "ffmpeg",
+     "label": "FFmpeg",
+     "score": 0.2,
+     "reason": "Simple concat",
+     "rejected_because": "No overlays/countdowns; Ken Burns only"
+    }
+   ],
+   "selected": "remotion",
+   "reason": "Recommended (same as Snow White); awaiting user",
+   "user_visible": true,
+   "user_approved": true
+  },
+  {
+   "decision_id": "d3",
+   "stage": "proposal",
+   "category": "provider_selection",
+   "subject": "Image/video/music generation provider",
+   "options_considered": [
+    {
+     "option_id": "comfy-gateway",
+     "label": "comfy-gateway MCP (local ComfyUI)",
+     "score": 0.9,
+     "reason": "Free, local, user preference"
+    },
+    {
+     "option_id": "cloud",
+     "label": "Cloud APIs",
+     "score": 0.3,
+     "reason": "Not configured",
+     "rejected_because": "User prefers comfy-gateway"
+    }
+   ],
+   "selected": "comfy-gateway",
+   "reason": "User instruction",
+   "user_visible": true,
+   "user_approved": true
+  },
+  {
+   "decision_id": "d4",
+   "stage": "proposal",
+   "category": "voice_selection",
+   "subject": "Narration TTS provider",
+   "options_considered": [
+    {
+     "option_id": "edge_tts",
+     "label": "Edge TTS (Ava/Ana/Maisie-low)",
+     "score": 0.8,
+     "reason": "Free neural voices incl. a child voice"
+    },
+    {
+     "option_id": "piper",
+     "label": "Piper",
+     "score": 0.3,
+     "reason": "Local",
+     "rejected_because": "Robotic, no child voices"
+    },
+    {
+     "option_id": "music3",
+     "label": "comfy-gateway music3",
+     "score": 0.1,
+     "reason": "Only audio in gateway",
+     "rejected_because": "Song model; voice not consistent across clips"
+    }
+   ],
+   "selected": "edge_tts",
+   "reason": "Recommended (same as Snow White); awaiting user",
+   "user_visible": true,
+   "user_approved": true
+  },
+  {
+   "decision_id": "d5",
+   "stage": "proposal",
+   "category": "composition_mode",
+   "subject": "Composition authoring mode",
+   "options_considered": [
+    {
+     "option_id": "templated",
+     "label": "Templated (stock image scenes + one new countdown overlay)",
+     "score": 0.8,
+     "reason": "Reliable for 12 min, ~80 scenes"
+    },
+    {
+     "option_id": "atelier",
+     "label": "Atelier (hand-authored composition)",
+     "score": 0.5,
+     "reason": "More bespoke",
+     "rejected_because": "Much more tokens/iteration for a long video"
+    }
+   ],
+   "selected": "templated",
+   "reason": "Recommended (same as Snow White); awaiting user",
+   "user_visible": true,
+   "user_approved": true
+  },
+  {
+   "decision_id": "d_story",
+   "stage": "proposal",
+   "category": "concept_selection",
+   "subject": "Story concept",
+   "options_considered": [
+    {
+     "option_id": "c1",
+     "label": "Yo-Ho, Where Did Coco Go?",
+     "reason": "A ready-made join-in refrain like 'Not I!', plus counting clues and a useful real-life lesson."
+    },
+    {
+     "option_id": "c2",
+     "label": "X Marks the Spot: The Parrot Treasure Map",
+     "reason": "Great map/sequencing game, but no safety lesson and less worry-to-relief arc."
+    },
+    {
+     "option_id": "c3",
+     "label": "Coco's Big Day Out",
+     "reason": "Fun twist, but harder for 4-year-olds to follow two viewpoints."
+    }
+   ],
+   "selected": "c1",
+   "reason": "Join-in refrain + counting + lost-safety lesson; birthday twist from c2/c3",
+   "user_visible": true,
+   "user_approved": true
+  }
+ ]
+}

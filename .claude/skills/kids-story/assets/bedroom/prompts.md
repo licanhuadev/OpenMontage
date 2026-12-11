@@ -1,0 +1,12 @@
+### bed_mom_camera seed 2002
+Soft watercolor children's picture-book illustration with gentle pencil linework. A cozy bedroom at night lit by a warm bedside lamp. A kind mother with shoulder-length wavy chestnut hair and a lavender cardigan sits on a big wooden bed with a patchwork quilt, a picture book open on her lap, turning to smile warmly straight at the viewer as if asking them a question, one hand raised gently. Her daughter (about six, curly brown hair in two puffs, pink star pajamas) and her smaller son (about four, messy straw-blond hair, light-blue dinosaur pajamas, stuffed bunny) sit softly out of focus beside her. Warm amber and pastel colors, medium shot.
+
+### bed_kids_excited seed 2003
+Soft watercolor children's picture-book illustration with gentle pencil linework. A cozy lamp-lit bedroom at night. On a big wooden bed with a patchwork quilt, a six-year-old girl with curly brown hair in two puffs and pink star pajamas and her smaller four-year-old brother with messy straw-blond hair and light-blue dinosaur pajamas sit up excitedly, both raising their hands high, mouths open calling out an answer, eyes bright. Their mother with wavy chestnut hair and a lavender cardigan laughs beside them holding a picture book. Warm amber and pastel colors, joyful, medium shot.
+
+### bed_kids_worried seed 2004
+Soft watercolor children's picture-book illustration with gentle pencil linework. A cozy lamp-lit bedroom at night. A six-year-old girl with curly brown hair in two puffs and pink star pajamas and her smaller four-year-old brother with messy straw-blond hair and light-blue dinosaur pajamas pull the patchwork quilt up to their chins, wide-eyed and a little worried, the boy hugging his stuffed bunny. Their mother with wavy chestnut hair and a lavender cardigan rests a reassuring hand on the boy's shoulder and smiles gently. Warm amber light, soft pastel colors, tender mood, medium close shot.
+
+### bed_sleepy seed 2005
+Soft watercolor children's picture-book illustration with gentle pencil linework. A bedroom at night bathed in soft blue moonlight from a window with falling snow, the bedside lamp turned low. A six-year-old girl with curly brown hair in two puffs and a four-year-old boy with messy straw-blond hair hugging a stuffed bunny are fast asleep under a patchwork quilt. Their mother with wavy chestnut hair and a lavender cardigan quietly closes a picture book and smiles tenderly at them. Peaceful, sleepy, cozy, wide shot.
+

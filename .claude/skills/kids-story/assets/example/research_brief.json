@@ -1,0 +1,173 @@
+{
+ "version": "1.0",
+ "topic": "The Pirate Lost His Parrot: an ORIGINAL gentle story (no source text) about a kind pirate captain searching for his missing parrot, told as an interactive bedtime story by Mom to Lily (~6) and Max (~4), for kindergarten viewers",
+ "research_date": "2026-12-09",
+ "landscape": {
+  "existing_content": [
+   {
+    "title": "Pirate picture books for preschoolers (genre)",
+    "url": "https://www.readbrightly.com/",
+    "source": "Picture-book genre",
+    "angle": "friendly pirates, treasure maps, parrots",
+    "what_it_covers": "Pirate vocabulary, maps, 'X marks the spot'",
+    "what_it_misses": "Rarely interactive; few teach what to do when lost"
+   },
+   {
+    "title": "'If you get lost' safety guidance for young children",
+    "url": "https://www.kidpower.org/",
+    "source": "Child-safety educators",
+    "angle": "stay where you are, call out, find a helper",
+    "what_it_covers": "Simple lost-child rules for ages 3-6",
+    "what_it_misses": "Usually taught as a list, not inside a story"
+   },
+   {
+    "title": "YouTube read-aloud pirate stories (genre)",
+    "url": "https://oakgen.ai/blog/read-aloud-videos",
+    "source": "YouTube read-alouds",
+    "angle": "narrator reads a pirate picture book",
+    "what_it_covers": "Straight narration over book pages",
+    "what_it_misses": "No family frame or pause-and-answer prompts"
+   }
+  ],
+  "saturated_angles": [
+   "Treasure-hunt pirate stories with cannon fights or sword play"
+  ],
+  "underserved_gaps": [
+   "A cozy pirate search story with a join-in calling rhyme and a gentle 'if you're lost, stay put' lesson"
+  ]
+ },
+ "trending": {
+  "timeliness_window": "evergreen"
+ },
+ "data_points": [
+  {
+   "claim": "Dialogic reading uses PEER (Prompt, Evaluate, Expand, Repeat) with CROWD prompts (Completion, Recall, Open-ended, Wh-, Distancing).",
+   "source_url": "https://www.readingrockets.org/topics/early-literacy-development/articles/dialogic-reading-effective-way-read-aloud-young-children",
+   "source_name": "Reading Rockets",
+   "credibility": "secondary_source",
+   "surprise_factor": "notable",
+   "usable_as": "Structure of every interactive pause: Mom prompts, kid answers, Mom expands and repeats"
+  },
+  {
+   "claim": "Recall and distancing prompts are harder and should be used sparingly with preschool and kindergarten children; completion, open-ended and wh- prompts suit them better.",
+   "source_url": "https://ies.ed.gov/ncee/WWC/Docs/InterventionReports/wwc_dialogic_reading_042710.pdf",
+   "source_name": "What Works Clearinghouse",
+   "credibility": "primary_source",
+   "surprise_factor": "notable",
+   "usable_as": "Mix of question types: mostly completion and wh-, max 2 distancing questions"
+  },
+  {
+   "claim": "Young children are taught: if you get lost, stay where you are, call out, and ask a safe helper (e.g. a worker or a parent with kids).",
+   "source_url": "https://www.kidpower.org/",
+   "source_name": "Kidpower",
+   "credibility": "secondary_source",
+   "surprise_factor": "notable",
+   "usable_as": "Coco remembers the captain's rule: stay put and sing our song"
+  }
+ ],
+ "audience_insights": {
+  "common_questions": [
+   "Is Coco okay?",
+   "Where did Coco go?",
+   "Are pirates bad?"
+  ],
+  "misconceptions": [
+   {
+    "myth": "If you're lost you should keep running to look for your grown-up",
+    "reality": "Young children are taught to stay where they are and call out or ask a safe helper",
+    "source": "https://www.kidpower.org/"
+   }
+  ],
+  "knowledge_level": "Ages 4-6. Know colors and counting to 5; love animals, finding hidden things and joining a repeated rhyme.",
+  "pain_points": [
+   "Fear of getting lost",
+   "Scary storms or sea monsters",
+   "Long passive stretches"
+  ]
+ },
+ "visual_references": [
+  {
+   "description": "Soft watercolor picture-book illustration with pencil linework, slow pans and subtle parallax layers",
+   "url": "https://flick.art/blog/childrens-book-illustration-styles",
+   "what_works": "Calm, readable, matches gentle stories"
+  },
+  {
+   "description": "Read-aloud pacing: hold each illustration while its narration plays and give time to spot the key detail",
+   "url": "https://oakgen.ai/blog/read-aloud-videos",
+   "what_works": "Kindergarten viewers need holds, not rapid cuts"
+  }
+ ],
+ "angles_discovered": [
+  {
+   "name": "Yo-ho, where did Coco go?",
+   "hook": "Help the captain call his parrot: 'Yo-ho, yo-ho, where did Coco go?'",
+   "type": "evergreen",
+   "why_now": "Join-in refrain works like 'huff and puff' and 'Not I!' in earlier episodes",
+   "grounded_in": [
+    "dialogic reading PEER/CROWD",
+    "repetitive refrain"
+   ]
+  },
+  {
+   "name": "Follow the feathers",
+   "hook": "Count the colorful feathers to find the way",
+   "type": "narrative",
+   "why_now": "Counting and color clues give natural pause questions",
+   "grounded_in": [
+    "early numeracy",
+    "seek-and-find books"
+   ]
+  },
+  {
+   "name": "A present for the captain",
+   "hook": "Coco wasn't running away; she was finding a birthday surprise",
+   "type": "contrarian",
+   "why_now": "Twist turns worry into warmth",
+   "grounded_in": [
+    "gentle-ending convention of the series"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "url": "https://www.readingrockets.org/topics/early-literacy-development/articles/dialogic-reading-effective-way-read-aloud-young-children",
+   "title": "Dialogic reading",
+   "used_for": "Interaction design",
+   "reliability": "secondary"
+  },
+  {
+   "url": "https://ies.ed.gov/ncee/WWC/Docs/InterventionReports/wwc_dialogic_reading_042710.pdf",
+   "title": "WWC Dialogic Reading report",
+   "used_for": "Prompt types by age",
+   "reliability": "primary"
+  },
+  {
+   "url": "https://www.kidpower.org/",
+   "title": "Kidpower: what to do if you get lost",
+   "used_for": "Lost-child safety pause",
+   "reliability": "secondary"
+  },
+  {
+   "url": "https://flick.art/blog/childrens-book-illustration-styles",
+   "title": "Childrens book illustration styles",
+   "used_for": "Watercolor visual reference",
+   "reliability": "anecdotal"
+  },
+  {
+   "url": "https://oakgen.ai/blog/read-aloud-videos",
+   "title": "Read-aloud video pacing",
+   "used_for": "Hold times and pacing",
+   "reliability": "anecdotal"
+  },
+  {
+   "url": "https://www.readbrightly.com/",
+   "title": "Brightly: picture books for kids",
+   "used_for": "Pirate picture-book genre conventions",
+   "reliability": "anecdotal"
+  }
+ ],
+ "research_summary": "Original pirate story, so no source text to follow and no copyrighted designs to avoid beyond generic pirate tropes (no Jack Sparrow/Captain Hook look-alikes). Best fit for the series: a gentle search story with a join-in calling rhyme, color/counting feather clues, island animal helpers, and a 'stay where you are' lost-safety lesson, ending in a warm surprise.",
+ "metadata": {
+  "original_story": true
+ }
+}
