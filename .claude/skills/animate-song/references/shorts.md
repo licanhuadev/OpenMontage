@@ -5,7 +5,7 @@ episode. Project `projects/twinkle-twinkle-little-star-shorts/` (gitignored); it
 `assets/template-shorts/build_film.py`, with `sections.example.json` and `lyrics_shorts.example.txt`.
 Look at `assets/style_examples/*_shorts.*` for the result.
 
-The rules come from the ink-song-shorts skill (`.claude/skills/ink-song-shorts/SKILL.md`); read its sections on
+The rules come from the ink-songs Shorts mode (`.claude/skills/ink-songs/references/shorts.md`); read its sections on
 "regenerate the song, don't cut it", replanning and the package. This file covers what is different for the
 crayon cast.
 
@@ -39,7 +39,7 @@ crayon cast.
 7. **Check.** `npx hyperframes snapshot film -o review/snap --at <~20 times> --no-end`: each name, each
    transition midpoint, the star wipes, The End. Then render (`--quality delivery`, ~5 min), ffprobe
    1080x1920 / <180 s / audio.
-8. **Package.** Thumbnail with `python .claude/skills/ink-song-shorts/scripts/thumb_shorts.py renders/final.mp4 <t> "LINE 1|LINE 2" renders/thumbnail.png --badge "BEDTIME SING-ALONG" --top 680`
+8. **Package.** Thumbnail with `python .claude/skills/ink-songs/scripts/thumb_shorts.py renders/final.mp4 <t> "LINE 1|LINE 2" renders/thumbnail.png --badge "BEDTIME SING-ALONG" --top 680`
    (`--top` puts the title card in the sky so it doesn't cover the cast; pick `t` in an instrumental gap with the
    whole family visible). Title ≤ 100 chars ending `#Shorts`, description like
    `style_examples/youtube_description_twinkle_shorts.txt`, credited to **Kids' Bedtime Picture Book Stories**.

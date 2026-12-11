@@ -1,6 +1,6 @@
 ---
 name: ink-songs
-description: Make a kids' nursery-rhyme / sing-along music video in the hand-drawn Ink Theater stick-figure style, starring the series family (Mom, Lily, Max and Bunny) moving with real motion capture, with a sung song from ACE-Step, rendered with HyperFrames — like "Rain, Rain, Go Away" on the Doodle Family Sing-Along channel (@DoodleFamilySingAlong). Use this whenever the user asks for a kids' song, nursery rhyme, sing-along, toddler song, kids' music video, or "another one like Rain, Rain, Go Away" (e.g. Twinkle Twinkle, Row Your Boat, Wheels on the Bus), including a mobile / YouTube Shorts version of one, even if they don't mention ink, mocap or the characters. Not for narrated bedtime stories (those use the watercolor storytime kit).
+description: Make a kids' nursery-rhyme / sing-along music video in the hand-drawn Ink Theater stick-figure style, starring the series family (Mom, Lily, Max and Bunny) moving with real motion capture, with a sung song from ACE-Step, rendered with HyperFrames — like "Rain, Rain, Go Away" on the Doodle Family Sing-Along channel (@DoodleFamilySingAlong). Use this whenever the user asks for a kids' song, nursery rhyme, sing-along, toddler song, kids' music video, or "another one like Rain, Rain, Go Away" (e.g. Twinkle Twinkle, Row Your Boat, Wheels on the Bus), even if they don't mention ink, mocap or the characters. Also use it to make or convert an ink song into a mobile, vertical, portrait, 9:16, phone or Shorts/Reels/TikTok version (under 3 minutes, or under a minute), or when the user wants an ink episode to "fit Shorts", be "cut to under 3 minutes" or "redone for mobile". Not for narrated bedtime stories (those use the watercolor storytime kit).
 ---
 
 # Ink Songs: kids' sing-along videos
@@ -15,17 +15,20 @@ Everything that worked on that episode is packaged here, so a new song is mostly
 |---|---|
 | `assets/kit/ink-family.js` | `window.InkFamily`: the cast, mocap pose engine, scenery, captions, camera. Read `references/build.md` for its API |
 | `assets/template/index.html`, `film.js` | The Rain episode rebuilt on the kit (frame-identical to the release). Copy and edit its 4 sections |
-| `assets/style_examples/` | Rain thumbnail, YouTube description, contact sheet: the house style for the package |
+| `assets/template-shorts/` | The Rain **Short** (1080×1920, 163 s): portrait film + example Shorts lyric sheet |
+| `assets/style_examples/` | Rain thumbnail, YouTube description, contact sheet: the house style for the package; `*_shorts.*` for the Short |
 | `scripts/new_episode.py` | Scaffold `projects/<id>/build/` (engine + kit + template + font) |
 | `scripts/song_tools.py` | `check` takes for the right names; `words` for word timings (faster-whisper) |
 | `scripts/speak.py` | Spoken lines in the family's Edge TTS voices (optional intro / call-outs) |
 | `scripts/thumb.py` | Series thumbnail from a video frame |
+| `scripts/thumb_shorts.py` | 1080×1920 Shorts thumbnail (title card + badge) from a frame |
 | `scripts/pipeline_examples/` | The Rain checkpoint writers (proposal → publish) to copy and adapt |
 | `references/cast.md` | Who the family are (looks, voices, prompts), ink designs, mocap moves and their quirks, choreography |
 | `references/song.md` | ACE-Step prompt and settings, lyric format, take checking, timing, spoken lines |
 | `references/build.md` | Kit API, the 4 sections of `film.js`, preview, render, QA |
 | `references/pipeline.md` | The gated pipeline and the YouTube package |
-| `references/shorts.md` | The 1080×1920 ≤3:00 Shorts variant |
+| `references/shorts.md` | **YouTube Shorts**: convert an episode (or make one Shorts-first): replan, one fresh song take, portrait layout, slide/star transitions, package |
+| `evals/` | Test prompts for the Shorts mode (from the Rain episode; under-one-minute Reels) |
 
 The engine underneath is Ink Theater (`ink-theater/ink-theater.js`, `ink-puppet.js`, `mocap/clips.js`); `ink-theater/README.md` documents it if you need to go below the kit.
 
@@ -54,7 +57,14 @@ These each cost a debugging round on the first episode; the kit handles most, bu
 - **Keep everything a pure function of time.** Anything that moves and isn't a plain GSAP tween goes in a `film.onRender(t => …)` function; no `Math.random()`, `Date` or per-frame state.
 - **Check overlaps on the contact sheet:** title vs. wall decor, rainbow vs. heads, lyric band vs. "The End".
 
+## Shorts
+
+For a mobile / vertical / YouTube Shorts version (usually of an existing episode, or a Reel/TikTok under a
+minute), read `references/shorts.md`. In short: don't cut the landscape song down; replan the lyrics to fit,
+generate one fresh ACE-Step take of about 165 s, time it from its word timings, lay it out in portrait
+(`new_episode.py <id> --shorts`) with slide and star transitions in the gaps between verses, then package it
+with `thumb_shorts.py`. One gate (the plan), then build through to the render and present it before packaging.
+
 ## Other variants
 
-- **Mobile / YouTube Shorts:** don't cut the landscape song down; generate a fresh single take that fits ≤3:00 and lay it out in portrait. Read `references/shorts.md`. To convert an *existing* episode into a Short (or a Reel/TikTok under a minute), use the **ink-song-shorts** skill: it reads the episode, replans the lyrics to fit, times the new take from its word timings, and adds a portrait thumbnail.
 - **Crayon cast**: colour crayon drawings of the family with a prerendered mocap clip library, used on Twinkle, Twinkle, Little Star (Kids' Bedtime Picture Book Stories). That is the **animate-song** skill, not this ink kit; use it only if the user asks for the crayon look.

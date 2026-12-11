@@ -63,7 +63,7 @@ approved. Read `references/pipeline.md` first.
 ## Shorts
 
 For a vertical / mobile / Shorts version (usually of an existing episode), read `references/shorts.md`: it
-follows the ink-song-shorts rules (one new ACE-Step take written for the Short, never cut the long song;
+follows the ink-songs Shorts rules (one new ACE-Step take written for the Short, never cut the long song;
 under 3:00; slide and star transitions in the gaps between verses) with the same cast and clip library.
 
 ## Things that will bite you
