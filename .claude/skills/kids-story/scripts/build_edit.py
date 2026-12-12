@@ -165,7 +165,8 @@ for sc, x in pauses:
     if sc.get("count"):
         pic = os.path.basename(sc["asset"]).rsplit(".", 1)[0]
         bd = badges[pic]
-        overlay({"type": "count_badges", "in_seconds": round(x["pause_at"], 3), "out_seconds": round(sc["end"], 3),
+        # end before the 0.5 s crossfade into the next picture, so the badges never float over it
+        overlay({"type": "count_badges", "in_seconds": round(x["pause_at"], 3), "out_seconds": round(sc["end"] - 0.5, 3),
                  "xs": bd["xs"], "y": bd["y"], "startDelaySeconds": 0.8,
                  "intervalSeconds": round((x["seconds"] - 1.6) / len(bd["xs"]), 2)}, "overlay:count_badges", 0.5, bd["y"])
 for sc in tl:
