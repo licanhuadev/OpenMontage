@@ -5,7 +5,8 @@
 
 assets/images/picks.txt has one line per picture: `<key> <job_id> image_<n>`; a later line for the
 same key wins, so append a redo's pick instead of editing. Gateway files only exist on disk after
-get_job has been called for that job. Edit results (flux2-klein-9b-edit, ~1360x768) are scaled to 1536x864.
+get_job has been called for that job. A picture fixed by hand (e.g. clock hands repainted) is picked
+with `<key> local <path relative to the project>`, so re-running copy keeps the fix. Edit results (flux2-klein-9b-edit, ~1360x768) are scaled to 1536x864.
 """
 import shutil
 import sys
@@ -29,7 +30,10 @@ if cmd == "copy":
             picks[k] = (job, img)
     missing = []
     for k, (job, img) in picks.items():
-        src = GATEWAY_OUTPUTS / f"{job[:4]}-{job[4:6]}-{job[6:8]}" / job / f"{img}.png"
+        if job == "local":  # a hand-fixed picture: `<key> local <path relative to the project>`
+            src = P["img"].parent.parent / img
+        else:
+            src = GATEWAY_OUTPUTS / f"{job[:4]}-{job[4:6]}-{job[6:8]}" / job / f"{img}.png"
         if not src.exists():
             missing.append(f"{k}: {src} (call get_job on {job} first)")
             continue
